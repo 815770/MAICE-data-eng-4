@@ -19,5 +19,26 @@ services:
       timeout: 5s
       retries: 10
 
+  # ETL: solo se arranca bajo demanda (docker compose run --rm etl ...)
+  etl:
+    build: .
+    profiles: ["etl"]
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      PGHOST: postgres
+      PGPORT: 5432
+      POSTGRES_USER: ${POSTGRES_USER:-football}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-football_pass}
+      POSTGRES_DB: ${POSTGRES_DB:-football_dw}
+      KAGGLE_USERNAME: ${KAGGLE_USERNAME:-}
+      KAGGLE_KEY: ${KAGGLE_KEY:-}
+      DUCKDB_MEMORY_LIMIT: ${DUCKDB_MEMORY_LIMIT:-4GB}
+    volumes:
+      - ./datasets:/app/datasets
+      - ./data:/app/data
+      - ./work:/app/work
+
 volumes:
   pgdata:
