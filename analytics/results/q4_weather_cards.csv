@@ -1,0 +1,20 @@
+dimension,band,matches,small_sample,yellows_per_match,reds_per_match,pct_matches_with_red,yellows_vs_referee_avg
+Adversidad,Normal,49189,False,3.946,0.0952,8.74,0.049
+Adversidad,Precipitación,1884,False,3.837,0.0855,7.96,0.016
+Adversidad,Temperatura extrema,8933,False,3.414,0.0846,7.88,-0.288
+Adversidad,Varias,1029,False,3.627,0.0894,7.97,-0.124
+Adversidad,Viento fuerte,2788,False,3.769,0.0922,8.39,0.092
+Temperatura,Muy frío (<5 °C),7269,False,3.479,0.0828,7.77,-0.145
+Temperatura,Frío (5-11 °C),20366,False,3.748,0.0889,8.25,0.031
+Temperatura,Templado (12-19 °C),23069,False,4.071,0.1010,9.26,0.123
+Temperatura,Cálido (20-27 °C),10690,False,3.979,0.0923,8.35,-0.074
+Temperatura,Caluroso (>=28 °C),2429,False,3.290,0.0906,8.07,-0.671
+Lluvia,Sin lluvia,23069,False,3.766,0.0900,8.27,0.013
+Lluvia,"Lluvia débil (<2,5 mm/h)",6470,False,3.680,0.0853,7.90,-0.013
+Lluvia,"Lluvia moderada (2,5-7,6 mm/h)",125,True,4.040,0.1440,12.00,0.222
+Lluvia,"Lluvia fuerte (>=7,6 mm/h)",6,True,2.333,0.0000,0.00,-0.720
+Viento,Calma o flojo (<12 km/h),29116,False,3.960,0.0941,8.71,-0.008
+Viento,Moderado (12-28 km/h),29679,False,3.794,0.0935,8.51,0.008
+Viento,Fuerte (29-49 km/h),3256,False,3.724,0.0928,8.48,0.043
+Viento,Muy fuerte (>=50 km/h),86,True,3.930,0.0465,4.65,0.390
+Total,(todas),63823,False,3.856,0.0932,8.57,0.000

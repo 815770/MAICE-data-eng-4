@@ -39,6 +39,7 @@ services:
       - ./datasets:/app/datasets
       - ./data:/app/data
       - ./work:/app/work
+      - ./analytics/results:/app/analytics/results
 
   # Data Quality: validación post-carga con Great Expectations (docker compose run --rm dq)
   dq:

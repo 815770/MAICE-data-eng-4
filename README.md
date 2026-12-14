@@ -30,6 +30,7 @@ docker compose up -d postgres                                          # BD con 
 docker compose run --rm etl python scripts/download_data.py            # descarga y verificación (~10 GB)
 docker compose run --rm etl                                            # ETL + carga en PostgreSQL
 docker compose run --rm etl python -m pytest -q                        # tests
+docker compose run --rm etl python -m analytics.run                    # consultas analíticas + benchmark
 ```
 
 ### Sin Docker (Python local)
@@ -41,6 +42,7 @@ python scripts/download_data.py    # descarga y verificación de checksums
 python -m etl.run                  # genera data/processed/*.csv y data/processed/REPORT.md
 python -m etl.load                 # carga los CSV en PostgreSQL (PGHOST, PGPORT, POSTGRES_* o .env)
 python -m pytest -q
+python -m analytics.run            # consultas analíticas sobre PostgreSQL + benchmark
 ```
 
 `python -m etl.run --load` hace los dos últimos pasos seguidos. La carga es una recarga completa
@@ -66,7 +68,10 @@ etl/facts.py              fact_game, fact_appearance
 etl/checks.py             integridad (filas vs. fuente, unicidad, huérfanos, NOT NULL, rangos) y cobertura
 etl/run.py                orquestación, exportación a CSV e informe con tiempos
 etl/load.py               carga en PostgreSQL con COPY
-tests/                    tests de reglas y de coherencia con el esquema y el resultado
+analytics/00_views.sql    vistas analíticas (esquema "analytics"): meteorología clasificada, club-partido
+analytics/q*.sql          una consulta por pregunta de negocio (Parte 4)
+analytics/run.py          ejecuta las consultas, mide tiempos y escribe analytics/results/
+tests/                    tests de reglas, de coherencia con el esquema y de las consultas analíticas
 ```
 
 El ETL usa DuckDB como motor de staging (`work/football.duckdb`) y PostgreSQL como destino.
@@ -125,3 +130,22 @@ OpenFootballBase (nombre similar) y todos los clubes que juegan allí coinciden 
 
 Partidos con meteorología: 76.819 (86,4 %), la mitad con la hora real de inicio. Cobertura completa por
 columna, comprobaciones y tiempos en `data/processed/REPORT.md` tras cada ejecución.
+
+## Consultas analíticas (Parte 4)
+
+`python -m analytics.run` crea las vistas del esquema `analytics` y ejecuta cada `analytics/q*.sql`
+(una de calentamiento + 5 medidas con `EXPLAIN (ANALYZE)`). Guarda el resultado de cada consulta en
+`analytics/results/<consulta>.csv` y la tabla de tiempos con los resultados en `analytics/results/BENCHMARK.md`.
+
+| Consulta | Pregunta de negocio | Técnicas SQL |
+|---|---|---|
+| `q1_weather_goals_minutes` | ¿Cómo varían goles y minutos jugados con temperatura, lluvia o viento? | CTEs, GROUPING SETS, ventana sobre el agregado |
+| `q2_away_goals_per90` | ¿Qué jugadores tienen la mejor ratio de goles/90 min como visitantes? | CTEs, DENSE_RANK, RANK por posición, PERCENT_RANK |
+| `q3_adverse_scoring_clubs_leagues` | ¿Qué clubes o ligas marcan más en condiciones adversas? | ROLLUP (liga → club), GROUPING(), RANK por nivel |
+| `q4_weather_cards` | ¿Afecta el tiempo al número de tarjetas? | AVG() OVER (por árbitro) para controlar su severidad, GROUPING SETS |
+| `q5a_attendance_adverse_weather` | ¿Cómo varía la asistencia con tiempo adverso? | LAG, media móvil de 5 partidos, percentile_cont, GROUPING SETS |
+| `q5b_attendance_performance_home_away` | ¿Influye el nivel de asistencia en G+A/90 de locales y visitantes? | NTILE(4) por competición, CUBE, ventana sobre el agregado |
+
+**Condición adversa** (`analytics.v_weather`): lluvia media ≥ 2,5 mm/h o condición Meteostat de lluvia
+fuerte, nieve, aguanieve, granizo o tormenta; viento ≥ 29 km/h; o temperatura < 5 °C o ≥ 28 °C. Un componente
+sin medir no cuenta ni a favor ni en contra. Las bandas con menos de 300 partidos se marcan con `small_sample`.

@@ -9,6 +9,7 @@ COPY scripts ./scripts
 COPY tests ./tests
 COPY dq ./dq
 COPY init ./init
+COPY analytics ./analytics
 
 ENV PYTHONUNBUFFERED=1
 CMD ["python", "-m", "etl.run", "--load"]

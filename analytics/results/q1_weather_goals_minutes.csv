@@ -1,0 +1,15 @@
+dimension,band,matches,small_sample,goals_per_match,diff_vs_total,appearances,avg_minutes,pct_full_90,goals_per_90
+Temperatura,Muy frío (<5 °C),8390,False,2.840,-0.031,195758,69.2,54.6,0.1234
+Temperatura,Frío (5-11 °C),22972,False,2.863,-0.008,556398,68.9,53.9,0.1240
+Temperatura,Templado (12-19 °C),26720,False,2.869,-0.002,643931,68.2,52.2,0.1254
+Temperatura,Cálido (20-27 °C),14424,False,2.889,0.018,288651,67.6,50.7,0.1252
+Temperatura,Caluroso (>=28 °C),4313,False,2.931,0.060,55154,67.5,50.2,0.1265
+Lluvia,Sin lluvia,29847,False,2.895,0.024,662118,66.3,48.1,0.1257
+Lluvia,"Lluvia débil (<2,5 mm/h)",8782,False,3.022,0.151,181566,66.7,48.9,0.1298
+Lluvia,"Lluvia moderada (2,5-7,6 mm/h)",170,True,2.953,0.082,3618,66.7,48.9,0.1373
+Lluvia,"Lluvia fuerte (>=7,6 mm/h)",10,True,2.000,-0.871,137,67.2,49.6,0.1467
+Viento,Calma o flojo (<12 km/h),35883,False,2.858,-0.013,795128,68.1,51.9,0.1241
+Viento,Moderado (12-28 km/h),35422,False,2.882,0.011,809244,68.5,53.0,0.1252
+Viento,Fuerte (29-49 km/h),3642,False,2.809,-0.062,88785,69.0,54.0,0.1222
+Viento,Muy fuerte (>=50 km/h),99,True,2.768,-0.103,2405,69.4,54.3,0.1073
+Total,(todas),76819,False,2.871,0.000,1739892,68.4,52.7,0.1247
