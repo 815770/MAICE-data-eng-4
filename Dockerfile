@@ -7,6 +7,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY etl ./etl
 COPY scripts ./scripts
 COPY tests ./tests
+COPY dq ./dq
 COPY init ./init
 
 ENV PYTHONUNBUFFERED=1

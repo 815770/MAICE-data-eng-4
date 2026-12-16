@@ -40,5 +40,23 @@ services:
       - ./data:/app/data
       - ./work:/app/work
 
+  # Data Quality: validación post-carga con Great Expectations (docker compose run --rm dq)
+  dq:
+    build: .
+    profiles: ["dq"]
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      PGHOST: postgres
+      PGPORT: 5432
+      POSTGRES_USER: ${POSTGRES_USER:-football}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-football_pass}
+      POSTGRES_DB: ${POSTGRES_DB:-football_dw}
+    volumes:
+      - ./dq:/app/dq
+      - ./data:/app/data
+    command: ["python", "-m", "dq.validate_warehouse"]
+
 volumes:
   pgdata:
