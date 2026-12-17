@@ -1,11 +1,15 @@
 -- Q5b. ¿Influye el nivel de asistencia del estadio en el rendimiento de los jugadores
 --      (goles/asistencias por 90 minutos) de los equipos locales frente a los visitantes?
--- Técnicas: CTEs, NTILE(4) por competición (el nivel de asistencia es relativo a cada competición),
--- CUBE(cuartil, local/visitante) para obtener también los marginales, y una ventana sobre el resultado
--- para calcular la ventaja local de cada cuartil.
+-- Técnicas: CTEs, NTILE(4) por club local, CUBE(cuartil, local/visitante) y ventana sobre el agregado.
+-- El nivel de asistencia es relativo a cada club local: Q1 = sus partidos en casa con menos público y
+-- Q4 = los de más público. Con cuartiles por competición, Q4 reunía sobre todo a los clubes grandes
+-- jugando en casa y se medía la calidad del equipo en lugar del nivel de asistencia.
+-- Solo clubes con al menos 20 partidos en casa con asistencia registrada.
 WITH games AS (
     SELECT g.date_key, g.home_club_key,
-           NTILE(4) OVER (PARTITION BY g.competition_key ORDER BY g.attendance) AS attendance_q
+           -- date_key desempata asistencias iguales para que el resultado sea determinista
+           NTILE(4) OVER (PARTITION BY g.home_club_key ORDER BY g.attendance, g.date_key) AS attendance_q,
+           count(*) OVER (PARTITION BY g.home_club_key)                                   AS home_games
     FROM fact_game g
     WHERE g.attendance IS NOT NULL
 ), match_side AS (
@@ -22,6 +26,7 @@ WITH games AS (
     SELECT gm.attendance_q, ms.side, ms.appearances, ms.minutes_played, ms.goals, ms.assists
     FROM match_side ms
     JOIN games gm ON gm.date_key = ms.date_key AND gm.home_club_key = ms.home_club_key
+    WHERE gm.home_games >= 20
 ), cubed AS (
     SELECT CASE WHEN GROUPING(attendance_q) = 1 THEN 'Todos'
                 ELSE 'Q' || attendance_q || CASE attendance_q WHEN 1 THEN ' (menor)'

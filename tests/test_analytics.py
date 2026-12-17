@@ -60,3 +60,10 @@ def test_q5b_cube_marginals_add_up(cur):
     by_level = sum(r['appearances'] for r in result if r['attendance_level'] != 'Todos' and r['side'] == 'Ambos')
     grand = next(r for r in result if r['attendance_level'] == 'Todos' and r['side'] == 'Ambos')
     assert by_level == grand['appearances']
+
+
+def test_q3_keeps_homonymous_leagues_apart(cur):
+    leagues = [(r['league'], r['league_country']) for r in rows(cur, 'q3_adverse_scoring_clubs_leagues')
+               if r['level'] == 'Liga']
+    assert len(leagues) == len(set(leagues))
+    assert {('Premier Liga', 'Russia'), ('Premier Liga', 'Ukraine')} <= set(leagues)

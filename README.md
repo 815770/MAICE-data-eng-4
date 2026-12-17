@@ -144,8 +144,14 @@ columna, comprobaciones y tiempos en `data/processed/REPORT.md` tras cada ejecuc
 | `q3_adverse_scoring_clubs_leagues` | ¿Qué clubes o ligas marcan más en condiciones adversas? | ROLLUP (liga → club), GROUPING(), RANK por nivel |
 | `q4_weather_cards` | ¿Afecta el tiempo al número de tarjetas? | AVG() OVER (por árbitro) para controlar su severidad, GROUPING SETS |
 | `q5a_attendance_adverse_weather` | ¿Cómo varía la asistencia con tiempo adverso? | LAG, media móvil de 5 partidos, percentile_cont, GROUPING SETS |
-| `q5b_attendance_performance_home_away` | ¿Influye el nivel de asistencia en G+A/90 de locales y visitantes? | NTILE(4) por competición, CUBE, ventana sobre el agregado |
+| `q5b_attendance_performance_home_away` | ¿Influye el nivel de asistencia en G+A/90 de locales y visitantes? | NTILE(4) por club local, CUBE, ventana sobre el agregado |
 
 **Condición adversa** (`analytics.v_weather`): lluvia media ≥ 2,5 mm/h o condición Meteostat de lluvia
-fuerte, nieve, aguanieve, granizo o tormenta; viento ≥ 29 km/h; o temperatura < 5 °C o ≥ 28 °C. Un componente
+(`Rain` o más intensa; no cuentan `Light Rain` ni `Rain Shower`), nieve, aguanieve, granizo o tormenta; viento ≥ 29 km/h; o temperatura < 5 °C o ≥ 28 °C. Un componente
 sin medir no cuenta ni a favor ni en contra. Las bandas con menos de 300 partidos se marcan con `small_sample`.
+
+**Ligas homónimas** (`q3`): se agrupa por la clave de la competición, no por el nombre, porque Premier Liga,
+Superliga y Bundesliga existen en dos países cada una.
+
+**Nivel de asistencia** (`q5b`): cuartiles respecto a los partidos en casa de cada club (mínimo 20), para no
+confundir el nivel de público con el tamaño del club.

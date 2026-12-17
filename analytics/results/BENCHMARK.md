@@ -1,15 +1,15 @@
-# Consultas analíticas: benchmark y resultados (2026-12-14 17:33 UTC)
+# Consultas analíticas: benchmark y resultados (2026-12-17 21:19 UTC)
 
 Servidor: PostgreSQL 16.16 (Debian 16.16-1.pgdg13+1). Tiempos de `EXPLAIN (ANALYZE)` en el servidor: mediana de 5 ejecuciones tras una de calentamiento.
 
 | Consulta | Técnicas | Filas | Ejecución mediana (ms) | Mín (ms) | Máx (ms) | Planificación (ms) | Ida y vuelta cliente (ms) |
 |---|---|---|---|---|---|---|---|
-| q1_weather_goals_minutes | CTEs (agregación previa por weather_key en cada hecho) + GROUPING SETS (una pasada | 14 | 586.3 | 583.8 | 609.8 | 0.5 | 522.0 |
-| q2_away_goals_per90 | CTEs + funciones de ventana (DENSE_RANK global, RANK por posición, PERCENT_RANK). | 35 | 1,972.3 | 1,956.4 | 1,991.4 | 0.4 | 1,827.7 |
-| q3_adverse_scoring_clubs_leagues | vista de club-partido (UNION ALL), CTEs, ROLLUP (liga -> liga+club -> total), | 45 | 190.4 | 189.2 | 199.9 | 0.7 | 150.9 |
-| q4_weather_cards | CTEs, ventana AVG() OVER (PARTITION BY árbitro) para controlar la severidad de cada | 19 | 788.4 | 780.7 | 830.2 | 0.8 | 679.9 |
-| q5a_attendance_adverse_weather | CTEs, ventanas LAG() y media móvil (ROWS BETWEEN 5 PRECEDING AND 1 PRECEDING), GROUPING SETS. | 19 | 584.7 | 579.1 | 591.7 | 0.6 | 567.0 |
-| q5b_attendance_performance_home_away | CTEs, NTILE(4) por competición (el nivel de asistencia es relativo a cada competición), | 15 | 718.1 | 697.3 | 753.6 | 0.4 | 616.3 |
+| q1_weather_goals_minutes | CTEs (agregación previa por weather_key en cada hecho) + GROUPING SETS (una pasada | 14 | 502.9 | 458.9 | 542.3 | 0.4 | 430.7 |
+| q2_away_goals_per90 | CTEs + funciones de ventana (DENSE_RANK global, RANK por posición, PERCENT_RANK). | 35 | 1,622.5 | 1,542.9 | 1,657.6 | 0.3 | 1,610.0 |
+| q3_adverse_scoring_clubs_leagues | CTEs, ROLLUP (liga -> liga+club -> total), GROUPING() para identificar el nivel y RANK() por nivel. | 47 | 200.0 | 195.3 | 240.5 | 0.9 | 175.9 |
+| q4_weather_cards | CTEs, ventana AVG() OVER (PARTITION BY árbitro) para controlar la severidad de cada | 19 | 721.2 | 662.8 | 790.2 | 0.6 | 660.6 |
+| q5a_attendance_adverse_weather | CTEs, ventanas LAG() y media móvil (ROWS BETWEEN 5 PRECEDING AND 1 PRECEDING), GROUPING SETS. | 19 | 541.6 | 529.3 | 556.3 | 0.5 | 512.8 |
+| q5b_attendance_performance_home_away | CTEs, NTILE(4) por club local, CUBE(cuartil, local/visitante) y ventana sobre el agregado. | 15 | 696.1 | 663.5 | 720.3 | 0.4 | 581.1 |
 
 ## q1_weather_goals_minutes
 
@@ -78,50 +78,50 @@ Servidor: PostgreSQL 16.16 (Debian 16.16-1.pgdg13+1). Tiempos de `EXPLAIN (ANALY
 
 **Q3. ¿Qué clubes o ligas marcan más en condiciones adversas?**
 
-| level | rank_adverse_gpm | rank_delta | league | club | adverse_matches | adverse_goals | adverse_goals_per_match | normal_matches | normal_goals_per_match | delta |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Total | 1 | 1 |  |  | 26716 | 36645 | 1.372 | 90612 | 1.378 | -0.007 |
-| Liga | 1 | 4 | Major League Soccer |  | 388 | 624 | 1.608 | 1056 | 1.519 | 0.089 |
-| Liga | 2 | 5 | Saudi Pro League |  | 506 | 789 | 1.559 | 544 | 1.474 | 0.085 |
-| Liga | 3 | 14 | Eredivisie |  | 2160 | 3302 | 1.529 | 6258 | 1.553 | -0.025 |
-| Liga | 4 | 22 | Super League |  | 240 | 356 | 1.483 | 620 | 1.585 | -0.102 |
-| Liga | 5 | 17 | Bundesliga |  | 2564 | 3803 | 1.483 | 6640 | 1.522 | -0.039 |
-| Liga | 6 | 6 | Super Liga Srbije |  | 226 | 327 | 1.447 | 520 | 1.377 | 0.070 |
-| Liga | 7 | 8 | Super Lig |  | 1588 | 2282 | 1.437 | 6356 | 1.409 | 0.028 |
-| Liga | 8 | 18 | Jupiler Pro League |  | 1670 | 2321 | 1.390 | 4726 | 1.441 | -0.051 |
-| Liga | 9 | 16 | Premier League |  | 2590 | 3554 | 1.372 | 8026 | 1.408 | -0.036 |
-| Liga | 10 | 9 | Scottish Premiership |  | 1952 | 2663 | 1.364 | 3854 | 1.339 | 0.025 |
-| Liga | 11 | 13 | Pko Bp Ekstraklasa |  | 396 | 537 | 1.356 | 828 | 1.380 | -0.024 |
-| Liga | 12 | 2 | Campeonato Brasileiro Serie A |  | 274 | 371 | 1.354 | 704 | 1.237 | 0.117 |
-| Liga | 13 | 12 | Serie A |  | 1590 | 2145 | 1.349 | 8824 | 1.363 | -0.014 |
-| Liga | 14 | 7 | Chance Liga |  | 342 | 458 | 1.339 | 618 | 1.282 | 0.058 |
-| Liga | 15 | 10 | Liga Portugal |  | 828 | 1091 | 1.318 | 6442 | 1.296 | 0.021 |
-| Liga | 16 | 15 | Ligue 1 |  | 1998 | 2603 | 1.303 | 7980 | 1.337 | -0.034 |
-| Liga | 17 | 21 | Superliga |  | 1470 | 1903 | 1.295 | 3784 | 1.391 | -0.097 |
-| Liga | 18 | 19 | Laliga |  | 1588 | 2040 | 1.285 | 8870 | 1.337 | -0.053 |
-| Liga | 19 | 1 | J1 League |  | 204 | 256 | 1.255 | 378 | 1.122 | 0.133 |
-| Liga | 20 | 20 | Premier Liga |  | 2640 | 3241 | 1.228 | 5630 | 1.290 | -0.063 |
-| Liga | 21 | 11 | Super League 1 |  | 646 | 778 | 1.204 | 4708 | 1.198 | 0.007 |
-| Liga | 22 | 3 | Torneo Apertura |  | 224 | 246 | 1.098 | 422 | 0.993 | 0.105 |
-| Club | 1 | 5 | Saudi Pro League | Al-Nassr Football Club | 26 | 73 | 2.808 | 37 | 2.243 | 0.564 |
-| Club | 2 | 9 | Major League Soccer | Club Internacional de Fútbol Miami | 20 | 55 | 2.750 | 26 | 2.308 | 0.442 |
-| Club | 3 | 33 | Eredivisie | Ajax Amsterdam | 126 | 334 | 2.651 | 341 | 2.381 | 0.270 |
-| Club | 4 | 321 | Bundesliga | Bayern Munich | 152 | 399 | 2.625 | 323 | 2.854 | -0.229 |
-| Club | 5 | 250 | Saudi Pro League | Al-Hilal Saudi Football Club | 27 | 70 | 2.593 | 35 | 2.686 | -0.093 |
-| Club | 6 | 130 | Laliga | FC Barcelona | 60 | 153 | 2.550 | 467 | 2.495 | 0.055 |
-| Club | 7 | 308 | Eredivisie | PSV Eindhoven | 123 | 302 | 2.455 | 345 | 2.643 | -0.188 |
-| Club | 8 | 34 | Super League 1 | Olympiakos Syndesmos Filathlon Peiraios | 42 | 101 | 2.405 | 331 | 2.139 | 0.266 |
-| Club | 9 | 252 | Scottish Premiership | Celtic FC | 169 | 403 | 2.385 | 315 | 2.479 | -0.095 |
-| Club | 10 | 137 | Premier Liga | FC Shakhtar Donetsk | 49 | 116 | 2.367 | 128 | 2.320 | 0.047 |
-| Club | 11 | 2 | Chance Liga | FC Viktoria Plzen | 20 | 45 | 2.250 | 40 | 1.600 | 0.650 |
-| Club | 12 | 57 | Liga Portugal | Sporting CP | 40 | 89 | 2.225 | 398 | 2.030 | 0.195 |
-| Club | 13 | 260 | Premier League | Manchester City | 130 | 289 | 2.223 | 397 | 2.325 | -0.102 |
-| Club | 14 | 55 | Super Lig | Galatasaray | 86 | 191 | 2.221 | 369 | 2.022 | 0.199 |
-| Club | 15 | 78 | Premier Liga | Dynamo Kyiv | 67 | 148 | 2.209 | 189 | 2.074 | 0.135 |
-| Club | 23 | 10 | Super League | BSC Young Boys | 20 | 42 | 2.100 | 51 | 1.686 | 0.414 |
-| Club | 24 | 3 | Major League Soccer | Orlando City Soccer Club | 23 | 48 | 2.087 | 26 | 1.462 | 0.625 |
+| level | rank_adverse_gpm | rank_delta | league | league_country | club | adverse_matches | adverse_goals | adverse_goals_per_match | normal_matches | normal_goals_per_match | delta |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Total | 1 | 1 |  |  |  | 26716 | 36645 | 1.372 | 90612 | 1.378 | -0.007 |
+| Liga | 1 | 4 | Major League Soccer | United States |  | 388 | 624 | 1.608 | 1056 | 1.519 | 0.089 |
+| Liga | 2 | 5 | Saudi Pro League | Saudi Arabia |  | 506 | 789 | 1.559 | 544 | 1.474 | 0.085 |
+| Liga | 3 | 15 | Eredivisie | Netherlands |  | 2160 | 3302 | 1.529 | 6258 | 1.553 | -0.025 |
+| Liga | 4 | 18 | Bundesliga | Germany |  | 2378 | 3540 | 1.489 | 6114 | 1.538 | -0.050 |
+| Liga | 5 | 23 | Super League | Switzerland |  | 240 | 356 | 1.483 | 620 | 1.585 | -0.102 |
+| Liga | 6 | 6 | Super Liga Srbije | Serbia |  | 226 | 327 | 1.447 | 520 | 1.377 | 0.070 |
+| Liga | 7 | 9 | Super Lig | Türkiye |  | 1588 | 2282 | 1.437 | 6356 | 1.409 | 0.028 |
+| Liga | 8 | 19 | Jupiler Pro League | Belgium |  | 1670 | 2321 | 1.390 | 4726 | 1.441 | -0.051 |
+| Liga | 9 | 17 | Premier League | England |  | 2590 | 3554 | 1.372 | 8026 | 1.408 | -0.036 |
+| Liga | 10 | 10 | Scottish Premiership | Scotland |  | 1952 | 2663 | 1.364 | 3854 | 1.339 | 0.025 |
+| Liga | 11 | 14 | Pko Bp Ekstraklasa | Poland |  | 396 | 537 | 1.356 | 828 | 1.380 | -0.024 |
+| Liga | 12 | 2 | Campeonato Brasileiro Serie A | Brazil |  | 274 | 371 | 1.354 | 704 | 1.237 | 0.117 |
+| Liga | 13 | 13 | Serie A | Italy |  | 1590 | 2145 | 1.349 | 8824 | 1.363 | -0.014 |
+| Liga | 14 | 21 | Superliga | Denmark |  | 1104 | 1487 | 1.347 | 3372 | 1.402 | -0.055 |
+| Liga | 15 | 7 | Chance Liga | Czech Republic |  | 342 | 458 | 1.339 | 618 | 1.282 | 0.058 |
+| Liga | 16 | 11 | Liga Portugal | Portugal |  | 828 | 1091 | 1.318 | 6442 | 1.296 | 0.021 |
+| Liga | 17 | 16 | Ligue 1 | France |  | 1998 | 2603 | 1.303 | 7980 | 1.337 | -0.034 |
+| Liga | 18 | 8 | Premier Liga | Ukraine |  | 638 | 826 | 1.295 | 1806 | 1.256 | 0.039 |
+| Liga | 19 | 20 | Laliga | Spain |  | 1588 | 2040 | 1.285 | 8870 | 1.337 | -0.053 |
+| Liga | 20 | 1 | J1 League | Japan |  | 204 | 256 | 1.255 | 378 | 1.122 | 0.133 |
+| Liga | 21 | 22 | Premier Liga | Russia |  | 2002 | 2415 | 1.206 | 3824 | 1.306 | -0.100 |
+| Liga | 22 | 12 | Super League 1 | Greece |  | 646 | 778 | 1.204 | 4708 | 1.198 | 0.007 |
+| Liga | 23 | 24 | Superliga | Romania |  | 366 | 416 | 1.137 | 412 | 1.308 | -0.172 |
+| Liga | 24 | 3 | Torneo Apertura | Argentina |  | 224 | 246 | 1.098 | 422 | 0.993 | 0.105 |
+| Club | 1 | 5 | Saudi Pro League | Saudi Arabia | Al-Nassr Football Club | 26 | 73 | 2.808 | 37 | 2.243 | 0.564 |
+| Club | 2 | 9 | Major League Soccer | United States | Club Internacional de Fútbol Miami | 20 | 55 | 2.750 | 26 | 2.308 | 0.442 |
+| Club | 3 | 33 | Eredivisie | Netherlands | Ajax Amsterdam | 126 | 334 | 2.651 | 341 | 2.381 | 0.270 |
+| Club | 4 | 321 | Bundesliga | Germany | Bayern Munich | 152 | 399 | 2.625 | 323 | 2.854 | -0.229 |
+| Club | 5 | 250 | Saudi Pro League | Saudi Arabia | Al-Hilal Saudi Football Club | 27 | 70 | 2.593 | 35 | 2.686 | -0.093 |
+| Club | 6 | 130 | Laliga | Spain | FC Barcelona | 60 | 153 | 2.550 | 467 | 2.495 | 0.055 |
+| Club | 7 | 308 | Eredivisie | Netherlands | PSV Eindhoven | 123 | 302 | 2.455 | 345 | 2.643 | -0.188 |
+| Club | 8 | 34 | Super League 1 | Greece | Olympiakos Syndesmos Filathlon Peiraios | 42 | 101 | 2.405 | 331 | 2.139 | 0.266 |
+| Club | 9 | 252 | Scottish Premiership | Scotland | Celtic FC | 169 | 403 | 2.385 | 315 | 2.479 | -0.095 |
+| Club | 10 | 137 | Premier Liga | Ukraine | FC Shakhtar Donetsk | 49 | 116 | 2.367 | 128 | 2.320 | 0.047 |
+| Club | 11 | 2 | Chance Liga | Czech Republic | FC Viktoria Plzen | 20 | 45 | 2.250 | 40 | 1.600 | 0.650 |
+| Club | 12 | 57 | Liga Portugal | Portugal | Sporting CP | 40 | 89 | 2.225 | 398 | 2.030 | 0.195 |
+| Club | 13 | 260 | Premier League | England | Manchester City | 130 | 289 | 2.223 | 397 | 2.325 | -0.102 |
+| Club | 14 | 55 | Super Lig | Türkiye | Galatasaray | 86 | 191 | 2.221 | 369 | 2.022 | 0.199 |
+| Club | 15 | 78 | Premier Liga | Ukraine | Dynamo Kyiv | 67 | 148 | 2.209 | 189 | 2.074 | 0.135 |
 
-_(primeras 40 de 45 filas; completo en `q3_adverse_scoring_clubs_leagues.csv`)_
+_(primeras 40 de 47 filas; completo en `q3_adverse_scoring_clubs_leagues.csv`)_
 
 ## q4_weather_cards
 
@@ -181,18 +181,18 @@ _(primeras 40 de 45 filas; completo en `q3_adverse_scoring_clubs_leagues.csv`)_
 
 | attendance_level | side | appearances | minutes | goals_per_90 | assists_per_90 | g_a_per_90 | home_advantage_g_a_90 |
 |---|---|---|---|---|---|---|---|
-| Q1 (menor) | Local | 193326 | 13231895 | 0.1205 | 0.0937 | 0.2142 | 0.0009 |
-| Q1 (menor) | Visitante | 200067 | 13686592 | 0.1187 | 0.0946 | 0.2133 |  |
-| Q1 (menor) | Ambos | 393393 | 26918487 | 0.1196 | 0.0942 | 0.2138 |  |
-| Q2 | Local | 199021 | 13715586 | 0.1250 | 0.0978 | 0.2228 | 0.0143 |
-| Q2 | Visitante | 205882 | 14186521 | 0.1165 | 0.0920 | 0.2085 |  |
-| Q2 | Ambos | 404903 | 27902107 | 0.1206 | 0.0949 | 0.2155 |  |
-| Q3 | Local | 211227 | 14541953 | 0.1327 | 0.1046 | 0.2373 | 0.0256 |
-| Q3 | Visitante | 216870 | 14947019 | 0.1183 | 0.0933 | 0.2117 |  |
-| Q3 | Ambos | 428097 | 29488972 | 0.1254 | 0.0989 | 0.2243 |  |
-| Q4 (mayor) | Local | 235564 | 16169993 | 0.1730 | 0.1389 | 0.3120 | 0.1468 |
-| Q4 (mayor) | Visitante | 230283 | 15799902 | 0.0924 | 0.0729 | 0.1652 |  |
-| Q4 (mayor) | Ambos | 465847 | 31969895 | 0.1332 | 0.1063 | 0.2395 |  |
-| Todos | Local | 839138 | 57659427 | 0.1394 | 0.1101 | 0.2495 | 0.0507 |
-| Todos | Visitante | 853102 | 58620034 | 0.1110 | 0.0878 | 0.1988 |  |
-| Todos | Ambos | 1692240 | 116279461 | 0.1251 | 0.0989 | 0.2239 |  |
+| Q1 (menor) | Local | 198837 | 13768961 | 0.1479 | 0.1168 | 0.2647 | 0.0852 |
+| Q1 (menor) | Visitante | 187436 | 12954974 | 0.1005 | 0.0790 | 0.1795 |  |
+| Q1 (menor) | Ambos | 386273 | 26723935 | 0.1249 | 0.0985 | 0.2234 |  |
+| Q2 | Local | 208748 | 14444399 | 0.1444 | 0.1144 | 0.2588 | 0.0837 |
+| Q2 | Visitante | 206554 | 14282403 | 0.0977 | 0.0774 | 0.1751 |  |
+| Q2 | Ambos | 415302 | 28726802 | 0.1212 | 0.0960 | 0.2172 |  |
+| Q3 | Local | 211452 | 14495135 | 0.1407 | 0.1113 | 0.2519 | 0.0637 |
+| Q3 | Visitante | 210900 | 14450400 | 0.1052 | 0.0830 | 0.1882 |  |
+| Q3 | Ambos | 422352 | 28945535 | 0.1230 | 0.0972 | 0.2201 |  |
+| Q4 (mayor) | Local | 211959 | 14397305 | 0.1257 | 0.0992 | 0.2249 | -0.0006 |
+| Q4 (mayor) | Visitante | 216265 | 14708541 | 0.1249 | 0.1007 | 0.2255 |  |
+| Q4 (mayor) | Ambos | 428224 | 29105846 | 0.1253 | 0.1000 | 0.2252 |  |
+| Todos | Local | 830996 | 57105800 | 0.1396 | 0.1103 | 0.2499 | 0.0573 |
+| Todos | Visitante | 821155 | 56396318 | 0.1073 | 0.0853 | 0.1926 |  |
+| Todos | Ambos | 1652151 | 113502118 | 0.1236 | 0.0979 | 0.2215 |  |

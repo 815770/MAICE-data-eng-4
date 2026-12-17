@@ -7,9 +7,9 @@ CREATE SCHEMA IF NOT EXISTS analytics;
 
 -- Meteorología clasificada: orden de las bandas y definición de "condición adversa".
 -- Un partido es adverso si se cumple al menos uno de:
---   * precipitación: lluvia media >= 2,5 mm/h, o condición Meteostat de lluvia fuerte, nieve,
---     aguanieve, granizo o tormenta;
---   * viento: >= 29 km/h (Beaufort 6 o más);
+--   * precipitación: lluvia media >= 2,5 mm/h, o condición Meteostat de lluvia (Rain o más intensa),
+--     nieve, aguanieve, granizo o tormenta; no cuentan Light Rain ni Rain Shower;
+--   * viento: >= 29 km/h (Beaufort 5 o más);
 --   * temperatura extrema: < 5 °C o >= 28 °C.
 -- Si falta un componente (p. ej. precipitación NULL) no se presupone ni bueno ni malo: solo cuenta
 -- lo que se ha medido.
