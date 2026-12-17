@@ -1,3 +1,13 @@
+x-app: &app
+  build: .
+  image: football-app
+  depends_on:
+    postgres:
+      condition: service_healthy
+
+x-mart-url: &mart_url
+  MART_URL: postgresql://${POSTGRES_USER:-football}:${POSTGRES_PASSWORD:-football_pass}@postgres:5432/${POSTGRES_DB:-football_dw}
+
 services:
   postgres:
     image: postgres:16
@@ -18,6 +28,53 @@ services:
       interval: 5s
       timeout: 5s
       retries: 10
+
+  # ETL: solo se arranca bajo demanda (docker compose run --rm etl ...)
+  etl:
+    <<: *app
+    profiles: ["etl"]
+    environment:
+      PGHOST: postgres
+      PGPORT: 5432
+      POSTGRES_USER: ${POSTGRES_USER:-football}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-football_pass}
+      POSTGRES_DB: ${POSTGRES_DB:-football_dw}
+      KAGGLE_USERNAME: ${KAGGLE_USERNAME:-}
+      KAGGLE_KEY: ${KAGGLE_KEY:-}
+      DUCKDB_MEMORY_LIMIT: ${DUCKDB_MEMORY_LIMIT:-4GB}
+    volumes:
+      - ./datasets:/app/datasets
+      - ./data:/app/data
+      - ./work:/app/work
+
+  # Parte 5: reverse ETL bajo demanda (docker compose run --rm reverse_etl)
+  reverse_etl:
+    <<: *app
+    profiles: ["part5"]
+    command: python part5/reverse_etl.py
+    environment: *mart_url
+    volumes:
+      - ./part5:/app/part5
+
+  api:
+    <<: *app
+    profiles: ["part5"]
+    command: uvicorn part5.api:app --host 0.0.0.0 --port 8000 --reload
+    environment: *mart_url
+    volumes:
+      - ./part5:/app/part5
+    ports:
+      - "8000:8000"
+
+  dashboard:
+    <<: *app
+    profiles: ["part5"]
+    command: streamlit run part5/dashboard.py --server.address 0.0.0.0 --server.port 8501 --server.headless true
+    environment: *mart_url
+    volumes:
+      - ./part5:/app/part5
+    ports:
+      - "8501:8501"
 
 volumes:
   pgdata:
