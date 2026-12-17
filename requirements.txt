@@ -2,3 +2,5 @@ duckdb==2.0.1
 psycopg[binary]==3.3.10
 pytest==9.2.0
 kagglehub==1.0.3
+great-expectations>=1.3.0,<2.0.0
+sqlalchemy>=2.0.0
