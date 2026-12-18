@@ -1,0 +1,71 @@
+competition_key,tm_competition_id,name,type
+1,A1,Bundesliga,domestic_league
+2,AFAC,Afc Asian Cup,national_team_competition
+3,AFCN,Africa Cup Of Nations,national_team_competition
+4,ARG1,Torneo Apertura,domestic_league
+5,AUS1,A League Men,domestic_league
+6,BE1,Jupiler Pro League,domestic_league
+7,BESC,Volkswagen Supercup,other
+8,BPO4,Jupiler Pro League Relegation Play Offs,other
+9,BRA1,Campeonato Brasileiro Serie A,domestic_league
+10,C1,Super League,domestic_league
+11,CDR,Copa Del Rey,domestic_cup
+12,CGB,Desconocido,
+13,CIT,Italy Cup,domestic_cup
+14,CL,Uefa Champions League,international_cup
+15,CLQ,Uefa Champions League Qualifying,international_cup
+16,COL1,Desconocido,
+17,COPA,Copa America,national_team_competition
+18,DFB,Dfb Pokal,domestic_cup
+19,DFL,Franz Beckenbauer Supercup,other
+20,DK1,Superliga,domestic_league
+21,DKP,Oddset Pokalen,domestic_cup
+22,ECLQ,Uefa Conference League Qualifying,other
+23,EJPL,Jupiler Pro League Playoff I,other
+24,EL,Uefa Europa League,other
+25,ELQ,Uefa Europa League Qualifying,other
+26,ES1,Laliga,domestic_league
+27,EURO,Uefa Euro,national_team_competition
+28,FAC,Fa Cup,domestic_cup
+29,FIWC,World Cup,national_team_competition
+30,FR1,Ligue 1,domestic_league
+31,FRCH,Trophee Des Champions,other
+32,GB1,Premier League,domestic_league
+33,GBCS,Community Shield,other
+34,GR1,Super League 1,domestic_league
+35,GRP,Kypello Elladas,domestic_cup
+36,IT1,Serie A,domestic_league
+37,JAP1,J1 League,domestic_league
+38,KLUB,Desconocido,
+39,KR1,Supersport Hnl,domestic_league
+40,L1,Bundesliga,domestic_league
+41,MEX1,Liga Mx Clausura,domestic_league
+42,MLS1,Major League Soccer,domestic_league
+43,NL1,Eredivisie,domestic_league
+44,NLP,Knvb Beker,domestic_cup
+45,NLSC,Johan Cruijff Schaal,other
+46,NO1,Eliteserien,domestic_league
+47,PL1,Pko Bp Ekstraklasa,domestic_league
+48,PO1,Liga Portugal,domestic_league
+49,POBE,Jupiler Pro League Europe Play Offs,other
+50,POCP,Desconocido,
+51,POSU,Supercup Candido De Oliveira,other
+52,RO1,Superliga,domestic_league
+53,RSK1,K League 1,domestic_league
+54,RU1,Premier Liga,domestic_league
+55,RUP,Russian Cup,domestic_cup
+56,RUSS,Russian Super Cup,other
+57,SA1,Saudi Pro League,domestic_league
+58,SC1,Scottish Premiership,domestic_league
+59,SCI,Supercoppa Italiana,other
+60,SE1,Allsvenskan,domestic_league
+61,SER1,Super Liga Srbije,domestic_league
+62,SFA,Scottish Fa Cup,domestic_cup
+63,SUC,Supercopa,other
+64,TR1,Super Lig,domestic_league
+65,TS1,Chance Liga,domestic_league
+66,UCOL,Uefa Conference League,other
+67,UKR1,Premier Liga,domestic_league
+68,UKRP,Ukrainian Cup,domestic_cup
+69,UKRS,Desconocido,
+70,USC,Uefa Super Cup,international_cup

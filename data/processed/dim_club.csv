@@ -1,0 +1,3278 @@
+club_key,tm_club_id,name,country,domestic_league
+1,1,1.FC Saarbrücken,Germany,
+2,2,1.FC Kaiserslautern,Germany,
+3,3,1.FC Köln,Germany,Bundesliga
+4,4,1.FC Nuremberg,Germany,Bundesliga
+5,5,AC Milan,Italy,Serie A
+6,6,Adanaspor,Türkiye,Super Lig
+7,7,Al Ahly FC,,
+8,8,Alemannia Aachen,Germany,
+9,9,PS Kalamata,Greece,
+10,10,Arminia Bielefeld,Germany,Bundesliga
+11,11,Arsenal FC,England,Premier League
+12,12,Associazione Sportiva Roma,Italy,Serie A
+13,13,Atlético de Madrid,Spain,Laliga
+14,14,Austria Vienna,Austria,Bundesliga
+15,15,Bayer 04 Leverkusen,Germany,Bundesliga
+16,16,Borussia Dortmund,Germany,Bundesliga
+17,18,Borussia Mönchengladbach,Germany,Bundesliga
+18,19,Brescia Calcio,Italy,Serie A
+19,20,Bursaspor,Türkiye,Super Lig
+20,21,Chemnitzer FC,Germany,
+21,22,Derby County,England,
+22,23,Eintracht Braunschweig,Germany,Bundesliga
+23,24,Eintracht Frankfurt,Germany,Bundesliga
+24,25,FC Energie Cottbus,Germany,
+25,26,FC Basel 1893,Switzerland,Super League
+26,27,Bayern Munich,Germany,Bundesliga
+27,29,Everton FC,England,Premier League
+28,30,FC Hansa Rostock,Germany,
+29,31,Liverpool FC,England,Premier League
+30,33,FC Schalke 04,Germany,Bundesliga
+31,35,FC St. Pauli,Germany,Bundesliga
+32,36,Fenerbahce,Türkiye,Super Lig
+33,38,Fortuna Düsseldorf,Germany,Bundesliga
+34,39,1.FSV Mainz 05,Germany,Bundesliga
+35,40,FC Girondins Bordeaux,France,Ligue 1
+36,41,Hamburger SV,Germany,Bundesliga
+37,42,Hannover 96,Germany,Bundesliga
+38,43,Heart of Midlothian FC,Scotland,Scottish Premiership
+39,44,Hertha BSC,Germany,Bundesliga
+40,46,Inter Milan,Italy,Serie A
+41,47,Iraklis Thessaloniki,Greece,Super League 1
+42,48,Karlsruher SC,Germany,
+43,52,MSV Duisburg,Germany,
+44,53,OFK Beograd,Serbia,Super Liga Srbije
+45,56,Rot-Weiss Essen,Germany,
+46,57,Rot-Weiß Oberhausen,Germany,
+47,58,RSC Anderlecht,Belgium,Jupiler Pro League
+48,60,SC Freiburg,Germany,Bundesliga
+49,61,Servette FC,Switzerland,Super League
+50,62,SK Slavia Prague,Czech Republic,Chance Liga
+51,63,Sportfreunde Siegen,Germany,
+52,64,SV 07 Elversberg,Germany,
+53,65,SpVgg Greuther Fürth,Germany,Bundesliga
+54,66,SpVgg Unterhaching,Germany,
+55,68,SSV Reutlingen 05,Germany,
+56,69,SSV Ulm 1846,Germany,
+57,71,Stuttgarter Kickers,Germany,
+58,72,TSV 1860 Munich,Germany,
+59,76,Vålerengens Idrettsforening,Norway,Eliteserien
+60,77,Vardar Skopje,,
+61,78,VfB Lübeck,Germany,
+62,79,VfB Stuttgart,Germany,Bundesliga
+63,80,VfL Bochum,Germany,Bundesliga
+64,81,VfL Osnabrück,Germany,
+65,82,VfL Wolfsburg,Germany,Bundesliga
+66,83,VfR Aalen,Germany,
+67,84,Debreceni VSC,,
+68,85,SV Waldhof Mannheim,Germany,
+69,86,SV Werder Bremen,Germany,Bundesliga
+70,88,Widzew Lodz,Poland,Pko Bp Ekstraklasa
+71,89,1.FC Union Berlin,Germany,Bundesliga
+72,90,SV Babelsberg 03,Germany,
+73,91,Preußen Münster,Germany,
+74,92,SC Fortuna Köln,Germany,
+75,93,SC Verl,Germany,
+76,94,FC Erzgebirge Aue,Germany,
+77,95,KFC Uerdingen 05,Germany,
+78,96,SV Wilhelmshaven,Germany,
+79,97,SG Wattenscheid 09,Germany,
+80,103,1.FC Schweinfurt 05,Germany,
+81,104,SV Eintracht Trier 05,Germany,
+82,105,SV Darmstadt 98,Germany,Bundesliga
+83,107,Kickers Offenbach,Germany,
+84,108,SV Wehen Wiesbaden,Germany,
+85,109,SSV Jahn Regensburg,Germany,
+86,110,SV Wacker Burghausen,Germany,
+87,111,Rot-Weiß Erfurt,Germany,
+88,113,FC Carl Zeiss Jena,Germany,
+89,114,Beşiktaş Jimnastik Kulübü,Türkiye,Super Lig
+90,115,FC Oberneuland,Germany,
+91,117,Eintracht Norderstedt,Germany,
+92,119,Maccabi Tel Aviv,,
+93,120,Kocaelispor,Türkiye,Super Lig
+94,121,FK Dinamo Moskva,Russia,Premier Liga
+95,122,Sportklub Puntigamer Sturm Graz,Austria,Bundesliga
+96,124,Rangers FC,Scotland,Scottish Premiership
+97,126,Caykur Rizespor,Türkiye,Super Lig
+98,127,SC Paderborn 07,Germany,Bundesliga
+99,128,AO Xanthi,Greece,Super League 1
+100,129,SG Dynamo Dresden,Germany,
+101,130,Parma Calcio 1913,Italy,Serie A
+102,131,FC Barcelona,Spain,Laliga
+103,132,NAC Breda,Netherlands,Eredivisie
+104,133,SC Cambuur Leeuwarden,Netherlands,Eredivisie
+105,134,Xerez CD,Spain,
+106,141,Galatasaray,Türkiye,Super Lig
+107,142,Real Zaragoza,Spain,Laliga
+108,144,HNK Rijeka,Croatia,Supersport Hnl
+109,148,Tottenham Hotspur,England,Premier League
+110,150,Real Betis Balompié,Spain,Laliga
+111,152,Samsunspor,Türkiye,Super Lig
+112,156,Levski Sofia,,
+113,157,KAA Gent,Belgium,Jupiler Pro League
+114,158,VfR Wormatia Worms,Germany,
+115,159,Red Star Belgrade,Serbia,Super Liga Srbije
+116,162,AS Monaco,France,Ligue 1
+117,163,FC Vaduz,,
+118,164,Blackburn Rovers,England,
+119,167,FC Augsburg,Germany,Bundesliga
+120,168,Zaglebie Lubin,Poland,Pko Bp Ekstraklasa
+121,169,Panionios Athens,Greece,Super League 1
+122,170,Rapid Vienna,Austria,Bundesliga
+123,171,Real Murcia CF,Spain,
+124,172,Royal Charleroi Sporting Club,Belgium,Jupiler Pro League
+125,173,Odense Boldklub,Denmark,Superliga
+126,180,Southampton FC,England,Premier League
+127,187,1.FC Magdeburg,Germany,
+128,189,Club Atlético Boca Juniors,Argentina,Torneo Apertura
+129,190,FC Copenhagen,Denmark,Superliga
+130,192,Roda JC Kerkrade,Netherlands,Eredivisie
+131,195,Rosenborg Ballklub,Norway,Eliteserien
+132,197,AC Sparta Prague,Czech Republic,Chance Liga
+133,199,Sport Club Corinthians Paulista,Brazil,Campeonato Brasileiro Serie A
+134,200,FC Utrecht,Netherlands,Eredivisie
+135,202,FC Groningen,Netherlands,Eredivisie
+136,204,Lierse SK (- 2018),Belgium,Jupiler Pro League
+137,206,Bröndby IF,Denmark,Superliga
+138,208,CSKA-Sofia,,
+139,209,Club Atlético River Plate,Argentina,Torneo Apertura
+140,210,Grêmio Foot-Ball Porto Alegrense,Brazil,Campeonato Brasileiro Serie A
+141,215,Bonner SC,Germany,
+142,218,San Jose Earthquakes,United States,Major League Soccer
+143,220,FC Gütersloh,Germany,
+144,221,Santos Futebol Clube,Brazil,Campeonato Brasileiro Serie A
+145,222,BFC Dynamo,Germany,
+146,223,HNK Sibenik,Croatia,Supersport Hnl
+147,232,FK Spartak Moskva,Russia,Premier Liga
+148,234,Feyenoord Rotterdam,Netherlands,Eredivisie
+149,235,RKC Waalwijk,Netherlands,Eredivisie
+150,237,RCD Mallorca,Spain,Laliga
+151,238,Lech Poznan,Poland,Pko Bp Ekstraklasa
+152,239,Viking Fotballklubb,Norway,Eliteserien
+153,242,FC Winterthur,Switzerland,Super League
+154,244,Olympique Marseille,France,Ligue 1
+155,247,SV Meppen,Germany,
+156,252,Genoa CFC,Italy,Serie A
+157,253,Torpedo Kutaisi,,
+158,254,SV Sandhausen,Germany,
+159,255,Legia Warszawa,Poland,Pko Bp Ekstraklasa
+160,257,FC St. Gallen 1879,Switzerland,Super League
+161,260,FC Zürich,Switzerland,Super League
+162,265,Panathinaikos Athlitikos Omilos,Greece,Super League 1
+163,266,SV Ried,Austria,Bundesliga
+164,267,Idrettsklubben Start,Norway,Eliteserien
+165,269,Holstein Kiel,Germany,Bundesliga
+166,271,Litex Lovech,,
+167,272,Allmänna Idrottsklubben,Sweden,Allsvenskan
+168,273,Stade Rennais FC,France,Ligue 1
+169,275,FSV Zwickau,Germany,
+170,276,Hellas Verona,Italy,Serie A
+171,279,Ferencvárosi TC,,
+172,281,Manchester City,England,Premier League
+173,282,FK Sarajevo,,
+174,288,Club Estudiantes de La Plata,Argentina,Torneo Apertura
+175,289,Sunderland AFC,England,Premier League
+176,290,AJ Auxerre,France,Ligue 1
+177,293,FSV Frankfurt,Germany,
+178,294,SL Benfica,Portugal,Liga Portugal
+179,299,Wuppertaler SV,Germany,
+180,301,FCSB,Romania,Superliga
+181,306,SC Heerenveen,Netherlands,Eredivisie
+182,311,Football Club Pohang Steelers,"Korea, South",K League 1
+183,312,FC Dinamo 1948,Romania,Superliga
+184,316,Grazer AK 1902,Austria,Bundesliga
+185,317,FC Twente Enschede,Netherlands,Eredivisie
+186,318,Ruch Chorzow,Poland,
+187,321,FC Sion,Switzerland,Super League
+188,322,Yverdon Sport FC,Switzerland,Super League
+189,324,Pogon Szczecin,Poland,Pko Bp Ekstraklasa
+190,327,NK Osijek,Croatia,Supersport Hnl
+191,329,Sliema Wanderers,,
+192,330,Clube Atlético Mineiro,Brazil,Campeonato Brasileiro Serie A
+193,331,CA Osasuna,Spain,Laliga
+194,332,AS Bari,Italy,
+195,333,Club Atlético Lanús,Argentina,Torneo Apertura
+196,336,Sporting CP,Portugal,Liga Portugal
+197,337,Birmingham City,England,
+198,338,Dynamo Kyiv,Ukraine,Premier Liga
+199,339,Dnipro Dnipropetrovsk (-2020),Ukraine,Premier Liga
+200,345,TSG Pfeddersheim,Germany,
+201,347,FC Metz,France,Ligue 1
+202,349,Barnsley FC,England,
+203,350,Sheffield United,England,Premier League
+204,352,Swindon Town,England,
+205,353,Lillestrøm Sportsklubb,Norway,Eliteserien
+206,354,KV Mechelen,Belgium,Jupiler Pro League
+207,355,Bolton Wanderers,England,
+208,358,Charlton Athletic,England,
+209,362,Akademisk Boldklub,Denmark,
+210,364,Germania Halberstadt,Germany,
+211,365,Spartak Trnava,,
+212,366,Real Valladolid CF,Spain,Laliga
+213,367,Rayo Vallecano,Spain,Laliga
+214,368,Sevilla FC,Spain,Laliga
+215,369,Lyngby Boldklub,Denmark,Superliga
+216,370,Aberdeen FC,Scotland,Scottish Premiership
+217,371,Celtic FC,Scotland,Scottish Premiership
+218,373,KSV Hessen Kassel,Germany,
+219,377,FC Baník Ostrava a.s.,Czech Republic,Chance Liga
+220,379,West Ham United,England,Premier League
+221,380,US Salernitana 1919,Italy,Serie A
+222,383,PSV Eindhoven,Netherlands,Eredivisie
+223,384,MVV Maastricht,Netherlands,
+224,385,Fortuna Sittardia Combinatie,Netherlands,Eredivisie
+225,398,Società Sportiva Lazio S.p.A.,Italy,Serie A
+226,399,Leeds United,England,Premier League
+227,403,Willem II Tilburg,Netherlands,Eredivisie
+228,404,FC Den Bosch,Netherlands,
+229,405,Aston Villa,England,Premier League
+230,408,Ascoli Calcio,Italy,
+231,409,Fußballclub Red Bull Salzburg,Austria,Bundesliga
+232,410,Udinese Calcio,Italy,Serie A
+233,413,LASK,Austria,Bundesliga
+234,415,FC Toulouse,France,Ligue 1
+235,416,Torino FC,Italy,Serie A
+236,417,OGC Nice,France,Ligue 1
+237,418,Real Madrid,Spain,Laliga
+238,419,GNK Dinamo Zagreb,Croatia,Supersport Hnl
+239,420,RNK Split,Croatia,
+240,422,Wisla Kraków,Poland,
+241,428,Górnik Zabrze,Poland,Pko Bp Ekstraklasa
+242,429,Apollon Limassol,,
+243,430,ACF Fiorentina,Italy,Serie A
+244,431,SC Victoria Hamburg,Germany,
+245,432,Chicago Fire Soccer Club,United States,Major League Soccer
+246,433,FC Koper,,
+247,434,FC Luzern,Switzerland,Super League
+248,440,Hallescher FC,Germany,
+249,441,Apollon Smyrnis,Greece,Super League 1
+250,442,FSV Salmrohr,Germany,
+251,443,Vejle Boldklub,Denmark,Superliga
+252,444,BK Frem,Denmark,
+253,447,HNK Hajduk Split,Croatia,Supersport Hnl
+254,448,FK Vojvodina Novi Sad,Serbia,Super Liga Srbije
+255,449,Trabzonspor,Türkiye,Super Lig
+256,450,FK Dukla Prague,Czech Republic,Chance Liga
+257,452,BSC Young Boys,Switzerland,Super League
+258,455,FC Rapid 1923,Romania,Superliga
+259,456,HNK Vukovar 1991,Croatia,Supersport Hnl
+260,458,Palermo FC,Italy,Serie A
+261,459,FC 08 Homburg,Germany,
+262,465,St. Mirren FC,Scotland,Scottish Premiership
+263,466,Preston North End,England,
+264,467,NEC Nijmegen,Netherlands,Eredivisie
+265,468,Sparta Rotterdam,Netherlands,Eredivisie
+266,472,UD Las Palmas,Spain,Laliga
+267,475,Sint-Truidense VV,Belgium,Jupiler Pro League
+268,476,TSV Havelse,Germany,
+269,490,FSV Wacker Nordhausen,Germany,
+270,496,Malmö Fotbollförening,Sweden,Allsvenskan
+271,497,1.FC Lokomotive Leipzig,Germany,
+272,498,KSC Lokeren (- 2020),Belgium,Jupiler Pro League
+273,499,Vitesse Arnhem,Netherlands,Eredivisie
+274,500,Helmond Sport,Netherlands,
+275,501,Fotballklubben Bodø/Glimt,Norway,Eliteserien
+276,503,FC Admira Wacker Mödling,Austria,
+277,504,Grasshopper Club Zurich,Switzerland,Super League
+278,506,Juventus FC,Italy,Serie A
+279,511,Dundee FC,Scotland,Scottish Premiership
+280,512,Stoke City,England,Premier League
+281,520,Cercle Brugge,Belgium,Jupiler Pro League
+282,524,Gaziantepspor (- 2020),Türkiye,Super Lig
+283,527,Football Club Lausanne-Sport,Switzerland,Super League
+284,533,TSG 1899 Hoffenheim,Germany,Bundesliga
+285,534,Pelister Bitola,,
+286,535,Sileks Kratovo,,
+287,537,S. A. F. Botafogo,Brazil,Campeonato Brasileiro Serie A
+288,540,Slovan Bratislava,,
+289,543,Wolverhampton Wanderers,England,Premier League
+290,546,FC Schönberg 95,Germany,
+291,553,Ionikos Nikeas,Greece,Super League 1
+292,562,FSV Optik Rathenow,Germany,
+293,566,Beerschot AC,Belgium,Jupiler Pro League
+294,583,Paris Saint-Germain,France,Ligue 1
+295,584,Berliner AK 07,Germany,
+296,585,São Paulo Futebol Clube,Brazil,Campeonato Brasileiro Serie A
+297,588,FC Dinamo City,,
+298,589,Antalyaspor,Türkiye,Super Lig
+299,593,Kyoto Purple Sanga,Japan,J1 League
+300,595,SC Bastia,France,Ligue 1
+301,596,Gamba Osaka,Japan,J1 League
+302,599,NK Varazdin,Croatia,Supersport Hnl
+303,601,KV Kortrijk,Belgium,Jupiler Pro League
+304,602,FK Zalgiris Vilnius,,
+305,603,Cardiff City,England,Premier League
+306,605,Aris Thessalonikis,Greece,Super League 1
+307,607,Venezia FC,Italy,Serie A
+308,609,Cruzeiro Esporte Clube,Brazil,Campeonato Brasileiro Serie A
+309,610,Ajax Amsterdam,Netherlands,Eredivisie
+310,614,Clube de Regatas do Flamengo,Brazil,Campeonato Brasileiro Serie A
+311,618,AS Saint-Étienne,France,Ligue 1
+312,621,Athletic Bilbao,Spain,Laliga
+313,623,Red Bull New York,United States,Major League Soccer
+314,626,New England Revolution,United States,Major League Soccer
+315,628,FK Velez Mostar,,
+316,630,Racing Santander,Spain,
+317,631,Chelsea FC,England,Premier League
+318,634,MTK Budapest,,
+319,640,SDO Bussum,Netherlands,
+320,641,Middlesbrough FC,England,Premier League
+321,642,De Graafschap Doetinchem,Netherlands,Eredivisie
+322,648,CD Tenerife,Spain,
+323,653,Omilos Filathlon Irakliou FC,Greece,Super League 1
+324,656,Al-Sadd SC,,
+325,657,SV Linx,Germany,
+326,660,FC Shakhtar Donetsk,Ukraine,Premier Liga
+327,663,Dinamo Tbilisi,,
+328,666,Real Jaén CF,Spain,
+329,667,RC Strasbourg Alsace,France,Ligue 1
+330,668,Sportfreunde Lotte,Germany,
+331,669,FK Partizan Belgrade,Serbia,Super Liga Srbije
+332,672,JEF United,Japan,J1 League
+333,675,Slavia Sofia,,
+334,677,Ipswich Town,England,Premier League
+335,678,Aarhus GF,Denmark,Superliga
+336,679,Clube Atlético Paranaense,Brazil,Campeonato Brasileiro Serie A
+337,681,Real Sociedad,Spain,Laliga
+338,683,Olympiakos Syndesmos Filathlon Peiraios,Greece,Super League 1
+339,687,Molde Fotballklubb,Norway,Eliteserien
+340,697,FC Slovan Liberec,Czech Republic,Chance Liga
+341,698,Bristol City,England,
+342,699,Helsingborgs IF,Sweden,
+343,703,Nottingham Forest,England,Premier League
+344,704,Foggia Calcio,Italy,
+345,708,Újpest FC,,
+346,709,Budapest Honvéd FC,,
+347,710,NK Celje,,
+348,713,BATE Borisov,,
+349,714,RCD Espanyol Barcelona,Spain,Laliga
+350,715,"Bohemians Praha 1905, a.s.",Czech Republic,Chance Liga
+351,720,FC Porto,Portugal,Liga Portugal
+352,723,Almere City FC,Netherlands,Eredivisie
+353,724,FC Volendam,Netherlands,Eredivisie
+354,726,FK Pirmasens,Germany,
+355,738,Le Havre AC,France,Ligue 1
+356,749,FC Empoli,Italy,Serie A
+357,750,FC Sochaux-Montbéliard,France,Ligue 1
+358,752,SpVgg Bayreuth,Germany,
+359,759,Slask Wroclaw,Poland,Pko Bp Ekstraklasa
+360,762,Newcastle United,England,Premier League
+361,767,SV Lippstadt 08,Germany,
+362,776,Coritiba Foot Ball Club,Brazil,Campeonato Brasileiro Serie A
+363,779,MFK Kosice,,
+364,786,AEL Limassol,,
+365,788,FK Napredak Krusevac,Serbia,Super Liga Srbije
+366,789,NK Rudar Velenje,,
+367,790,NK Maribor,,
+368,798,Excelsior Rotterdam,Netherlands,Eredivisie
+369,800,Atalanta BC,Italy,Serie A
+370,801,Idrottsföreningen Kamraterna Göteborg,Sweden,Allsvenskan
+371,810,Hapoel Haifa,,
+372,813,Columbus Crew,United States,Major League Soccer
+373,814,FK Teplice,Czech Republic,Chance Liga
+374,817,Achilles Veen,Netherlands,
+375,820,Gençlerbirliği Spor Kulübü,Türkiye,Super Lig
+376,825,Eskisehirspor,Türkiye,Super Lig
+377,826,RC Lens,France,Ligue 1
+378,828,Urawa Red Diamonds,Japan,J1 League
+379,829,Omonia Nicosia,,
+380,830,Club Atlético Banfield,Argentina,Torneo Apertura
+381,833,Denizlispor,Türkiye,Super Lig
+382,834,TSG Balingen,Germany,
+383,839,AC Perugia Calcio,Italy,
+384,853,F91 Dudelange,,
+385,855,EA Guingamp,France,Ligue 1
+386,862,Chievo Verona,Italy,Serie A
+387,865,FC Midtjylland,Denmark,Superliga
+388,868,MKE Ankaragücü,Türkiye,Super Lig
+389,873,Crystal Palace,England,Premier League
+390,875,Adelaide United,Australia,A League Men
+391,897,Deportivo de La Coruña,Spain,Laliga
+392,899,Walsall FC,England,
+393,903,Hibernian FC,Scotland,Scottish Premiership
+394,907,TuS Dassendorf,Germany,
+395,912,VfR Neumünster,Germany,
+396,920,Derry City,,
+397,924,Istanbulspor,Türkiye,Super Lig
+398,928,Club Atlético Platense,Argentina,Torneo Apertura
+399,931,Fulham FC,England,Premier League
+400,932,"Футбольный клуб ""Локомотив"" Москва",Russia,Premier Liga
+401,935,FC Pasching,Austria,
+402,938,FC Thun,Switzerland,Super League
+403,940,Celta de Vigo,Spain,Laliga
+404,941,FC Viktoria Plzen,Czech Republic,Chance Liga
+405,943,Yokohama FC,Japan,J1 League
+406,947,Boldklubben af 1893,Denmark,
+407,951,FC 08 Villingen,Germany,
+408,952,UTA Arad,Romania,Superliga
+409,964,AO FK Zenit Sankt-Peterburg,Russia,Premier Liga
+410,967,Cherno More Varna,,
+411,968,KVC Westerlo,Belgium,Jupiler Pro League
+412,969,Montpellier HSC,France,Ligue 1
+413,970,Perth Glory,Australia,A League Men
+414,971,Scarborough Athletic,England,
+415,972,Yeovil Town,England,
+416,976,CF União Madeira (-2021),Portugal,Liga Portugal
+417,978,Club de Regatas Vasco da Gama,Brazil,Campeonato Brasileiro Serie A
+418,979,Moreirense FC,Portugal,Liga Portugal
+419,980,APO Fostiras,Greece,
+420,982,CD Nacional,Portugal,Liga Portugal
+421,984,West Bromwich Albion,England,Premier League
+422,985,Manchester United,England,Premier League
+423,986,Cambridge United,England,
+424,987,Motherwell FC,Scotland,Scottish Premiership
+425,988,Oxford United,England,
+426,989,AFC Bournemouth,England,Premier League
+427,990,Coventry City,England,
+428,991,Milton Keynes Dons,England,
+429,993,Córdoba CF,Spain,Laliga
+430,995,FC Nantes,France,Ligue 1
+431,996,TuS Koblenz,Germany,
+432,999,NK Istra 1961,Croatia,Supersport Hnl
+433,1002,FC Flora Tallinn,,
+434,1003,Leicester City,England,Premier League
+435,1004,FK Zeta Golubovac,,
+436,1005,US Lecce,Italy,Serie A
+437,1008,HJK Helsinki,,
+438,1010,Watford FC,England,Premier League
+439,1011,Halmstads BK,Sweden,Allsvenskan
+440,1017,Hapoel Tel Aviv,,
+441,1020,Portsmouth FC,England,
+442,1022,Cerezo Osaka,Japan,J1 League
+443,1023,Sociedade Esportiva Palmeiras,Brazil,Campeonato Brasileiro Serie A
+444,1025,Bologna Football Club 1909,Italy,Serie A
+445,1027,Bradford City,England,
+446,1028,Millwall FC,England,
+447,1029,Club Atlético Vélez Sársfield,Argentina,Torneo Apertura
+448,1030,Asociación Atlética Argentinos Juniors,Argentina,Torneo Apertura
+449,1031,Luton Town,England,Premier League
+450,1032,Reading FC,England,Premier League
+451,1033,Valur Reykjavík,,
+452,1034,Grimsby Town,England,
+453,1035,Sheffield Wednesday,England,
+454,1038,UC Sampdoria,Italy,Serie A
+455,1039,Queens Park Rangers,England,Premier League
+456,1041,Olympique Lyon,France,Ligue 1
+457,1042,Crewe Alexandra,England,
+458,1043,Skonto Riga (- 2016),,
+459,1044,Djurgårdens Idrottsförening,Sweden,Allsvenskan
+460,1045,Notts County,England,
+461,1047,Como 1907,Italy,Serie A
+462,1049,Valencia CF,Spain,Laliga
+463,1050,Villarreal CF,Spain,Laliga
+464,1051,Coalville Town,England,
+465,1053,Aalborg BK,Denmark,Superliga
+466,1057,Bryne FK,Norway,Eliteserien
+467,1058,Odds BK,Norway,
+468,1059,Hammarby IF,Sweden,Allsvenskan
+469,1060,Colchester United,England,
+470,1061,Los Angeles Galaxy,United States,Major League Soccer
+471,1062,S-Pulse,Japan,J1 League
+472,1063,Viborg FF,Denmark,Superliga
+473,1064,Maccabi Haifa,,
+474,1066,Nagoya Grampus Eight,Japan,J1 League
+475,1068,SV Straelen,Germany,
+476,1071,Wigan Athletic,England,Premier League
+477,1072,Peterborough United,England,
+478,1074,Tranmere Rovers,England,
+479,1075,SC Braga,Portugal,Liga Portugal
+480,1078,Oldham Athletic,England,
+481,1082,LOSC Lille,France,Ligue 1
+482,1083,FK Rostov,Russia,Premier Liga
+483,1084,Málaga CF,Spain,Laliga
+484,1085,Vitória Setúbal FC,Portugal,Liga Portugal
+485,1088,Rochdale AFC,England,
+486,1090,AZ Alkmaar,Netherlands,Eredivisie
+487,1091,Panthessalonikios Athlitikos Omilos Konstantinoupoliton,Greece,Super League 1
+488,1092,Idrottsföreningen  Brommapojkarna,Sweden,Allsvenskan
+489,1095,ESTAC Troyes,France,Ligue 1
+490,1096,Royal Antwerp FC,Belgium,Jupiler Pro League
+491,1097,SV Meerssen,Netherlands,
+492,1098,Stockport County,England,
+493,1100,Sportsklubben Brann,Norway,Eliteserien
+494,1101,Idrottsföreningen Elfsborg,Sweden,Allsvenskan
+495,1102,Vaasan Palloseura,,
+496,1103,Ternana Calcio,Italy,
+497,1104,ACR Messina,Italy,
+498,1105,Ravenna FC,Italy,
+499,1106,Club de Gimnasia y Esgrima La Plata,Argentina,Torneo Apertura
+500,1108,Deportivo Alavés,Spain,Laliga
+501,1109,BK Häcken,Sweden,Allsvenskan
+502,1110,Huddersfield Town,England,Premier League
+503,1112,Wrexham AFC,England,
+504,1114,Al-Hilal Saudi Football Club,Saudi Arabia,Saudi Pro League
+505,1115,Barry Town United,,
+506,1118,Örgryte IS,Sweden,Allsvenskan
+507,1123,Norwich City,England,Premier League
+508,1124,Fakel Voronezh,Russia,Premier Liga
+509,1127,FC Halifax Town,England,
+510,1132,Burnley FC,England,Premier League
+511,1146,Club Necaxa,Mexico,Liga Mx Clausura
+512,1147,AC Ajaccio,France,Ligue 1
+513,1148,Brentford FC,England,Premier League
+514,1150,Leyton Orient,England,
+515,1151,TSG Neustrelitz,Germany,
+516,1158,FC Lorient,France,Ligue 1
+517,1159,AS Nancy-Lorraine,France,Ligue 1
+518,1160,Nîmes Olympique,France,Ligue 1
+519,1162,SM Caen,France,Ligue 1
+520,1167,Shkendija Tetovo,,
+521,1176,Racing Ferrol,Spain,
+522,1177,Silkeborg IF,Denmark,Superliga
+523,1180,Dinamo Minsk,,
+524,1181,Blackpool FC,England,
+525,1184,KRC Genk,Belgium,Jupiler Pro League
+526,1185,FH Hafnarfjördur,,
+527,1186,Torpedo Moscow,Russia,Premier Liga
+528,1189,St. Patrick's Athletic,,
+529,1191,Falkirk FC,Scotland,Scottish Premiership
+530,1192,Ayr United FC,Scotland,
+531,1193,Bahlinger SC,Germany,
+532,1194,Rotherham United,England,
+533,1195,Kidderminster Harriers,England,
+534,1198,Lincoln City,England,
+535,1203,FC Nöttingen,Germany,
+536,1210,US Livorno 1915,Italy,Serie A
+537,1211,Port Vale FC,England,
+538,1218,Torquay United,England,
+539,1219,Chesterfield FC,England,
+540,1220,Carlisle United,England,
+541,1225,FC Haka,,
+542,1227,RBC Roosendaal,Netherlands,
+543,1228,TOP Oss,Netherlands,
+544,1234,Club Atlético Independiente de Avellaneda,Argentina,Torneo Apertura
+545,1236,Östers IF,Sweden,Allsvenskan
+546,1237,Brighton & Hove Albion,England,Premier League
+547,1241,Livingston FC,Scotland,Scottish Premiership
+548,1242,NK Siroki Brijeg,,
+549,1244,CD Leganés,Spain,Laliga
+550,1245,KAS Eupen,Belgium,Jupiler Pro League
+551,1246,TSV 1860 Rosenheim,Germany,
+552,1247,Colorado Rapids,United States,Major League Soccer
+553,1251,Cliftonville FC,,
+554,1252,York City,England,
+555,1253,AS Lucchese Libertas,Italy,
+556,1257,Jeunesse Esch,,
+557,1268,ADO Den Haag,Netherlands,Eredivisie
+558,1269,PEC Zwolle,Netherlands,Eredivisie
+559,1270,Dunfermline Athletic FC,Scotland,
+560,1274,Stabæk Fotball,Norway,
+561,1279,1.FC Neubrandenburg 04,Germany,
+562,1283,FC Emmen,Netherlands,Eredivisie
+563,1284,SC Veendam,Netherlands,
+564,1286,Club Atlético Newell’s Old Boys,Argentina,Torneo Apertura
+565,1293,Tromsø Idrettslag,Norway,Eliteserien
+566,1301,CS Marítimo,Portugal,Liga Portugal
+567,1302,Northampton Town,England,
+568,1304,Heracles Almelo,Netherlands,Eredivisie
+569,1307,US Pistoiese 1921,Italy,
+570,1315,KSV Baunatal,Germany,
+571,1321,SK Dynamo Ceske Budejovice,Czech Republic,Chance Liga
+572,1322,FK Jablonec,Czech Republic,Chance Liga
+573,1328,Bremer SV,Germany,
+574,1348,FC-Astoria Walldorf,Germany,
+575,1385,Modena FC,Italy,
+576,1386,Reggina Calcio,Italy,
+577,1387,Siena FC,Italy,Serie A
+578,1388,US Ancona,Italy,
+579,1390,Cagliari Calcio,Italy,Serie A
+580,1391,Zalaegerszegi TE FC,,
+581,1403,Santos Laguna,Mexico,Liga Mx Clausura
+582,1408,Piacenza Calcio 1919,Italy,
+583,1410,Sportfreunde Dorfmerkingen,Germany,
+584,1411,RAEC Mons (- 2015),Belgium,Jupiler Pro League
+585,1415,SSD Città di Teramo,Italy,
+586,1416,Amiens SC,France,Ligue 1
+587,1418,Club Atlético Rosario Central,Argentina,Torneo Apertura
+588,1420,Angers SCO,France,Ligue 1
+589,1421,Stade Reims,France,Ligue 1
+590,1423,Valenciennes FC,France,Ligue 1
+591,1426,VVV-Venlo,Netherlands,Eredivisie
+592,1429,Cesena FC,Italy,Serie A
+593,1434,SC Telstar,Netherlands,Eredivisie
+594,1435,Go Ahead Eagles,Netherlands,Eredivisie
+595,1436,SC Beira-Mar,Portugal,Liga Portugal
+596,1443,MSK Zilina,,
+597,1444,Racing Club Asociación Civil de Avellaneda,Argentina,Torneo Apertura
+598,1455,FC Dordrecht,Netherlands,Eredivisie
+599,1465,GD Estoril Praia,Portugal,Liga Portugal
+600,1467,Göztepe,Türkiye,Super Lig
+601,1468,FV Illertissen,Germany,
+602,1481,HSV Barmbek-Uhlenhorst,Germany,
+603,1496,FK Pardubice,Czech Republic,Chance Liga
+604,1506,Kardemir Karabükspor,Türkiye,Super Lig
+605,1519,Dundee United FC,Scotland,Scottish Premiership
+606,1531,Elche CF,Spain,Laliga
+607,1532,Albacete Balompié,Spain,
+608,1533,SD Eibar,Spain,Laliga
+609,1534,Desconocido,Spain,
+610,1536,Burgos CF,Spain,
+611,1557,Würzburger Kickers,Germany,
+612,1622,FC Viktoria Köln,Germany,
+613,1627,Catania FC,Italy,Serie A
+614,1743,USV Elinkwijk Utrecht,Netherlands,
+615,1775,Club Atlético San Lorenzo de Almagro,Argentina,Torneo Apertura
+616,1798,Holbaek B&I,Denmark,
+617,1804,Deportivo Toluca,Mexico,Liga Mx Clausura
+618,1829,Instituto Atlético Central Córdoba,Argentina,Torneo Apertura
+619,1837,Panachaiki GE,Greece,
+620,1839,KA Akureyri,,
+621,1842,FC Roskilde,Denmark,
+622,1876,Pierikos Katerini,Greece,
+623,1881,Terrassa FC,Spain,
+624,1894,Hvidovre IF,Denmark,Superliga
+625,1897,FC Hradec Kralove,Czech Republic,Chance Liga
+626,1909,Holstebro Boldklub,Denmark,
+627,1918,FC Prishtina,,
+628,1931,RSV Meinerzhagen,Germany,
+629,1944,VV Spijkenisse,Netherlands,
+630,2029,Ceará Sporting Club,Brazil,Campeonato Brasileiro Serie A
+631,2036,1. Fußballclub Heidenheim 1846,Germany,Bundesliga
+632,2049,KF Tirana,,
+633,2063,Club Atlético Huracán,Argentina,Torneo Apertura
+634,2068,Raja Club Athletic,,
+635,2079,Veria NPS,Greece,Super League 1
+636,2085,FV Engers 07,Germany,
+637,2118,Wisla Plock,Poland,Pko Bp Ekstraklasa
+638,2125,Esporte Clube Vitória,Brazil,Campeonato Brasileiro Serie A
+639,2150,Al-Ain FC,,
+640,2156,AEK Larnaca,,
+641,2157,FC Blau-Weiss Linz,Austria,Bundesliga
+642,2162,SC Hauenstein,Germany,
+643,2227,SK Tavriya Simferopol ( - 2022),Ukraine,Premier Liga
+644,2230,CS Grevenmacher,,
+645,2239,US Cremonese,Italy,Serie A
+646,2241,Kashima Antlers FC,Japan,J1 League
+647,2250,AC Prato,Italy,
+648,2251,Treviso FBC 1993,Italy,
+649,2253,SEF Torres 1903,Italy,
+650,2259,Lokomotiv Plovdiv,,
+651,2262,Plymouth Argyle,England,
+652,2275,Turun Palloseura,,
+653,2282,Club Brugge KV,Belgium,Jupiler Pro League
+654,2288,Swansea City,England,Premier League
+655,2292,Elazigspor,Türkiye,Super Lig
+656,2293,Konyaspor,Türkiye,Super Lig
+657,2296,CD Numancia,Spain,
+658,2300,Jagiellonia Bialystok,Poland,Pko Bp Ekstraklasa
+659,2311,"SK Sigma Olomouc, a.s.",Czech Republic,Chance Liga
+660,2323,Orduspor,Türkiye,Super Lig
+661,2331,AS Avellino 1912,Italy,
+662,2350,Millonarios FC,,
+663,2352,CD América de Cali,,
+664,2362,Slaven Belupo Koprivnica,Croatia,Supersport Hnl
+665,2374,Shinnik Yaroslavl,Russia,
+666,2375,Altay SK,Türkiye,Super Lig
+667,2381,Sivasspor,Türkiye,Super Lig
+668,2402,Club Social y Deportivo Defensa y Justicia,Argentina,Torneo Apertura
+669,2407,CF Monterrey,Mexico,Liga Mx Clausura
+670,2410,PFK CSKA Moskva,Russia,Premier Liga
+671,2413,Bury FC,England,
+672,2414,AC Horsens,Denmark,Superliga
+673,2417,Club Atlético Belgrano,Argentina,Torneo Apertura
+674,2420,Vitória Guimarães SC,Portugal,Liga Portugal
+675,2421,SC Freamunde,Portugal,
+676,2423,CD Santa Clara,Portugal,Liga Portugal
+677,2424,Gil Vicente FC,Portugal,Liga Portugal
+678,2425,Rio Ave FC,Portugal,Liga Portugal
+679,2431,CF Estrela Amadora,Portugal,Liga Portugal
+680,2432,SC União Torreense,Portugal,
+681,2436,Macclesfield Town FC,England,
+682,2439,Kuban Krasnodar (-2018),Russia,Premier Liga
+683,2440,D.C. United,United States,Major League Soccer
+684,2441,Athlitiki Enosi Konstantinoupoleos,Greece,Super League 1
+685,2446,WSG Tirol,Austria,Bundesliga
+686,2448,Sporting Gijón,Spain,Laliga
+687,2451,Inverness Caledonian Thistle FC,Scotland,Scottish Premiership
+688,2454,Doncaster Rovers,England,
+689,2455,Bristol Rovers,England,
+690,2457,B SAD,Portugal,Liga Portugal
+691,2462,Fluminense Football Club,Brazil,Campeonato Brasileiro Serie A
+692,2477,Karpaty Lviv (-2021),Ukraine,Premier Liga
+693,2481,FC Sheriff Tiraspol,,
+694,2497,Real Oviedo,Spain,Laliga
+695,2502,CD Castellón,Spain,
+696,2503,Boavista FC,Portugal,Liga Portugal
+697,2521,FC Alverca,Portugal,Liga Portugal
+698,2524,Al-Jazira Club,,
+699,2531,Botev Plovdiv,,
+700,2540,VfV 06 Hildesheim,Germany,
+701,2553,Kilmarnock FC,Scotland,Scottish Premiership
+702,2573,FK Zeljeznicar Sarajevo,,
+703,2575,Clyde FC,Scotland,
+704,2577,Hartlepool United,England,
+705,2578,St. Johnstone FC,Scotland,Scottish Premiership
+706,2581,Mantova 1911,Italy,
+707,2589,SG Sonnenhof Großaspach,Germany,
+708,2639,União de Leiria,Portugal,
+709,2643,ZFC Meuselwitz,Germany,
+710,2652,SV Falkensee/Finkenkrug,Germany,
+711,2655,Vicenza Calcio,Italy,
+712,2662,SKN St. Pölten,Austria,
+713,2669,FS Kozani,Greece,
+714,2670,Ethnikos Piraeus,Greece,
+715,2671,PAS Giannina,Greece,Super League 1
+716,2672,APO Levadiakos Football Club,Greece,Super League 1
+717,2675,Proodeftiki Neolea,Greece,
+718,2679,Ethnikos Sidirokastrou,Greece,
+719,2687,Cádiz CF,Spain,Laliga
+720,2688,Myllykosken Pallo -47,,
+721,2696,PFK Krylya Sovetov Samara,Russia,Premier Liga
+722,2697,Sanfrecce Hiroshima,Japan,J1 League
+723,2698,FC Rubin Kazan,Russia,Premier Liga
+724,2700,Anzhi Makhachkala ( -2022),Russia,Premier Liga
+725,2703,Spartak Vladikavkaz (-2020),Russia,Premier Liga
+726,2705,Lada Togliatti,Russia,
+727,2712,Nyva Ternopil,Ukraine,
+728,2714,FC Zimbru Chisinau,,
+729,2715,RFC Seraing,Belgium,Jupiler Pro League
+730,2719,Mjällby Almänna Idrottsförening,Sweden,Allsvenskan
+731,2721,US Alessandria Calcio 1912,Italy,
+732,2722,SPAL,Italy,Serie A
+733,2725,CD Ourense,Spain,
+734,2726,Paniliakos Pyrgos,Greece,
+735,2727,Oud-Heverlee Leuven,Belgium,Jupiler Pro League
+736,2737,Saturn Ramenskoe,Russia,
+737,2740,Vorskla Poltava,Ukraine,Premier Liga
+738,2741,FK Baltika,Russia,Premier Liga
+739,2742,Obolon Kyiv (-2012),Ukraine,
+740,2759,Ross County FC,Scotland,Scottish Premiership
+741,2760,Partick Thistle FC,Scotland,Scottish Premiership
+742,2761,FK Haugesund,Norway,Eliteserien
+743,2773,1.FC Phönix Lübeck,Germany,
+744,2778,FC Nordsjaelland,Denmark,Superliga
+745,2782,JFK Ventspils,,
+746,2783,Metalurg Donetsk (- 2015),Ukraine,Premier Liga
+747,2784,APOEL Nicosia,,
+748,2785,Hapoel Ramat Gan,,
+749,2790,FC Lugano,Switzerland,Super League
+750,2793,Southend United,England,
+751,2794,Havant & Waterlooville FC,England,
+752,2795,Raith Rovers FC,Scotland,
+753,2796,Woking FC,England,
+754,2797,Ebbsfleet United,England,
+755,2801,Berwick Rangers FC,Scotland,
+756,2802,Airdrieonians FC,Scotland,
+757,2804,Barnet FC,England,
+758,2805,Wycombe Wanderers,England,
+759,2814,Gillingham FC,England,
+760,2815,Flevo Boys Emmeloord,Netherlands,
+761,2817,Strømsgodset IF,Norway,Eliteserien
+762,2821,FC Lisse,Netherlands,
+763,2826,SC Feyenoord Rotterdam,Netherlands,
+764,2832,Gaziantep FK,Türkiye,Super Lig
+765,2838,AFC Amsterdam,Netherlands,
+766,2844,IFK Norrköping,Sweden,Allsvenskan
+767,2848,RKHVV Huissen,Netherlands,
+768,2855,SD Compostela,Spain,
+769,2861,KV Oostende,Belgium,Jupiler Pro League
+770,2867,Recreativo Huelva,Spain,
+771,2870,VV Smitshoek Barendrecht,Netherlands,
+772,2873,Desconocido,Netherlands,
+773,2878,SV Huizen,Netherlands,
+774,2879,Be Quick 1887,Netherlands,
+775,2919,AC Monza,Italy,Serie A
+776,2921,Delfino Pescara 1936,Italy,Serie A
+777,2923,CD Badajoz,Spain,
+778,2925,FC Lahti,,
+779,2929,CD Toledo,Spain,
+780,2944,Ankaraspor,Türkiye,Super Lig
+781,2945,OJC Rosmalen,Netherlands,
+782,2950,FC Samtredia,,
+783,2958,ACV Assen,Netherlands,
+784,2962,Altrincham FC,England,
+785,2963,Burton Albion,England,
+786,2964,Scunthorpe United,England,
+787,2969,Dijon FCO,France,Ligue 1
+788,2976,Hapoel Beer Sheva,,
+789,2984,Egaleo FC,Greece,
+790,2990,Académica Coimbra,Portugal,Liga Portugal
+791,2995,FC Paços de Ferreira,Portugal,Liga Portugal
+792,2996,Incheon United Football Club,"Korea, South",K League 1
+793,2999,Hamilton Academical FC,Scotland,Scottish Premiership
+794,3000,East Stirlingshire FC,Scotland,
+795,3001,Queen of the South FC,Scotland,
+796,3008,Hull City,England,Premier League
+797,3012,Stenhousemuir FC,Scotland,
+798,3014,Albion Rovers FC,Scotland,
+799,3015,Annan Athletic FC,Scotland,
+800,3016,Forfar Athletic FC,Scotland,
+801,3020,Alloa Athletic FC,Scotland,
+802,3021,Arbroath FC,Scotland,
+803,3023,Dumbarton FC,Scotland,
+804,3024,East Fife FC,Scotland,
+805,3026,Greenock Morton FC,Scotland,
+806,3027,Cowdenbeath FC,Scotland,
+807,3028,Elgin City FC,Scotland,
+808,3030,Montrose FC,Scotland,
+809,3031,Queen's Park FC,Scotland,
+810,3032,Peterhead FC,Scotland,
+811,3033,Stirling Albion FC,Scotland,
+812,3034,Stranraer FC,Scotland,
+813,3037,Calcio Padova,Italy,
+814,3052,Sutton United,England,
+815,3053,Northwich Victoria,England,
+816,3054,Shrewsbury Town,England,
+817,3055,Basingstoke Town,England,
+818,3057,Standard Liège,Belgium,Jupiler Pro League
+819,3060,APS Atromitos Athinon,Greece,Super League 1
+820,3062,Athens Kallithea,Greece,Super League 1
+821,3064,Hereford United (- 2014),England,
+822,3070,FK Sutjeska Niksic,,
+823,3137,FK TSC Backa Topola,Serbia,Super Liga Srbije
+824,3189,Ilves Tampere,,
+825,3194,Brechin City FC,Scotland,
+826,3205,Kayserispor,Türkiye,Super Lig
+827,3209,Pendikspor,Türkiye,Super Lig
+828,3216,Mersin Talimyurdu SK,Türkiye,Super Lig
+829,3237,KR Reykjavík,,
+830,3239,UE Lleida (- 2011),Spain,
+831,3243,KamAZ Naberezhnye Chelny,Russia,
+832,3258,Shamrock Rovers,,
+833,3262,Germany,Germany,
+834,3268,Casa Pia AC,Portugal,Liga Portugal
+835,3299,England,England,
+836,3300,Portugal,Portugal,
+837,3302,UD Almería,Spain,Laliga
+838,3308,Panelefsiniakos AO,Greece,
+839,3325,GD Chaves,Portugal,Liga Portugal
+840,3326,AD Fafe,,
+841,3327,FC Penafiel,Portugal,Liga Portugal
+842,3329,FC Famalicão,Portugal,Liga Portugal
+843,3336,Desportivo Aves (- 2020),Portugal,Liga Portugal
+844,3342,Esperance Tunis,,
+845,3345,Leixões SC,Portugal,
+846,3348,CD Trofense,Portugal,
+847,3349,CD Feirense,Portugal,Liga Portugal
+848,3368,Levante UD,Spain,Laliga
+849,3371,Cheltenham Town,England,
+850,3375,Spain,Spain,
+851,3376,Italy,Italy,
+852,3377,France,France,
+853,3378,Greece,Greece,
+854,3379,Netherlands,Netherlands,
+855,3380,Scotland,Scotland,
+856,3381,Turkiye,Türkiye,
+857,3382,Belgium,Belgium,
+858,3383,Austria,Austria,
+859,3384,Switzerland,Switzerland,
+860,3385,Panserraikos Serres,Greece,Super League 1
+861,3386,Agrotikos Asteras,Greece,
+862,3391,AO Kavala,Greece,
+863,3392,Apollon Pontou,Greece,
+864,3396,Ethnikos Asteras,Greece,
+865,3410,Excelsior Maassluis,Netherlands,
+866,3426,Esbjerg fB,Denmark,Superliga
+867,3433,Australia,Australia,
+868,3434,Cameroon,,
+869,3435,Japan,Japan,
+870,3436,Denmark,Denmark,
+871,3437,Argentina,Argentina,
+872,3438,Serbia,Serbia,
+873,3439,Brazil,Brazil,
+874,3440,Norway,Norway,
+875,3441,Ghana,,
+876,3442,Poland,Poland,
+877,3443,Finland,,
+878,3444,Nigeria,,
+879,3445,Czech Republic,Czech Republic,
+880,3446,Bosnia-Herzegovina,,
+881,3447,Romania,Romania,
+882,3448,Russia,Russia,
+883,3449,Uruguay,,
+884,3454,Kingstonian FC,England,
+885,3455,Forest Green Rovers,England,
+886,3456,Gateshead FC,England,
+887,3457,Clydebank FC,Scotland,
+888,3458,Forres Mechanics FC,Scotland,
+889,3459,Clachnacuddin FC,Scotland,
+890,3461,Larne FC,,
+891,3463,Glenavon FC,,
+892,3468,Hungary,,
+893,3470,Cumnock Juniors FC,Scotland,
+894,3471,Linfield FC,,
+895,3489,Boston United,England,
+896,3490,Huntly FC,Scotland,
+897,3491,Brora Rangers FC,Scotland,
+898,3499,Senegal,,
+899,3503,Slovakia,,
+900,3504,Venezuela,,
+901,3505,United States,United States,
+902,3508,Zulte Waregem,Belgium,Jupiler Pro League
+903,3509,Republic of Ireland,,
+904,3510,Canada,United States,
+905,3522,Spezia Calcio,Italy,Serie A
+906,3524,Clermont Foot 63,France,Ligue 1
+907,3527,Motor Lublin Spółka Akcyjna,Poland,Pko Bp Ekstraklasa
+908,3535,Ulsan Hyundai Football Club,"Korea, South",K League 1
+909,3537,Crawley Town,England,
+910,3539,Tamworth FC,England,
+911,3551,Sportclub Rheindorf Altach,Austria,Bundesliga
+912,3556,Croatia,Croatia,
+913,3557,Sweden,Sweden,
+914,3558,GFC Ajaccio,France,Ligue 1
+915,3560,Iraq,,
+916,3561,Albania,,
+917,3563,Uzbekistan,,
+918,3569,DVS '33 Ermelo,Netherlands,
+919,3574,Iceland,,
+920,3575,Morocco,,
+921,3577,Panama,,
+922,3581,Paraguay,,
+923,3582,Iran,,
+924,3583,Zimbabwe,,
+925,3584,Peru,,
+926,3585,Angola,,
+927,3586,Lebanon,,
+928,3588,Slovenia,,
+929,3589,South Korea,"Korea, South",
+930,3590,Honduras,,
+931,3591,Ivory Coast,,
+932,3592,Kryvbas Kryvyi Rig,Ukraine,Premier Liga
+933,3609,Rotor Volgograd,Russia,Premier Liga
+934,3614,Algeria,,
+935,3622,IFK Värnamo,Sweden,Allsvenskan
+936,3631,CF América,Mexico,Liga Mx Clausura
+937,3641,Degerfors IF,Sweden,Allsvenskan
+938,3647,Stalybridge Celtic,England,
+939,3649,Bangor City,,
+940,3654,Kalmar Fotbollförening,Sweden,Allsvenskan
+941,3669,Georgia,,
+942,3670,Tunisia,,
+943,3671,Jamaica,,
+944,3672,Egypt,,
+945,3674,Mali,,
+946,3681,Hitchin Town,England,
+947,3683,Hendon FC,England,
+948,3684,Stevenage FC,England,
+949,3688,Accrington Stanley,England,
+950,3690,SKA Khabarovsk,Russia,Premier Liga
+951,3691,Tom Tomsk,Russia,Premier Liga
+952,3694,AFC Telford United,England,
+953,3696,Dagenham & Redbridge FC,England,
+954,3697,Morecambe FC,England,
+955,3698,Chelmsford City,England,
+956,3699,Ukraine,Ukraine,
+957,3700,Chile,,
+958,3703,Zambia,,
+959,3705,Algeciras CF,Spain,
+960,3706,Doxa Dramas,Greece,
+961,3708,Barakaldo CF,Spain,
+962,3709,Getafe CF,Spain,Laliga
+963,3711,CD Cruz Azul,Mexico,Liga Mx Clausura
+964,3712,Weston-super-Mare AFC,England,
+965,3713,Eastbourne Borough,England,
+966,3714,Enisey Krasnoyarsk,Russia,Premier Liga
+967,3715,FC Novokuznetsk,Russia,
+968,3716,Newport County,England,
+969,3717,Aldershot Town,England,
+970,3719,FC Khimki (-2025),Russia,Premier Liga
+971,3721,Alfreton Town,England,
+972,3723,Metallurg Lipetsk,Russia,
+973,3724,Hednesford Town,England,
+974,3725,RFK Akhmat Grozny,Russia,Premier Liga
+975,3729,Arsenal Tula,Russia,Premier Liga
+976,3732,Hellerup IK,Denmark,
+977,3733,Neftekhimik Nizhnekamsk,Russia,
+978,3734,Tokyo Verdy,Japan,J1 League
+979,3737,Breidablik Kópavogur,,
+980,3739,KF Teuta,,
+981,3776,Rovaniemen Palloseura,,
+982,3779,JJK Jyväskylä,,
+983,3785,Maccabi Petah Tikva,,
+984,3793,Beitar Jerusalem,,
+985,3804,Kelty Hearts FC,Scotland,
+986,3806,South Africa,,
+987,3807,Saudi Arabia,Saudi Arabia,
+988,3811,Liepajas Metalurgs,,
+989,3815,Togo,,
+990,3816,Colombia,,
+991,3820,Mansfield Town,England,
+992,3822,Weymouth FC,England,
+993,3824,Dorchester Town,England,
+994,3825,Kettering Town,England,
+995,3826,St Albans City,England,
+996,3828,Yokohama Marinos,Japan,J1 League
+997,3831,Coleraine FC,,
+998,3832,Fram Reykjavík,,
+999,3834,Sokol Saratov,Russia,
+1000,3835,Worksop Town,England,
+1001,3837,Fredrikstad Fotballklubb,Norway,Eliteserien
+1002,3840,Adana Demirspor,Türkiye,Super Lig
+1003,3850,FK Ekranas Panevezys (- 2014),,
+1004,3854,Democratic Republic of the Congo,,
+1005,3864,Wales,,
+1006,3867,Boreham Wood FC,England,
+1007,3876,Mirasol Futebol Clube,Brazil,Campeonato Brasileiro Serie A
+1008,3878,Hill of Beath Hawthorn,Scotland,
+1009,3884,AFC Wimbledon,England,
+1010,3885,Stamford AFC,England,
+1011,3892,FC Eindhoven,Netherlands,
+1012,3899,Anorthosis Famagusta,,
+1013,3900,FK Borac Banja Luka,,
+1014,3901,RAAL La Louvière,Belgium,Jupiler Pro League
+1015,3909,Shelbourne FC,,
+1016,3911,Stade Brestois 29,France,Ligue 1
+1017,3933,Nuneaton Town,England,
+1018,3936,Dover Athletic,England,
+1019,3937,Merthyr Town FC,England,
+1020,3938,Club Atlético Talleres,Argentina,Torneo Apertura
+1021,3943,HSV Hoek,Netherlands,
+1022,3948,Union Saint-Gilloise,Belgium,Jupiler Pro League
+1023,3955,Benin,,
+1024,3956,Kyrgyzstan,,
+1025,3958,Rakuten Vissel Kobe,Japan,J1 League
+1026,3984,Ilioupoli,Greece,
+1027,3985,AO Acharnaikos,Greece,
+1028,3990,AO Agios Nikolaos,Greece,
+1029,3993,AO Trikala,Greece,
+1030,3998,PAS Korinthos,Greece,
+1031,3999,PAS Lamia 1964,Greece,Super League 1
+1032,4000,Lechia Gdansk,Poland,Pko Bp Ekstraklasa
+1033,4001,Marko FC,Greece,
+1034,4004,Nafpaktiakos Asteras,Greece,
+1035,4007,Panargiakos,Greece,
+1036,4011,Vyzas Megaron,Greece,
+1037,4026,CSV Apeldoorn,Netherlands,
+1038,4030,CD Calahorra,Spain,
+1039,4031,Cosenza Calcio,Italy,
+1040,4032,SD Ponferradina,Spain,
+1041,4033,Fermana FC,Italy,
+1042,4035,CF Pachuca,Mexico,Liga Mx Clausura
+1043,4040,FK Partizani,,
+1044,4043,1.FC Lok Stendal,Germany,
+1045,4050,Écija Balompié,Spain,
+1046,4054,Orihuela CF,Spain,
+1047,4057,Luch-Energia Vladivostok,Russia,
+1048,4059,NS Mura,,
+1049,4074,Dartford FC,England,
+1050,4076,Desconocido,England,
+1051,4078,Club de Foot Montréal,United States,Major League Soccer
+1052,4083,FC Crotone,Italy,Serie A
+1053,4084,AS Cittadella,Italy,
+1054,4085,Fidelis Andria,Italy,
+1055,4090,AS Gualdo Casacastalda,Italy,
+1056,4093,Taranto FC 1927,Italy,
+1057,4096,Turris Calcio,Italy,
+1058,4097,US Catanzaro,Italy,
+1059,4102,AC Carpi,Italy,Serie A
+1060,4103,AC Lumezzane,Italy,
+1061,4104,FC Esperia Viareggio,Italy,
+1062,4106,Casertana FC,Italy,
+1063,4111,Rimini FC,Italy,
+1064,4113,US Massese 1919,Italy,
+1065,4114,ASG Nocerina,Italy,
+1066,4117,Wealdstone FC,England,
+1067,4128,Amkar Perm,Russia,Premier Liga
+1068,4146,Aurora Pro Patria,Italy,
+1069,4150,AC Cuneo 1905,Italy,
+1070,4153,L'Aquila 1927,Italy,
+1071,4159,Carrarese Calcio 1908,Italy,
+1072,4167,1913 Seregno Calcio,Italy,
+1073,4171,Benevento Calcio,Italy,Serie A
+1074,4172,Pisa Sporting Club,Italy,Serie A
+1075,4223,Deveronvale FC,Scotland,
+1076,4230,Irvine Meadow XI FC,Scotland,
+1077,4255,SS Arezzo,Italy,
+1078,4271,US Triestina,Italy,
+1079,4277,Drogheda United FC,,
+1080,4279,Farnborough FC,England,
+1081,4282,Hyde United,England,
+1082,4284,Sporting Kansas City,United States,Major League Soccer
+1083,4291,Portland Timbers,United States,Major League Soccer
+1084,4294,SC Farense,Portugal,Liga Portugal
+1085,4297,Varzim SC,Portugal,
+1086,4309,Hamarkameratene,Norway,Eliteserien
+1087,4310,Blyth Spartans,England,
+1088,4311,Cape Verde,,
+1089,4313,HB Tórshavn,,
+1090,4324,Imolese Calcio 1919,Italy,
+1091,4326,AS Gubbio 1910,Italy,
+1092,4330,ASD Sambenedettese Calcio,Italy,
+1093,4331,Trapani Calcio,Italy,
+1094,4333,US Grosseto FC,Italy,
+1095,4341,AC Savoia 1908,Italy,
+1096,4361,Varese 1910,Italy,
+1097,4391,Buducnost Podgorica,,
+1098,4414,Gefle IF,Sweden,
+1099,4441,Wolfsberger AC,Austria,Bundesliga
+1100,4467,TSV Hartberg,Austria,Bundesliga
+1101,4482,Volyn Lutsk,Ukraine,Premier Liga
+1102,4515,US Poggibonsi,Italy,
+1103,4529,DAC Dunajska Streda,,
+1104,4541,UC AlbinoLeffe,Italy,
+1105,4542,Cultural Leonesa,Spain,
+1106,4554,FC Südtirol,Italy,
+1107,4585,Anagennisi Karditsas,Greece,
+1108,4587,Aris Soudas,Greece,
+1109,4591,AS Meteora,Greece,
+1110,4592,FAS Naousa,Greece,
+1111,4594,AS Leonidiou,Greece,
+1112,4598,Poseidon Neas Michanionas,Greece,
+1113,4599,Vataniakos Katerinis,Greece,
+1114,4602,Olympiakos Volou,Greece,
+1115,4603,Athlitiki Enosi Larisas,Greece,Super League 1
+1116,4604,AS Edessaikos,Greece,
+1117,4608,GAS Ialysos 1948,Greece,
+1118,4616,Anagennisi Artas,Greece,
+1119,4633,FK Novi Pazar,Serbia,Super Liga Srbije
+1120,4639,FK Mornar Bar,,
+1121,4641,Rabotnicki Skopje,,
+1122,4644,FC Shkupi,,
+1123,4645,FK Radnicki 1923 Kragujevac,Serbia,Super Liga Srbije
+1124,4674,Cambridge City,England,
+1125,4700,BFC Preussen,Germany,
+1126,4718,SS Virtus Lanciano,Italy,
+1127,4750,SC Olhanense,Portugal,Liga Portugal
+1128,4772,NK Olimpija Ljubljana,,
+1129,4792,Kilkisiakos,Greece,
+1130,4793,JVC Cuijk,Netherlands,
+1131,4795,FC Ingolstadt 04,Germany,Bundesliga
+1132,4807,FC Shirak Gyumri,,
+1133,4814,Naval 1º de Maio,Portugal,
+1134,4864,Clube Oriental Lissabon,Portugal,
+1135,4882,SV Eichede,Germany,
+1136,4883,Blau-Weiß Lohne,Germany,
+1137,4941,Club León FC,Mexico,Liga Mx Clausura
+1138,4949,FK Bokelj,,
+1139,4955,SC Wiedenbrück,Germany,
+1140,4959,SC Otelul Galati,Romania,Superliga
+1141,4961,Querétaro FC,Mexico,Liga Mx Clausura
+1142,5008,TuS Makkabi Berlin,Germany,
+1143,5051,University AFC,Scotland,
+1144,5084,Valmiera FC,,
+1145,5090,Orestis Orestiadas,Greece,
+1146,5091,Naestved Boldklub,Denmark,
+1147,5129,Mozambique,,
+1148,5147,United Arab Emirates,,
+1149,5148,North Macedonia,,
+1150,5151,SV Schott Jena,Germany,
+1151,5155,Metalurgi Rustavi,,
+1152,5174,FC Pavia 1911,Italy,
+1153,5202,Västerås Sportklubb FK,Sweden,Allsvenskan
+1154,5219,AOK Kerkyra,Greece,Super League 1
+1155,5220,GS Ergotelis,Greece,Super League 1
+1156,5223,Maccabi Netanya,,
+1157,5227,Atlético CP,,
+1158,5228,FK Atlantas Klaipeda (-2020),,
+1159,5233,Bolivia,,
+1160,5263,TuS Erndtebrück,Germany,
+1161,5280,Offenburger FV,Germany,
+1162,5287,Chernomorets Novorossijsk,Russia,
+1163,5300,FSV Union Fürstenwalde,Germany,
+1164,5328,SF Baumberg,Germany,
+1165,5358,SD Huesca,Spain,Laliga
+1166,5378,Vasas FC,,
+1167,5405,FK Sloboda Tuzla,,
+1168,5411,FC Honka,,
+1169,5446,SV Alemannia Waldalgesheim,Germany,
+1170,5460,FT Braunschweig,Germany,
+1171,5514,Calcio Lecco 1912,Italy,
+1172,5539,AO Chalkis,Greece,
+1173,5540,AS Kastoria 1980,Greece,
+1174,5543,SSD Chieti Calcio,Italy,
+1175,5544,1.FC Slovacko,Czech Republic,Chance Liga
+1176,5545,FC Zlin,Czech Republic,Chance Liga
+1177,5546,FK Mlada Boleslav,Czech Republic,Chance Liga
+1178,5548,Worcester City,England,
+1179,5551,Newcastle United Jets,Australia,A League Men
+1180,5560,BSV Schwarz-Weiß Rehden,Germany,
+1181,5572,Niki Volou,Greece,Super League 1
+1182,5580,Loch Ness FC,Scotland,
+1183,5585,SS Barletta Calcio,Italy,
+1184,5587,SS Juve Stabia,Italy,
+1185,5594,Portadown FC,,
+1186,5598,China,,
+1187,5615,Alma Juventus Fano 1906,Italy,
+1188,5619,Aalesunds Fotballklubb,Norway,Eliteserien
+1189,5621,AC Reggiana 1919,Italy,
+1190,5646,VfB Eichstätt,Germany,
+1191,5647,Rostocker FC 1895,Germany,
+1192,5648,Gimnàstic de Tarragona,Spain,
+1193,5650,Pontevedra CF,Spain,
+1194,5660,Linlithgow Rose FC,Scotland,
+1195,5662,Puebla FC,Mexico,Liga Mx Clausura
+1196,5674,Northern Ireland,,
+1197,5676,Thailand,,
+1198,5689,Cracovia,Poland,Pko Bp Ekstraklasa
+1199,5704,Gabon,,
+1200,5714,Dalum IF,Denmark,
+1201,5716,BK Fremad Amager,Denmark,
+1202,5722,Desconocido,Denmark,
+1203,5724,Randers FC,Denmark,Superliga
+1204,5733,Nyköbing FC,Denmark,
+1205,5734,Young Boys FD,Denmark,
+1206,5750,Ecuador,,
+1207,5751,Nairn County FC,Scotland,
+1208,5765,Fjordager IF,Denmark,
+1209,5767,Middelfart Boldklub,Denmark,
+1210,5771,FCI Levadia,,
+1211,5776,FC Fredericia,Denmark,Superliga
+1212,5777,Greve Fodbold,Denmark,
+1213,5781,Skive IK,Denmark,
+1214,5784,Aarhus Fremad,Denmark,
+1215,5790,B1909 Odense,Denmark,
+1216,5791,B1913 Odense,Denmark,
+1217,5792,Boldklubben Skjold,Denmark,
+1218,5817,Sönderjyske Fodbold,Denmark,Superliga
+1219,5818,Hobro IK,Denmark,Superliga
+1220,5834,Lystrup IF,Denmark,
+1221,5838,Ringköbing IF,Denmark,
+1222,5840,Roskilde KFUM,Denmark,
+1223,5842,VSK Aarhus,Denmark,
+1224,5843,Solröd FC,Denmark,
+1225,5849,Víkingur Reykjavík,,
+1226,5850,Virum-Sorgenfri BK,Denmark,
+1227,5862,ND Gorica,,
+1228,5866,Brönshöj Boldklub,Denmark,
+1229,5869,Glostrup FK,Denmark,
+1230,5870,Desconocido,Denmark,
+1231,5872,Burkina Faso,,
+1232,5874,Brabrand IF,Denmark,
+1233,5881,Hedensted IF,Denmark,
+1234,5883,Jetsmark IF,Denmark,
+1235,5889,Naesby Boldklub,Denmark,
+1236,5892,Slagelse B&I,Denmark,
+1237,5904,Varde IF,Denmark,
+1238,5906,Aalborg Chang,Denmark,
+1239,5918,Otterup B&IK,Denmark,
+1240,5925,Avarta,Denmark,
+1241,5929,Aabenraa BK,Denmark,
+1242,5947,Svebölle BI,Denmark,
+1243,5957,FC Nakskov,Denmark,
+1244,5964,Desconocido,Denmark,
+1245,5970,FK Siauliai (-2016),,
+1246,5972,Rudar Pljevlja,,
+1247,5987,Vordingborg IF,Denmark,
+1248,6000,Herlev IF,Denmark,
+1249,6017,IFK Mariehamn,,
+1250,6028,Ironi Kiryat Shmona,,
+1251,6055,ETO FC,,
+1252,6066,Dundalk FC,,
+1253,6069,University College Dublin,,
+1254,6070,Al-Khaleej Club (Saihat),Saudi Arabia,Saudi Pro League
+1255,6085,Spartak Tambov (-2014),Russia,
+1256,6089,Casarano Calcio,Italy,
+1257,6098,PO Atsaleniou,Greece,
+1258,6100,APO Keratsini,Greece,
+1259,6105,FC Ashdod,,
+1260,6107,Morski Związkowy Klub Sportowy Arka Gdynia Spółka Akcyjna,Poland,Pko Bp Ekstraklasa
+1261,6110,Korona Kielce,Poland,Pko Bp Ekstraklasa
+1262,6112,Piast Gliwice,Poland,Pko Bp Ekstraklasa
+1263,6128,VfL Oldenburg,Germany,
+1264,6130,VV Ter Leede,Netherlands,
+1265,6131,Dynamo Brest,,
+1266,6150,USC Paloma Hamburg,Germany,
+1267,6160,De Treffers,Netherlands,
+1268,6163,FK Senica (- 2022),,
+1269,6168,Barrow AFC,England,
+1270,6169,Dulwich Hamlet,England,
+1271,6170,KÍ Klaksvík,,
+1272,6181,FK Daugava Riga,,
+1273,6188,Johnstone Burgh FC,Scotland,
+1274,6195,SSC Napoli,Italy,Serie A
+1275,6212,Real Ávila CF,Spain,
+1276,6248,NK Domzale,,
+1277,6251,Kuopion Palloseura,,
+1278,6266,Cavese 1919,Italy,
+1279,6267,Ilysiakos AO,Greece,
+1280,6303,Mexico,Mexico,
+1281,6320,Thermaikos Thermis,Greece,
+1282,6321,Vancouver Whitecaps FC,United States,Major League Soccer
+1283,6324,Penicuik Athletic FC,Scotland,
+1284,6325,Pollok FC,Scotland,
+1285,6335,Valletta FC,,
+1286,6340,Braintree Town,England,
+1287,6356,Mamelodi Sundowns FC,,
+1288,6359,Tayport FC,Scotland,
+1289,6365,FC Locomotive Tbilisi,,
+1290,6399,Sandefjord Fotball,Norway,Eliteserien
+1291,6400,Buckie Thistle FC,Scotland,
+1292,6402,AO Mandraikos,Greece,
+1293,6407,Dinamo St. Petersburg (-2018),Russia,
+1294,6410,FK Slavyanskiy (-2013),Russia,
+1295,6413,Lada Dimitrovgrad,Russia,
+1296,6414,Metalist Kharkiv (- 2016),Ukraine,Premier Liga
+1297,6418,Panetolikos Agrinio,Greece,Super League 1
+1298,6419,Pskov-747 (-2020),Russia,
+1299,6422,MFK Mykolaiv,Ukraine,
+1300,6429,FC Universitatea Cluj,Romania,Superliga
+1301,6430,Uralets-TS Nizhniy Tagil,Russia,
+1302,6432,Volgar Astrakhan,Russia,
+1303,6433,Zenit Izhevsk,Russia,
+1304,6434,Zvezda Perm,Russia,
+1305,6436,Metallurg Magnitogorsk,Russia,
+1306,6456,GKS GieKSa Katowice Spółka Akcyjna,Poland,Pko Bp Ekstraklasa
+1307,6461,PAO Rouf,Greece,
+1308,6495,Atlético Bucaramanga,,
+1309,6499,Foundation Coorperation Hana Financial Group Inc. Football Club,"Korea, South",K League 1
+1310,6500,Football Club Seoul,"Korea, South",K League 1
+1311,6502,Jeonbuk Hyundai Motors,"Korea, South",K League 1
+1312,6504,Daegu FC,"Korea, South",K League 1
+1313,6505,Gimcheon Sangmu Football Club,"Korea, South",K League 1
+1314,6547,Darvel FC,Scotland,
+1315,6549,VV De Bataven Gendt,Netherlands,
+1316,6563,Astur CF,Spain,
+1317,6567,Auchinleck Talbot FC,Scotland,
+1318,6574,US Sassuolo,Italy,Serie A
+1319,6579,AFC Sudbury,England,
+1320,6600,Sport Club Internacional,Brazil,Campeonato Brasileiro Serie A
+1321,6601,SV Blerick,Netherlands,
+1322,6603,Wydad Casablanca,,
+1323,6609,UD Lanzarote,Spain,
+1324,6614,SVV Scheveningen,Netherlands,
+1325,6621,FK Cukaricki,Serbia,Super Liga Srbije
+1326,6622,FK Mladost Lucani,Serbia,Super Liga Srbije
+1327,6631,Tokyo Football Club,Japan,J1 League
+1328,6632,Hitachi Kashiwa Reysol,Japan,J1 League
+1329,6638,CF Badalona,Spain,
+1330,6643,Real Salt Lake,United States,Major League Soccer
+1331,6646,Fatih Karagümrük,Türkiye,Super Lig
+1332,6671,Olympia Volgograd,Russia,
+1333,6672,Salyut Belgorod,Russia,
+1334,6673,SKA Rostov-na-Donu,Russia,
+1335,6676,A.G.S Asteras Tripolis,Greece,Super League 1
+1336,6678,Thrasyvoulos Fylis,Greece,
+1337,6683,Canvey Island FC,England,
+1338,6684,Gainsborough Trinity,England,
+1339,6685,CD Utrera,Spain,
+1340,6692,Novara Calcio 1908,Italy,
+1341,6699,Exeter City,England,
+1342,6711,Deportivo Guadalajara,Mexico,Liga Mx Clausura
+1343,6764,Beroe Stara Zagora,,
+1344,6776,SSV Jeddeloh II,Germany,
+1345,6808,HSK Zrinjski Mostar,,
+1346,6890,Basaksehir FK,Türkiye,Super Lig
+1347,6894,Kayseri Erciyesspor,Türkiye,Super Lig
+1348,6908,Hayes & Yeading FC,England,
+1349,6912,FC Vizela,Portugal,Liga Portugal
+1350,6954,Central Coast Mariners,Australia,A League Men
+1351,6984,Once Caldas,,
+1352,6992,Chornomorets Odesa,Ukraine,Premier Liga
+1353,6993,FK Mariupol,Ukraine,Premier Liga
+1354,6994,Metalurg Zaporizhya (-2016),Ukraine,Premier Liga
+1355,6996,Goverla Uzhgorod (- 2016),Ukraine,Premier Liga
+1356,7006,Melbourne Victory,Australia,A League Men
+1357,7009,Göteborgs Atlet- och Idrottssällskap,Sweden,Allsvenskan
+1358,7021,Einheit Wernigerode,Germany,
+1359,7025,SV Todesfelde,Germany,
+1360,7047,Maidstone United,England,
+1361,7048,Bradford Park Avenue,England,
+1362,7052,CF Villanovense,Spain,
+1363,7055,Tigres UANL,Mexico,Liga Mx Clausura
+1364,7056,CD Mafra,Portugal,
+1365,7067,Billericay Town,England,
+1366,7077,FC Cartagena,Spain,
+1367,7087,MFK Ruzomberok,,
+1368,7090,Kapaz PFK,,
+1369,7097,Club Atlético Unión,Argentina,Torneo Apertura
+1370,7110,Quick Boys,Netherlands,
+1371,7116,VV IJsselmeervogels,Netherlands,
+1372,7119,UD Vilafranquense,Portugal,
+1373,7123,Maidenhead United,England,
+1374,7130,JK Trans Narva,,
+1375,7136,Envigado FC,,
+1376,7149,Trinidad and Tobago,,
+1377,7153,Zawisza Bydgoszcz,Poland,
+1378,7154,Radomiak Radom,Poland,Pko Bp Ekstraklasa
+1379,7160,Eyüpspor,Türkiye,Super Lig
+1380,7179,CD Tondela,Portugal,Liga Portugal
+1381,7185,Panthrakikos Komotini,Greece,Super League 1
+1382,7197,Potenza Calcio,Italy,
+1383,7214,Bahrain,,
+1384,7294,VV WKE Emmen,Netherlands,
+1385,7378,Portimonense SC,Portugal,Liga Portugal
+1386,7393,RKSV ROHDA Raalte,Netherlands,
+1387,7408,Harkemase Boys,Netherlands,
+1388,7450,GVV Unitas,Netherlands,
+1389,7454,Welling United,England,
+1390,7474,VV Noordwijk,Netherlands,
+1391,7476,Iraklis Larisas,Greece,
+1392,7481,VV DOVO Veenendaal,Netherlands,
+1393,7526,SV ARC Alphen aan den Rijn,Netherlands,
+1394,7527,SV Argon,Netherlands,
+1395,7534,JOS Watergraafsmeer,Netherlands,
+1396,7550,HSV De Zuidvogels,Netherlands,
+1397,7567,FK Radnicki Nis,Serbia,Super Liga Srbije
+1398,7633,UNAM Pumas,Mexico,Liga Mx Clausura
+1399,7646,AO Chania,Greece,
+1400,7732,Al-Ettifaq Football Club,Saudi Arabia,Saudi Pro League
+1401,7769,CFR Cluj,Romania,Superliga
+1402,7775,Hatayspor,Türkiye,Super Lig
+1403,7788,Académico Viseu FC,Portugal,
+1404,7803,CD Manacor,Spain,
+1405,7831,Brisbane Roar,Australia,A League Men
+1406,7918,AS Trencin,,
+1407,7945,IK Sirius,Sweden,Allsvenskan
+1408,7964,Torpedo-BelAZ Zhodino,,
+1409,7971,Hércules CF,Spain,
+1410,7977,Eolikos Mytilinis,Greece,
+1411,8023,Al-Ittihad Football Club,Saudi Arabia,Saudi Pro League
+1412,8024,FC Arouca,Portugal,Liga Portugal
+1413,8031,Neftchi Baku,,
+1414,8036,ÍBV Vestmannaeyjar,,
+1415,8042,FC Inter Turku,,
+1416,8047,FK Suduva Marijampole,,
+1417,8054,Sydney FC,Australia,A League Men
+1418,8123,Worthing FC,England,
+1419,8141,Hastings United,England,
+1420,8161,VV Baronie,Netherlands,
+1421,8172,Atlético Nacional,,
+1422,8174,FC Vaslui,,
+1423,8303,Enosi Aspropyrgou,Greece,
+1424,8322,Rende Calcio 1968,Italy,
+1425,8343,RKSV Leonidas,Netherlands,
+1426,8344,Albirex Niigata,Japan,J1 League
+1427,8354,SV Oberachern,Germany,
+1428,8364,Benburb FC,Scotland,
+1429,8373,Siracusa Calcio,Italy,
+1430,8397,Makedonija Gjorce Petrov,,
+1431,8424,Länk FC Vilaverdense,Portugal,
+1432,8428,TP Mazembe,,
+1433,8436,Desconocido,Scotland,
+1434,8443,VV Geldrop,Netherlands,
+1435,8445,Wellington Phoenix,Australia,A League Men
+1436,8449,VV UNA Veldhoven,Netherlands,
+1437,8457,Shonan Bellmare,Japan,J1 League
+1438,8497,Costa Rica,,
+1439,8563,Naftan Novopolotsk,,
+1440,8565,HSC '21 Haaksbergen,Netherlands,
+1441,8568,AD Ceuta FC,Spain,
+1442,8590,Atlas Guadalajara,Mexico,Liga Mx Clausura
+1443,8606,FK Auda,,
+1444,8620,VV Heerjansdam,Netherlands,
+1445,8626,RKSV Halsteren,Netherlands,
+1446,8671,KF Vllaznia,,
+1447,8699,Apollon Larisas,Greece,
+1448,8700,Anagennisi Ierapetras,Greece,
+1449,8715,Pandurii Targu Jiu (- 2022),Romania,
+1450,8718,Sport Club do Recife,Brazil,Campeonato Brasileiro Serie A
+1451,8758,Diagoras Rodou,Greece,
+1452,8778,Vietnam,,
+1453,8780,Sligo Rovers,,
+1454,8793,Red Bull Bragantino,Brazil,Campeonato Brasileiro Serie A
+1455,8816,FC Dallas,United States,Major League Soccer
+1456,8818,FC Botosani,Romania,Superliga
+1457,8819,FK Javor-Matis Ivanjica,Serbia,Super Liga Srbije
+1458,8820,Hampton & Richmond Borough,England,
+1459,8827,UD Oliveirense,Portugal,
+1460,8835,Spartak Nalchik,Russia,
+1461,8838,Zirka Kropyvnytskyi,Ukraine,Premier Liga
+1462,8841,Xäzär Länkäran,,
+1463,8908,Carshalton Athletic,England,
+1464,8909,Selkirk FC,Scotland,
+1465,8920,Musselburgh Athletic FC,Scotland,
+1466,8927,Burntisland Shipyard AFC,Scotland,
+1467,8928,Glenafton Athletic FC,Scotland,
+1468,8929,Hurlford United FC,Scotland,
+1469,8933,Cove Rangers FC,Scotland,
+1470,8942,Beith Juniors FC,Scotland,
+1471,8956,FK Inter Baku,,
+1472,8969,Tikves Kavadarci,,
+1473,8970,Frosinone Calcio,Italy,Serie A
+1474,8981,Bromley FC,England,
+1475,8994,EVV Echt,Netherlands,
+1476,8995,IL Hødd,,
+1477,9007,Arsenal Kyiv,Ukraine,Premier Liga
+1478,9010,FCV Dender EH,Belgium,Jupiler Pro League
+1479,9023,Thisted FC,Denmark,
+1480,9026,Glentoran FC,,
+1481,9027,Kilwinning Rangers FC,Scotland,
+1482,9073,PASA Irodotos,Greece,
+1483,9083,Panegialios GS,Greece,
+1484,9095,Bnei Yehuda Tel Aviv,,
+1485,9100,Moghreb Atlético Tétouan,,
+1486,9131,Al-Hazem Sport Club,Saudi Arabia,Saudi Pro League
+1487,9153,Chesham United,England,
+1488,9165,Truro City FC,England,
+1489,9168,Houston Dynamo,United States,Major League Soccer
+1490,9171,New Zealand,Australia,
+1491,9211,Bohemian Football Club,,
+1492,9241,Diósgyőri VTK,,
+1493,9246,Jaegersborg BK,Denmark,
+1494,9284,Swift Hesperange,,
+1495,9415,APS Zakynthos,Greece,
+1496,9439,Feralpisalò,Italy,
+1497,9465,Petrolul Ploiesti,Romania,Superliga
+1498,9470,Leher TS Bremerhaven,Germany,
+1499,9477,CE L'Hospitalet,Spain,
+1500,9487,SV Waldkirch,Germany,
+1501,9527,Warrington Town,England,
+1502,9545,Rijnsburgse Boys,Netherlands,
+1503,9547,ADO '20 Heemskerk,Netherlands,
+1504,9572,BSG Chemie Leipzig,Germany,
+1505,9597,Avispa Fukuoka,Japan,J1 League
+1506,9598,Kawasaki Frontale,Japan,J1 League
+1507,9605,Leatherhead FC,England,
+1508,9614,Östersunds FK,Sweden,
+1509,9627,Ethnikos Alexandroupolis,Greece,
+1510,9636,Seattle Sounders FC,United States,Major League Soccer
+1511,9644,Raków Częstochowa,Poland,Pko Bp Ekstraklasa
+1512,9663,Excelsior '31 Rijssen,Netherlands,
+1513,9690,Bassano Virtus 55 ST,Italy,
+1514,9695,TSV Schott Mainz,Germany,
+1515,9811,Deportivo Pereira,,
+1516,9828,Daugava Daugavpils,,
+1517,9829,Southport FC,England,
+1518,9840,Al-Shabab Club,Saudi Arabia,Saudi Pro League
+1519,9849,USV Eschen/Mauren,,
+1520,9933,VV Katwijk,Netherlands,
+1521,9961,Deportivo Cali,,
+1522,9981,SDC Putten,Netherlands,
+1523,10004,Paris FC,France,Ligue 1
+1524,10010,Esporte Clube Bahia,Brazil,Campeonato Brasileiro Serie A
+1525,10090,Asociación Deportivo Pasto,,
+1526,10093,Independiente Medellín,,
+1527,10118,Sorrento Calcio,Italy,
+1528,10131,SV Grödig,Austria,
+1529,10140,SC Covilhã,Portugal,
+1530,10155,San Marino,Italy,
+1531,10157,FC Aktobe,,
+1532,10213,SV Drochtersen/Assel,Germany,
+1533,10217,Sarpsborg 08 Fotballforening,Norway,Eliteserien
+1534,10226,1.FC Kaan-Marienborn,Germany,
+1535,10262,Birkirkara FC,,
+1536,10284,SC Weiche Flensburg 08,Germany,
+1537,10301,FC Pyunik Yerevan,,
+1538,10381,1.FC Germania Egestorf/Langreder,Germany,
+1539,10390,Sanremese Calcio,Italy,
+1540,10391,Eastleigh FC,England,
+1541,10408,Thyella Patron,Greece,
+1542,10468,Stal Alchevsk (-2014),Ukraine,
+1543,10480,Shakhter Karaganda,,
+1544,10481,Tobol Kostanay,,
+1545,10482,Kairat Almaty,,
+1546,10484,Kasimpasa,Türkiye,Super Lig
+1547,10492,Esporte Clube Juventude,Brazil,Campeonato Brasileiro Serie A
+1548,10503,Deportes Tolima,,
+1549,10511,CA San Martín (San Juan),Argentina,Torneo Apertura
+1550,10518,Sauchie Juniors FC,Scotland,
+1551,10531,Sioni Bolnisi,,
+1552,10532,B36 Tórshavn,,
+1553,10540,Irtysh Pavlodar (-2020),,
+1554,10558,Carnoustie Panmure JFC,Scotland,
+1555,10580,Inverurie Loco Works FC,Scotland,
+1556,10586,Aris Limassol,,
+1557,10589,SV Roßbach/Verscheid,Germany,
+1558,10597,Lothian Thistle Hutchison Vale FC,Scotland,
+1559,10603,Floriana FC,,
+1560,10604,Hibernians FC,,
+1561,10605,Marsaxlokk FC,,
+1562,10607,AC Juvenes-Dogana,Italy,
+1563,10613,AC Virtus Acquaviva,,
+1564,10616,AC Libertas,,
+1565,10617,Tre Fiori FC,,
+1566,10625,Qarabağ FK,,
+1567,10627,FC Orel,Russia,
+1568,10639,MIKA Ashtarak,,
+1569,10670,AS Melfi,Italy,
+1570,10688,Sibir Novosibirsk (- 2019),Russia,
+1571,10690,Zorya Lugansk,Ukraine,Premier Liga
+1572,10693,FK Baku,,
+1573,10694,FC Gomel,,
+1574,10695,Shakhter Soligorsk,,
+1575,10715,RKSV Mierlo-Hout Helmond,Netherlands,
+1576,10716,VV Kloetinge,Netherlands,
+1577,10718,FC Andorra,Spain,
+1578,10719,FC Zestafoni,,
+1579,10734,The New Saints,,
+1580,10747,SP Tre Penne,,
+1581,10752,EB/Streymur,,
+1582,10780,FV Ravensburg,Germany,
+1583,10790,ASWH Ambacht,Netherlands,
+1584,10791,Renova Dzepciste,,
+1585,10794,SHO Oud Beijerland,Netherlands,
+1586,10796,VV Dubbeldam,Netherlands,
+1587,10803,SV Spakenburg,Netherlands,
+1588,10804,Sparta Nijkerk,Netherlands,
+1589,10806,VVOG Harderwijk,Netherlands,
+1590,10836,Stenlöse Boldklub,Denmark,
+1591,10854,FC Santa Coloma,,
+1592,10870,Fortaleza Esporte Clube,Brazil,Campeonato Brasileiro Serie A
+1593,10883,Mladost Podgorica,,
+1594,10895,Buxton FC,England,
+1595,10907,Zamora CF,Spain,
+1596,10918,Tved BK,Denmark,
+1597,10935,Dalbeattie Star FC,Scotland,
+1598,10948,Guangzhou Evergrande Taobao,,
+1599,10954,Aabyhöj IF,Denmark,
+1600,10956,Staines Town FC,England,
+1601,10968,BFC Viktoria 89 (- 2013),Germany,
+1602,10997,Clube do Remo,Brazil,Campeonato Brasileiro Serie A
+1603,11000,CD Lugo,Spain,
+1604,11040,FK Radnik Bijeljina,,
+1605,11055,FC Lienden,Netherlands,
+1606,11065,FK Decic Tuzi,,
+1607,11075,RKVV Westlandia Naaldwijk,Netherlands,
+1608,11085,Real SC,Portugal,
+1609,11107,Videoton FC,,
+1610,11121,Dinamo Bryansk,Russia,
+1611,11122,Avangard Kursk,Russia,
+1612,11123,Mashuk-KMV Pyatigorsk,Russia,
+1613,11125,Tekstilshchik Ivanovo,Russia,
+1614,11126,Mordovia Saransk (-2020),Russia,Premier Liga
+1615,11127,Ural Yekaterinburg,Russia,Premier Liga
+1616,11135,Nosta Novotroitsk,Russia,
+1617,11141,Toronto FC,United States,Major League Soccer
+1618,11143,Bishop's Stortford FC,England,
+1619,11177,Fleetwood Town,England,
+1620,11194,NK Lokomotiva Zagreb,Croatia,Supersport Hnl
+1621,11215,OFK Olimpik Novi Grad - Sarajevo,,
+1622,11245,UD San Sebastián de los Reyes,Spain,
+1623,11251,Whitburn FC,Scotland,
+1624,11259,CD Alcoyano,Spain,
+1625,11282,Alanyaspor,Türkiye,Super Lig
+1626,11310,Slough Town,England,
+1627,11312,HHC Hardenberg,Netherlands,
+1628,11337,Foligno Calcio,Italy,
+1629,11344,Dinamo Batumi,,
+1630,11379,Gala Fairydean Rovers FC,Scotland,
+1631,11380,ASFC Buzau (2016-2025),Romania,Superliga
+1632,11391,Auckland City FC,Australia,
+1633,11407,Gloucester City,England,
+1634,11411,FC Urartu Yerevan,,
+1635,11422,CE Sabadell FC,Spain,
+1636,11435,Chikhura Sachkhere,,
+1637,11438,Harrow Borough FC,England,
+1638,11479,SS Folgore/Falciano,,
+1639,11487,VV Haaglandia Zondag (- 2017),Netherlands,
+1640,11495,Ajax Amateurs,Netherlands,
+1641,11540,NSÍ Runavík,,
+1642,11590,Gernika Club,Spain,
+1643,11596,AD Alcorcón,Spain,
+1644,11601,Marino Luanco,Spain,
+1645,11602,CP Cacereño,Spain,
+1646,11608,SD Beasain,Spain,
+1647,11615,CD Guijuelo,Spain,
+1648,11623,CD Laguna,Spain,
+1649,11648,Independiente Santa Fe,,
+1650,11688,Giresunspor,Türkiye,Super Lig
+1651,11831,Club Atlético Tigre,Argentina,Torneo Apertura
+1652,11854,Junior FC,,
+1653,11907,Dacia Chisinau,,
+1654,11910,UE Sant Julia,,
+1655,11912,FC Ararat Yerevan,,
+1656,11914,FC Differdange 03,,
+1657,11915,Llanelli AFC,,
+1658,11964,Threave Rovers FC,Scotland,
+1659,11976,CS Fola Esch,,
+1660,12020,Harrogate Town,England,
+1661,12041,Angusht Nazran,Russia,
+1662,12043,Dinamo Barnaul,Russia,
+1663,12045,Dinamo Stavropol,Russia,
+1664,12048,Druzhba Maikop,Russia,
+1665,12049,FK Chita,Russia,
+1666,12052,Zvezda Ryazan,Russia,
+1667,12054,FC Tyumen,Russia,
+1668,12058,Ocean Nakhodka,Russia,
+1669,12059,Petrotrest St. Petersburg (-2013),Russia,
+1670,12060,Sibiryak Bratsk,Russia,
+1671,12065,Torpedo Vladimir,Russia,
+1672,12066,Energia Volzhsky (-2014),Russia,
+1673,12068,Vityaz Podolsk,Russia,
+1674,12069,Volga-1908 Tver (-2017),Russia,
+1675,12132,FK Jagodina,Serbia,
+1676,12163,Paksi FC,,
+1677,12176,CD El Palo,Spain,
+1678,12178,Frederikshavn fI,Denmark,
+1679,12179,Club Sportivo Independiente Rivadavia,Argentina,Torneo Apertura
+1680,12181,San Fernando CD,Spain,
+1681,12275,Kolding IF,Denmark,
+1682,12285,Kozakken Boys,Netherlands,
+1683,12301,Club Atlético Aldosivi,Argentina,Torneo Apertura
+1684,12302,Naftovyk-Ukrnafta Okhtyrka,Ukraine,
+1685,12321,Girona FC,Spain,Laliga
+1686,12335,Solihull Moors,England,
+1687,12346,FC Progrès Niederkorn,,
+1688,12351,Linares Deportivo,Spain,
+1689,12361,Marbella FC,Spain,
+1690,12386,Grenaa IF,Denmark,
+1691,12405,Real Unión Club,Spain,
+1692,12420,Irtysh Omsk,Russia,
+1693,12422,Kavkaztransgaz-2005 Ryzdvyany (-2013),Russia,
+1694,12423,Kecskeméti TE,,
+1695,12431,Smena Komsomolsk-na-Amure,Russia,
+1696,12432,FK Astrakhan,Russia,
+1697,12438,Volga Nizhniy Novgorod (- 2016),Russia,Premier Liga
+1698,12439,Volga Uljanovsk,Russia,
+1699,12444,Znamya Truda Orekhovo-Zuevo,Russia,
+1700,12451,RKSV Groene Ster,Netherlands,
+1701,12454,Club Atlético Sarmiento,Argentina,Torneo Apertura
+1702,12456,Türkgücü München,Germany,
+1703,12460,Flamurtari FC,,
+1704,12469,KF Skënderbeu,,
+1705,12567,CD Eldense,Spain,
+1706,12574,CD Godoy Cruz Antonio Tomba,Argentina,Torneo Apertura
+1707,12588,Gimnástica de Torrelavega,Spain,
+1708,12605,Real Balompédica Linense,Spain,
+1709,12606,Rishöj Boldklub,Denmark,
+1710,12622,B1908 Amager,Denmark,
+1711,12627,Kopenhagen KFUM,Denmark,
+1712,12634,VV SWZ Sneek,Netherlands,
+1713,12646,Desconocido,Denmark,
+1714,12652,SV TEC Tiel,Netherlands,
+1715,12658,Guiseley AFC,England,
+1716,12697,UE Sant Andreu,Spain,
+1717,12700,SV Deurne,Netherlands,
+1718,12732,VVSB Noordwijkerhout,Netherlands,
+1719,12859,FK Lovcen Cetinje,,
+1720,12869,Nantwich Town FC,England,
+1721,12886,Edinburgh City,Scotland,
+1722,13017,Kremin Kremenchuk,Ukraine,
+1723,13175,Karlslunde IF,Denmark,
+1724,13183,Avedöre IF,Denmark,
+1725,13189,Herlufsholm GF,Denmark,
+1726,13203,FK Gubkin (-2013),Russia,
+1727,13208,Kjellerup IF,Denmark,
+1728,13222,CD Mirandés,Spain,
+1729,13223,CD Valle de Egüés,Spain,
+1730,13225,CF Reus Deportiu,Spain,
+1731,13226,Caudal Deportivo,Spain,
+1732,13227,Coruxo FC,Spain,
+1733,13231,Haro Deportivo,Spain,
+1734,13238,SD Noja,Spain,
+1735,13240,Sestao River,Spain,
+1736,13241,UD Ibiza,Spain,
+1737,13242,CD Puertollano,Spain,
+1738,13244,Utebo FC,Spain,
+1739,13278,FC Tiraspol,,
+1740,13286,Chorley FC,England,
+1741,13290,Odder IGF,Denmark,
+1742,13313,Sudan,,
+1743,13353,Club Tijuana,Mexico,Liga Mx Clausura
+1744,13418,ÍF Fuglafjördur,,
+1745,13436,RSD Alcalá,Spain,
+1746,13438,CP Villarrobledo,Spain,
+1747,13457,Desconocido,Denmark,
+1748,13460,Desconocido,Denmark,
+1749,13467,Racing FC Union Luxembourg,,
+1750,13482,Desconocido,Denmark,
+1751,13485,Equatorial Guinea,,
+1752,13497,Uganda,,
+1753,13499,Astra Giurgiu (- 2024),Romania,
+1754,13556,Curzon Ashton,England,
+1755,13562,Savona FBC,Italy,
+1756,13642,BVV Barendrecht,Netherlands,
+1757,13661,Shotts Bon Accord,Scotland,
+1758,13663,Desconocido,Scotland,
+1759,13674,Syria,,
+1760,13677,Whitehill Welfare FC,Scotland,
+1761,13702,CF Rayo Majadahonda,Spain,
+1762,13726,MFK Karvina,Czech Republic,Chance Liga
+1763,13957,India,,
+1764,13958,Indonesia,,
+1765,13975,Tajikistan,,
+1766,14029,UD Villa de Santa Brígida,Spain,
+1767,14161,Haiti,,
+1768,14162,Qatar,,
+1769,14165,Oman,,
+1770,14171,Thonon Évian Grand Genève FC,France,Ligue 1
+1771,14178,Neman Grodno,,
+1772,14344,FC Ulisses Yerevan,,
+1773,14361,FC Teutonia 05 Ottensen,Germany,
+1774,14524,Dundonald Bluebell JFC,Scotland,
+1775,14554,Club Atlético Tucumán,Argentina,Torneo Apertura
+1776,14589,FC Orenburg,Russia,Premier Liga
+1777,14590,Spartak Kostroma,Russia,
+1778,14602,Asociación Atlética Estudiantes,Argentina,Torneo Apertura
+1779,14632,Aias Salaminas,Greece,
+1780,14649,Boyacá Chicó FC,,
+1781,14666,Tanzania,,
+1782,14672,Tonbridge Angels,England,
+1783,14680,Unión Magdalena,,
+1784,14687,Club Atlético Gimnasia y Esgrima de Mendoza,Argentina,Torneo Apertura
+1785,14763,Aalborg Freja IK,Denmark,
+1786,14773,Salisbury City (- 2014),England,
+1787,14796,CF La Nucía,Spain,
+1788,14888,US Città di Pontedera,Italy,
+1789,15122,Nart Cherkessk,Russia,
+1790,15171,FC Hennef 05,Germany,
+1791,15229,Botswana,,
+1792,15244,Ballymena United FC,,
+1793,15276,FK Spartak Subotica,Serbia,Super Liga Srbije
+1794,15299,Zhetysu Taldykorgan,,
+1795,15374,Calcio Portogruaro-Summaga,Italy,
+1796,15447,Ontinyent CF,Spain,
+1797,15457,North Korea,,
+1798,15643,UD Fraga,Spain,
+1799,15737,Jordan,,
+1800,15738,Malaysia,,
+1801,15906,Termalica Bruk-Bet Nieciecza Klub Sportowy,Poland,Pko Bp Ekstraklasa
+1802,15977,Hong Kong,,
+1803,16022,Antequera CF,Spain,
+1804,16055,Bergantiños FC,Spain,
+1805,16100,Desconocido,Denmark,
+1806,16122,Arenas Club,Spain,
+1807,16173,Vanlöse IF,Denmark,
+1808,16196,UE Cornellà,Spain,
+1809,16239,Desna Chernigiv,Ukraine,Premier Liga
+1810,16242,Gelios Kharkiv,Ukraine,
+1811,16245,FK Sevastopol (- 2014),Ukraine,Premier Liga
+1812,16247,PFK Stal Kamyanske (-2018),Ukraine,Premier Liga
+1813,16253,Broxburn Athletic FC,Scotland,
+1814,16266,Keith FC,Scotland,
+1815,16296,Krymteplytsya Molodizhne (- 2014),Ukraine,
+1816,16346,SG Aumund-Vegesack,Germany,
+1817,16387,UD Barbastro,Spain,
+1818,16425,DOS Kampen,Netherlands,
+1819,16430,Comoros,,
+1820,16486,CF Fuenlabrada,Spain,
+1821,16487,Lucena CF,Spain,
+1822,16492,UD Melilla,Spain,
+1823,16575,SD Amorebieta,Spain,
+1824,16576,CD Guadalajara,Spain,
+1825,16596,Peña Sport FC,Spain,
+1826,16602,UB Conquense,Spain,
+1827,16611,FС Taganrog (-2015),Russia,
+1828,16612,Lokomotiv Liski,Russia,
+1829,16613,Sakhalin Yuzhno-Sakhalinsk,Russia,
+1830,16614,Sever Murmansk,Russia,
+1831,16619,Metallurg-Oskol Stary Oskol,Russia,
+1832,16622,Desconocido,Spain,
+1833,16640,Club Rápido de Bouzas,Spain,
+1834,16646,UP Langreo,Spain,
+1835,16650,AS Ardealul Tg. Mures (- 2018),,
+1836,16687,CD Alfaro,Spain,
+1837,16694,Novelda CF,Spain,
+1838,16704,FK Krasnodar,Russia,Premier Liga
+1839,16736,Las Rozas CF,Spain,
+1840,16775,UD Alzira,Spain,
+1841,16779,Ordabasy Shymkent,,
+1842,16795,Granada CF,Spain,Laliga
+1843,16866,SC Genemuiden,Netherlands,
+1844,17133,Octane Perm,Russia,
+1845,17149,Hamrun Spartans,,
+1846,17209,Al-Wehda FC,Saudi Arabia,Saudi Pro League
+1847,17279,Dagdiesel Kaspijsk,Russia,
+1848,17399,Zenit Penza,Russia,
+1849,17425,Internacional de Bogotá,,
+1850,17436,Sibir-2 Novosibirsk (- 2019),Russia,
+1851,17593,Camelon Juniors FC,Scotland,
+1852,17602,The Spartans FC,Scotland,
+1853,17605,RKAV Volendam,Netherlands,
+1854,17675,Whitby Town,England,
+1855,17758,Palestine,,
+1856,17776,Associação Chapecoense de Futebol,Brazil,Campeonato Brasileiro Serie A
+1857,17782,AS Pirae,France,
+1858,17797,RVVH Ridderkerk,Netherlands,
+1859,17835,MTV Eintracht Celle,Germany,
+1860,17847,VSG Altglienicke,Germany,
+1861,17959,FC Vitebsk,,
+1862,17960,Karelia Petrozavodsk,Russia,
+1863,17980,Hemel Hempstead Town,England,
+1864,18105,PFK Lviv,Ukraine,Premier Liga
+1865,18154,VV Gemert,Netherlands,
+1866,18216,Achilles '29,Netherlands,
+1867,18263,Taunton Town,England,
+1868,18272,ES Sétif,,
+1869,18303,FC Oleksandriya,Ukraine,Premier Liga
+1870,18324,Lüneburger SK Hansa,Germany,
+1871,18385,Team Wellington (2004-2021),Australia,
+1872,18393,Hienghene Sport,France,
+1873,18443,CD Don Benito,Spain,
+1874,18470,FC Rijnvogels Katwijk,Netherlands,
+1875,18487,Al-Ahli Saudi Football Club,Saudi Arabia,Saudi Pro League
+1876,18506,Metalurg Skopje,,
+1877,18544,Al-Nassr Football Club,Saudi Arabia,Saudi Pro League
+1878,18586,Blauw Geel '38 / Jumbo,Netherlands,
+1879,18603,TuS Bersenbrück,Germany,
+1880,18669,Penya Deportiva Santa Eulalia,Spain,
+1881,18673,HVV Hollandia,Netherlands,
+1882,18687,CD Atlético Baleares,Spain,
+1883,18688,Atlético Granadilla,Spain,
+1884,18690,CD Izarra,Spain,
+1885,18691,Club Portugalete,Spain,
+1886,18693,SD Ejea,Spain,
+1887,18699,Sport-Union Neckarsulm,Germany,
+1888,18818,FC Chabab,Netherlands,
+1889,18843,VV Berkum,Netherlands,
+1890,18845,VV SVBO Emmen,Netherlands,
+1891,18950,SS Matera Calcio,Italy,
+1892,18963,Spartak Myjava,,
+1893,19090,FC Tskhinvali,,
+1894,19164,Paganese Calcio 1926,Italy,
+1895,19231,HBS Craeyenhout,Netherlands,
+1896,19294,Kaysar Kyzylorda,,
+1897,19301,CD Teruel,Spain,
+1898,19367,Tritium Calcio 1908,Italy,
+1899,19522,VPV Purmersteijn,Netherlands,
+1900,19553,MVV Alcides,Netherlands,
+1901,19559,VV De Valk,Netherlands,
+1902,19627,FK Horizont Turnovo,,
+1903,19657,Vendsyssel FF,Denmark,Superliga
+1904,19684,Jeju SK Football Club,"Korea, South",K League 1
+1905,19771,Akhisarspor,Türkiye,Super Lig
+1906,19775,Asociación de Fomento Deportivo Riestra Barrio Colón,Argentina,Torneo Apertura
+1907,19780,Dunav Ruse,,
+1908,19789,Yeni Malatyaspor,Türkiye,Super Lig
+1909,19926,CD Lealtad,Spain,
+1910,19934,EHC Hoensbroek,Netherlands,
+1911,19958,FC Kolomna,Russia,
+1912,19964,GVVV Veenendaal,Netherlands,
+1913,20057,AO Neas Ionias,Greece,
+1914,20058,PAO Krousona,Greece,
+1915,20084,Khimik-Arsenal Novomoskovsk,Russia,
+1916,20100,FC Vestsjaelland,Denmark,Superliga
+1917,20108,Jammerbugt FC,Denmark,
+1918,20119,Nordvest FC,Denmark,
+1919,20160,FC Svendborg,Denmark,
+1920,20220,Arosa SC,Spain,
+1921,20233,SD Negreira,Spain,
+1922,20323,Rubin 2 Kazan,Russia,
+1923,20361,Alleröd FK,Denmark,
+1924,20416,Ramsgate FC,England,
+1925,20417,IF Skjold Birkeröd,Denmark,
+1926,20423,SFK Nyva-V Vinnytsya,Ukraine,
+1927,20428,FC United of Manchester,England,
+1928,20519,Virtus Entella,Italy,
+1929,20528,CE Europa,Spain,
+1930,20529,Dinamo Kirov,Russia,
+1931,20535,Vityaz Krymsk,Russia,
+1932,20590,Rionegro Águilas,,
+1933,20603,Bonnyrigg Rose FC,Scotland,
+1934,20698,Balikesirspor,Türkiye,Super Lig
+1935,20746,Preston Athletic FC,Scotland,
+1936,20775,Metallurg Vyksa,Russia,
+1937,20780,ONS Sneek,Netherlands,
+1938,20782,SV TOP,Netherlands,
+1939,20786,Horsham FC,England,
+1940,20826,Tynecastle FC,Scotland,
+1941,20828,Dalkeith Thistle FC,Scotland,
+1942,20844,Real Avilés CF,Spain,
+1943,20877,Brackley Town,England,
+1944,20887,FK Jedinstvo Ub,Serbia,Super Liga Srbije
+1945,20914,CD Pradejón,Spain,
+1946,20915,CD Santurtzi,Spain,
+1947,20921,CDA Navalcarnero,Spain,
+1948,20923,Khimik Dzerzhinsk,Russia,
+1949,20928,Velarde Camargo CF,Spain,
+1950,20945,VV Capelle,Netherlands,
+1951,20952,AFC Totton,England,
+1952,20953,Bracknell Town,England,
+1953,20955,Gosport Borough,England,
+1954,20963,CE Constància,Spain,
+1955,20970,B.73 Slagelse,Denmark,
+1956,20971,BK Frem Saksköbing,Denmark,
+1957,20972,Christiansbjerg IF,Denmark,
+1958,20973,Marstal/Rise IF,Denmark,
+1959,20975,Odense KS,Denmark,
+1960,20976,Desconocido,Denmark,
+1961,20978,Desconocido,Denmark,
+1962,20979,Viby IF,Denmark,
+1963,20985,BK Viktoria,Denmark,
+1964,20986,Desconocido,Denmark,
+1965,20988,Nibe Boldklub,Denmark,
+1966,20990,Arbejder Sport Aarhus,Denmark,
+1967,20991,BK Rödovre,Denmark,
+1968,20992,Boldklubben 1960,Denmark,
+1969,20995,Desconocido,Denmark,
+1970,20997,Fredensborg BI,Denmark,
+1971,20998,Fredericia fF,Denmark,
+1972,20999,Frederiksberg Boldklub,Denmark,
+1973,21000,Gentofte VI,Denmark,
+1974,21001,Glamsbjerg IF,Denmark,
+1975,21003,Hundested IK,Denmark,
+1976,21005,Kvik/Aalestrup IF,Denmark,
+1977,21006,Ledöje-Smörum Fodbold,Denmark,
+1978,21007,Desconocido,Denmark,
+1979,21011,Taasinge fB,Denmark,
+1980,21033,Boldklubben Union,Denmark,
+1981,21034,FC Culpa,Denmark,
+1982,21035,FA 2000,Denmark,
+1983,21101,Kristiansund Ballklubb,Norway,Eliteserien
+1984,21122,CD Móstoles URJC,Spain,
+1985,21125,CD Puerta Bonita (- 2017),Spain,
+1986,21216,PFK Sumy (-2019),Ukraine,
+1987,21292,MSC Meppel,Netherlands,
+1988,21322,Atlético Sanluqueño CF,Spain,
+1989,21331,Pordenone Calcio,Italy,
+1990,21335,Arcos CF,Spain,
+1991,21337,Yeclano Deportivo,Spain,
+1992,21368,AD Unión Adarve,Spain,
+1993,21402,Zamudio SD,Spain,
+1994,21459,Gangwon Football Club,"Korea, South",K League 1
+1995,21469,FC De Bilt,Netherlands,
+1996,21474,SS Maceratese,Italy,
+1997,21479,SV Bon Boys Haaksbergen,Netherlands,
+1998,21500,Roda '46 Leusden,Netherlands,
+1999,21507,Lokomotiv 2 Moskow,Russia,
+2000,21508,Zaria Balti,,
+2001,21515,Dungannon Swifts FC,,
+2002,21532,Crusaders FC,,
+2003,21541,Aberystwyth Town,,
+2004,21548,CD San Roque de Lepe,Spain,
+2005,21560,Montilla CF,Spain,
+2006,21568,La Roda CF,Spain,
+2007,21569,Arlesey Town FC,England,
+2008,21586,Anagennisi Giannitson,Greece,
+2009,21597,FS Eordaikos,Greece,
+2010,21600,Makedonikos Neapolis,Greece,
+2011,21613,Doxa Kranoulas,Greece,
+2012,21615,KVV Quick '20 Oldenzaal,Netherlands,
+2013,21637,Akademia Togliatti (-2012),Russia,
+2014,21652,Chippenham Town,England,
+2015,21725,Tyrnavos 2005,Greece,
+2016,21735,Velocitas 1897 Groningen,Netherlands,
+2017,21766,Vallensbaek IF 39,Denmark,
+2018,21775,Teteks Tetovo,,
+2019,21777,BK Fremad Valby,Denmark,
+2020,21779,Husum Boldklub,Denmark,
+2021,21783,Skovshoved IF,Denmark,
+2022,21784,Sundby Boldklub,Denmark,
+2023,21795,Newtongrange Star FC,Scotland,
+2024,21835,FC UNA Strassen,,
+2025,21851,Aittitos Spaton,Greece,
+2026,21864,Thór Akureyri,,
+2027,21875,Stjarnan Gardabaer,,
+2028,21890,Asteras Iteas,Greece,
+2029,21903,Bukovyna Chernivtsi,Ukraine,
+2030,21934,FC Luftëtari (- 2020),,
+2031,21941,AS Fokikos Amfissas,Greece,
+2032,21957,AO Platanias,Greece,Super League 1
+2033,21965,ASV De Dijk,Netherlands,
+2034,21966,RKSV Nuenen,Netherlands,
+2035,21975,Football Club Mito HollyHock,Japan,J1 League
+2036,21984,RKSV UDI '19 Uden,Netherlands,
+2037,22010,FK Qabala,,
+2038,22045,US Latina Calcio,Italy,
+2039,22108,Corby Town,England,
+2040,22110,FC Helsingör,Denmark,Superliga
+2041,22112,FC Sydvest 05,Denmark,
+2042,22113,Frederikssund IK,Denmark,
+2043,22123,US Città di Fasano,Italy,
+2044,22140,KF Laçi,,
+2045,22171,Fagiano Okayama Sports Club,Japan,J1 League
+2046,22187,USD Breno,Italy,
+2047,22220,FC Astana,,
+2048,22235,Boldklubben Marienlyst,Denmark,
+2049,22249,Audace Cerignola,Italy,
+2050,22294,AS Viterbese Castrense,Italy,
+2051,22327,FC Rot-Weiß Koblenz,Germany,
+2052,22333,AC Ponte San Pietro-Isola,Italy,
+2053,22338,Terracina Calcio,Italy,
+2054,22381,Al-Raed SFC,Saudi Arabia,Saudi Pro League
+2055,22388,Lochee United FC,Scotland,
+2056,22426,St. Cuthbert Wanderers FC,Scotland,
+2057,22428,Wigtown & Bladnoch FC,Scotland,
+2058,22431,Stal Mielec,Poland,Pko Bp Ekstraklasa
+2059,22444,Dnepr Smolensk,Russia,
+2060,22461,Caernarfon Town,,
+2061,22499,Connah's Quay Nomads,,
+2062,22502,Cefn Druids,,
+2063,22552,Whitehawk FC,England,
+2064,22553,Chichester City,England,
+2065,22563,Oxford City,England,
+2066,22595,Didcot Town FC,England,
+2067,22672,AFC Fylde,England,
+2068,22682,KF Trepca 89,,
+2069,22687,Stourbridge FC,England,
+2070,22692,Skelmersdale United,England,
+2071,22703,VV De Meern,Netherlands,
+2072,22783,Kalju FC,,
+2073,22810,FK Armavir,Russia,
+2074,22832,JK Sillamäe Kalev,,
+2075,22842,FC Gagra,,
+2076,22879,PFK Shakhtar Sverdlovsk,Ukraine,
+2077,22902,Alianza FC,,
+2078,22928,Desconocido,Denmark,
+2079,22929,Odense KFUM,Denmark,
+2080,22995,Qyzyljar Petropavlovsk,,
+2081,23010,Marine FC,England,
+2082,23022,Gornyak Uchaly,Russia,
+2083,23088,Airbus UK Broughton,,
+2084,23110,FK Chelyabinsk,Russia,
+2085,23118,Stratford Town,England,
+2086,23161,Desconocido,Denmark,
+2087,23184,KFUM-Kameratene Oslo,Norway,Eliteserien
+2088,23297,HB Köge,Denmark,
+2089,23303,Civil Service Strollers FC,Scotland,
+2090,23304,Leith Athletic FC,Scotland,
+2091,23336,Vale of Leithen FC,Scotland,
+2092,23337,Wick Academy FC,Scotland,
+2093,23370,Kalev Tallinn,,
+2094,23371,Paide Linnameeskond,,
+2095,23377,FC Ponsacco 1920,Italy,
+2096,23380,Serbia and Montenegro,,
+2097,23533,VC Vlissingen,Netherlands,
+2098,23559,FK Banga Gargzdai,,
+2099,23560,FK Kruoja Pakruojis (-2015),,
+2100,23568,Zelvia,Japan,J1 League
+2101,23581,V-Varen Nagasaki,Japan,J1 League
+2102,23611,Olimpik Donetsk,Ukraine,Premier Liga
+2103,23613,Formartine United FC,Scotland,
+2104,23614,Fort William FC,Scotland,
+2105,23616,Fraserburgh FC,Scotland,
+2106,23617,Lossiemouth FC,Scotland,
+2107,23619,Rothes FC,Scotland,
+2108,23620,Strathspey Thistle FC,Scotland,
+2109,23621,Turriff United FC,Scotland,
+2110,23634,FK Poltava (-2018),Ukraine,
+2111,23664,FK Minsk,,
+2112,23685,Coldstream FC,Scotland,
+2113,23686,Easthouses Lily Miners Welfare FC,Scotland,
+2114,23688,Hawick Royal Albert United FC,Scotland,
+2115,23692,University of Stirling FC,Scotland,
+2116,23701,Culter FC,Scotland,
+2117,23703,Dundee North End FC,Scotland,
+2118,23705,Dunipace FC,Scotland,
+2119,23707,Hermes FC,Scotland,
+2120,23718,Newton Stewart FC,Scotland,
+2121,23777,SJK Seinäjoki,,
+2122,23826,RB Leipzig,Germany,Bundesliga
+2123,23911,Gandzasar Kapan,,
+2124,24106,Desconocido,Denmark,
+2125,24181,AB Taarnby,Denmark,
+2126,24184,Desconocido,Denmark,
+2127,24185,Saedding/Guldager IF,Denmark,
+2128,24186,Taarnby FF,Denmark,
+2129,24189,B.1973 Herlev,Denmark,
+2130,24191,IF Føroyar,Denmark,
+2131,24192,Ringsted IF,Denmark,
+2132,24193,Tuse IF,Denmark,
+2133,24198,Desconocido,Denmark,
+2134,24201,Nörresundby FB,Denmark,
+2135,24232,Bo'ness United FC,Scotland,
+2136,24245,Ümraniyespor,Türkiye,Super Lig
+2137,24288,Arsenal-Kyivshchyna Bila Tserkva,Ukraine,
+2138,24326,Ermis Aradippou,,
+2139,24349,La Fiorita 1967,,
+2140,24350,SS Cosmos,,
+2141,24391,Desconocido,Denmark,
+2142,24420,UD Logroñés,Spain,
+2143,24445,CD Estepona FS,Spain,
+2144,24501,Baikal Irkutsk,Russia,
+2145,24574,Gretna FC 2008,Scotland,
+2146,24575,HNK Gorica,Croatia,Supersport Hnl
+2147,24718,1.FC Rielasingen-Arlen,Germany,
+2148,24773,Anagennisi Epanomis,Greece,
+2149,24791,Unión Club Ceares,Spain,
+2150,24794,Chiclana CF,Spain,
+2151,24832,Víkingur Gøta,,
+2152,24839,Dragör Boldklub,Denmark,
+2153,24898,AC Renate,Italy,
+2154,24938,FC Djursland,Denmark,
+2155,24974,Yednist Plysky (-2018),Ukraine,
+2156,24981,Erani Filiatron,Greece,
+2157,24996,Pandramaikos AO,Greece,
+2158,25039,Shortwood United,England,
+2159,25119,Bramming Boldklub,Denmark,
+2160,25184,Club Atlético Barracas Central,Argentina,Torneo Apertura
+2161,25232,Haverfordwest County,,
+2162,25377,Arandina CF,Spain,
+2163,25379,CD Laudio,Spain,
+2164,25417,Girvan FC,Scotland,
+2165,25418,Glasgow University FC,Scotland,
+2166,25425,Golspie Sutherland FC,Scotland,
+2167,25442,Banks O' Dee FC,Scotland,
+2168,25462,Jove Español San Vicente,Spain,
+2169,25467,Philadelphia Union,United States,Major League Soccer
+2170,25483,CD Covadonga,Spain,
+2171,25490,AE Kalabakiou,Greece,
+2172,25495,Kolding Boldklub,Denmark,
+2173,25516,Nexö Boldklub Bornholm,Denmark,
+2174,25580,Melbourne City FC,Australia,A League Men
+2175,25745,Needham Market FC,England,
+2176,25817,CD Cova Piedade,Portugal,
+2177,25987,Veensche Boys,Netherlands,
+2178,26007,Olímpic Xàtiva,Spain,
+2179,26016,Sportlust '46 Woerden,Netherlands,
+2180,26045,Desconocido,Scotland,
+2181,26046,Rutherglen Glencairn FC,Scotland,
+2182,26069,Al-Qadsiah Saudi Football Club,Saudi Arabia,Saudi Pro League
+2183,26091,Al-Duhail SC,,
+2184,26122,Banbury United,England,
+2185,26132,UE Llagostera,Spain,
+2186,26141,St. Andrews United FC,Scotland,
+2187,26142,Blackburn United FC,Scotland,
+2188,26144,Dunbar United FC,Scotland,
+2189,26145,Haddington Athletic FC,Scotland,
+2190,26147,Jeanfield Swifts FC,Scotland,
+2191,26151,Luncarty FC,Scotland,
+2192,26154,Tranent FC,Scotland,
+2193,26319,Loja CD,Spain,
+2194,26326,UE Engordany,,
+2195,26353,CD Huétor Tájar,Spain,
+2196,26395,UD Tomares,Spain,
+2197,26444,SV Hemelingen,Germany,
+2198,26459,NK Veres Rivne,Ukraine,Premier Liga
+2199,26461,Dynamo Khmelnytskyi (-2013),Ukraine,
+2200,26488,SV Oss '20,Netherlands,
+2201,26507,Kastrup BK,Denmark,
+2202,26618,AER Afantou,Greece,
+2203,26619,Odysseas Kordeliou,Greece,
+2204,26641,Tytan Armyansk (- 2014),Ukraine,
+2205,26720,Rushall Olympic,England,
+2206,26726,Krystal Kherson,Ukraine,
+2207,26761,Desconocido,Denmark,
+2208,26789,FC Pro Vercelli 1892,Italy,
+2209,26837,SV Morlautern,Germany,
+2210,26854,Asteras Magoulas,Greece,
+2211,26860,SC Caronnese,Italy,
+2212,26883,USD Sestri Levante 1919,Italy,
+2213,26937,FC Skanderborg,Denmark,
+2214,26955,USD Olginatese,Italy,
+2215,26957,SV Rödinghausen,Germany,
+2216,26973,AO Glyfadas,Greece,
+2217,26985,NK Bravo,,
+2218,27045,Maldon & Tiptree FC,England,
+2219,27088,HV & CV Quick,Netherlands,
+2220,27103,SV Venray,Netherlands,
+2221,27114,KF Egnatia,,
+2222,27116,FK Kukësi,,
+2223,27118,FK Jelgava,,
+2224,27221,Al-Fateh Club,Saudi Arabia,Saudi Pro League
+2225,27227,Lokomotyv Kyiv,Ukraine,
+2226,27349,ASD Chieri Calcio,Italy,
+2227,27448,CD Roda,Spain,
+2228,27462,AC Este 1920,Italy,
+2229,27525,Santarcangelo Calcio,Italy,
+2230,27561,US Adriese 1906,Italy,
+2231,27657,FC Francavilla 1931,Italy,
+2232,27738,Herstedoster IC,Denmark,
+2233,27774,Cork City FC,,
+2234,27843,Bala Town,,
+2235,27932,MITOS Novocherkassk (-2016),Russia,
+2236,28014,UD Poblense,Spain,
+2237,28082,FC Ballkani,,
+2238,28095,FK Ufa,Russia,Premier Liga
+2239,28097,Dinamo Kostroma (-2022),Russia,
+2240,28098,FC Kaluga,Russia,
+2241,28175,Klitmöller IF,Denmark,
+2242,28378,Koninklijke HFC Haarlem,Netherlands,
+2243,28457,East Kilbride FC,Scotland,
+2244,28633,UE Santa Coloma,,
+2245,28643,SK Beveren,Belgium,Jupiler Pro League
+2246,28760,SK Austria Klagenfurt,Austria,Bundesliga
+2247,28804,Desconocido,Netherlands,
+2248,28844,Al-Taawoun Football Club,Saudi Arabia,Saudi Pro League
+2249,28854,Listrup UIF,Denmark,
+2250,28858,VV Dongen,Netherlands,
+2251,28893,Puszcza Niepolomice,Poland,Pko Bp Ekstraklasa
+2252,28931,BFC Daugavpils,,
+2253,28936,FK Spartaks Jurmala,,
+2254,28954,Ballerup Skovlunde Fodbold,Denmark,
+2255,28956,AEL Kalloni,Greece,Super League 1
+2256,28958,FC Lusitanos,,
+2257,29053,SC Gjilani,,
+2258,29095,Extremadura UD,Spain,
+2259,29109,Girnyk-Sport Gorishni Plavni,Ukraine,
+2260,29160,Prestatyn Town,,
+2261,29198,Trival Valderas Alcorcón,Spain,
+2262,29201,HZVV Hoogeveen,Netherlands,
+2263,29228,Royal Excel Mouscron (-2022),Belgium,Jupiler Pro League
+2264,29270,Atlético Mancha Real,Spain,
+2265,29271,CD Tudelano,Spain,
+2266,29281,Skala Stryi,Ukraine,
+2267,29325,Wilhelmina '08,Netherlands,
+2268,29359,RKSV HVCH,Netherlands,
+2269,29383,Desconocido,Denmark,
+2270,29384,Bolbro G&IF,Denmark,
+2271,29386,Döllefjelde-Musse IF,Denmark,
+2272,29387,Egen UI,Denmark,
+2273,29390,Grindsted GIF,Denmark,
+2274,29391,IF Lyseng,Denmark,
+2275,29393,Østre Boldklub,Denmark,
+2276,29394,Desconocido,Denmark,
+2277,29397,AO Giouchtas,Greece,
+2278,29476,RSV Eintracht 1949,Germany,
+2279,29490,Albalonga Calcio,Italy,
+2280,29512,Chatham Town,England,
+2281,29573,Cultural Durango,Spain,
+2282,29638,BSC Hastedt,Germany,
+2283,29657,Cupar Hearts AFC,Scotland,
+2284,29700,AFC Unirea 04 Slobozia,Romania,Superliga
+2285,29733,SD Leioa,Spain,
+2286,29739,CD Getxo,Spain,
+2287,29808,Tilykratis Lefkadas,Greece,
+2288,29817,Ikonomos Tsaritsanis,Greece,
+2289,29831,FCV Farul Constanta,Romania,Superliga
+2290,29842,Concord Rangers,England,
+2291,29914,Energiya Nova Kakhovka,Ukraine,
+2292,29962,Iraklis Psachnon,Greece,
+2293,29988,SV Atlas Delmenhorst,Germany,
+2294,30006,1.CfR Pforzheim,Germany,
+2295,30037,FK Celik Niksic,,
+2296,30120,Athlitiki Enosi Kifisias,Greece,Super League 1
+2297,30127,Biggleswade Town,England,
+2298,30205,ASD Città di Marino,Italy,
+2299,30326,Gelbison,Italy,
+2300,30433,FCI Tallinn,,
+2301,30613,Kisvárda FC,,
+2302,30686,FC Milsami Orhei,,
+2303,30696,UD Socuéllamos,Spain,
+2304,30697,Podillya Khmelnytskyi,Ukraine,
+2305,30698,Girnyk Kryvyi Rig,Ukraine,
+2306,30863,CA Pulpileño,Spain,
+2307,30925,Gwangju Football Club,"Korea, South",K League 1
+2308,30956,AZSV Aalten,Netherlands,
+2309,31008,Al-Riyadh Saudi Club,Saudi Arabia,Saudi Pro League
+2310,31082,Zhemchuzhyna Yalta (- 2014),Ukraine,
+2311,31130,Newtown AFC,,
+2312,31255,SS Akragas Città dei Templi,Italy,
+2313,31276,FK Sfîntul Gheorghe Suruceni (- 2023),,
+2314,31284,Club Atlético Central Córdoba,Argentina,Torneo Apertura
+2315,31367,Chester FC,England,
+2316,31614,Ludogorets Razgrad,,
+2317,31619,Aias Gastounis,Greece,
+2318,31622,Suwon FC,"Korea, South",K League 1
+2319,31775,Syngenta FC,Scotland,
+2320,31872,Termoli Calcio 1920,Italy,
+2321,32017,FC Dila Gori,,
+2322,32036,Avangard Kramatorsk,Ukraine,
+2323,32041,Fortaleza CEIF,,
+2324,32113,FK IMT Belgrad,Serbia,Super Liga Srbije
+2325,32125,Mosta FC,,
+2326,32129,Balzan FC,,
+2327,32218,FK Piter St. Petersburg (-2013),Russia,
+2328,32328,Al-Najma Sport Club,Saudi Arabia,Saudi Pro League
+2329,32364,Curaçao,,
+2330,32534,FVC Leeuwarden,Netherlands,
+2331,32548,Yakutia Yakutsk (-2017),Russia,
+2332,32679,Nove Zhyttya Andriivka,Ukraine,
+2333,32713,SV Deltasport Vlaardingen,Netherlands,
+2334,32755,Ethnikos Gazoros,Greece,
+2335,32768,Gzira United FC,,
+2336,32832,FK Riteriai,,
+2337,33000,FC 's-Gravenzande,Netherlands,
+2338,33139,VV Zwaluwen Vlaardingen,Netherlands,
+2339,33141,FK Kalush,Ukraine,
+2340,33179,Slavutych Cherkasy,Ukraine,
+2341,33206,FC Llapi,,
+2342,33209,FK Odessa,Ukraine,
+2343,33244,FShM Moskau,Russia,
+2344,33303,SD Logroñés,Spain,
+2345,33306,Gimnástica Segoviana CF,Spain,
+2346,33324,Vejle Boldklub Kolding,Denmark,
+2347,33328,FK Radnik Surdulica,Serbia,Super Liga Srbije
+2348,33330,Juliana '31,Netherlands,
+2349,33424,ODIN '59 Heemskerk,Netherlands,
+2350,33426,Desconocido,Netherlands,
+2351,33427,SV Urk,Netherlands,
+2352,33429,VV GOES,Netherlands,
+2353,33430,VV Hoogland,Netherlands,
+2354,33431,Desconocido,Netherlands,
+2355,33432,VV Staphorst,Netherlands,
+2356,33438,AO Episkopi Rethymnou,Greece,
+2357,33439,AS Rouvas,Greece,
+2358,33450,PO Elassonas,Greece,
+2359,33487,Aetos Makrychoriou,Greece,
+2360,33490,AE Ermionidas,Greece,
+2361,33535,Biolog-Novokubansk Progress,Russia,
+2362,33536,FK Podolje,Russia,
+2363,33571,Real Farma Ovidiopol,Ukraine,
+2364,33593,Club Lleida Esportiu,Spain,
+2365,33600,Huracán Valencia CF,Spain,
+2366,33631,Astrapi Mesopotamias,Greece,
+2367,33734,SS Monopoli 1966,Italy,
+2368,33741,FC Drita,,
+2369,33777,Alvechurch FC,England,
+2370,33783,FC RFS,,
+2371,33818,Náxara CD,Spain,
+2372,33863,Desconocido,Denmark,
+2373,33864,Desconocido,Denmark,
+2374,33867,Desconocido,Denmark,
+2375,33872,Vejlby-Risskov Idraetsklub,Denmark,
+2376,33878,Vaerebro BK,Denmark,
+2377,33966,ACSM Politehnica Iasi,Romania,Superliga
+2378,34027,Barwell FC,England,
+2379,34119,UD Maracena,Spain,
+2380,34129,CD Tuilla,Spain,
+2381,34148,UCAM Murcia CF,Spain,
+2382,34156,USV Hercules,Netherlands,
+2383,34205,ASD Santhià Calcio,Italy,
+2384,34230,Syzran-2003,Russia,
+2385,34396,VV Hoogeveen,Netherlands,
+2386,34429,KF Feronikeli Drenas,,
+2387,34434,RKSV Wittenhorst,Netherlands,
+2388,34437,VV Hoogezand,Netherlands,
+2389,34452,FC Aalsmeer,Netherlands,
+2390,34455,VV Sittard,Netherlands,
+2391,34461,East Thurrock United,England,
+2392,34468,Metropolitan Police,England,
+2393,34549,AE Prat,Spain,
+2394,34559,Lorca FC,Spain,
+2395,34649,GSD RapalloBogliasco,Italy,
+2396,34711,FC Santos Tartu,,
+2397,34798,South Shields FC,England,
+2398,34860,Yate Town,England,
+2399,34888,Salford City,England,
+2400,34911,Neom Sports Club,Saudi Arabia,Saudi Pro League
+2401,34979,VV De Zouaven,Netherlands,
+2402,35164,CD Marino,Spain,
+2403,35197,Merstham FC,England,
+2404,35273,PAO Vardas,Greece,
+2405,35312,Drumchapel United FC,Scotland,
+2406,35411,AO Kassiopi,Greece,
+2407,35415,Eginiakos,Greece,
+2408,35423,Diagoras Vrachneikon,Greece,
+2409,35429,Ethnikos Sochou,Greece,
+2410,35433,Kampaniakos,Greece,
+2411,35444,Orfeas Xanthis,Greece,
+2412,35450,Pyrasos Neas Agchialou,Greece,
+2413,35452,Thesprotos Igoumenitsas,Greece,
+2414,35460,AO Kyanous Asteras Varis,Greece,
+2415,35473,Pamisos Messinis,Greece,
+2416,35475,AO Porou,Greece,
+2417,35476,AO Trachones Alimou,Greece,
+2418,35492,AE Mesolongiou,Greece,
+2419,35545,FK Iskra Danilovgrad,,
+2420,35626,Sarnese 1926,Italy,
+2421,35759,Bucheon Football Club 1995,"Korea, South",K League 1
+2422,35935,CD Palencia Cristo Atlético,Spain,
+2423,35941,Volgar-Astrakhan Astrakhan,Russia,
+2424,36060,CD Mensajero,Spain,
+2425,36100,Western Sydney Wanderers,Australia,A League Men
+2426,36110,Magreb '90,Netherlands,
+2427,36136,FC Veris Chisinau,,
+2428,36285,CD Laredo,Spain,
+2429,36551,CD Quintanar de la Orden,Spain,
+2430,36625,FC Ternopil ( -2018),Ukraine,
+2431,36661,Rusj St. Petersburg (-2014),Russia,
+2432,36678,CVV de Jodan Boys,Netherlands,
+2433,36683,CVV Blauw Wit '34 Leeuwarden,Netherlands,
+2434,36686,Desconocido,Netherlands,
+2435,36745,AC Tuttocuoio,Italy,
+2436,36755,Isloch Minsk Region,,
+2437,36846,Arroyo CP,Spain,
+2438,36922,FK Tekstilac Odzaci,Serbia,Super Liga Srbije
+2439,36972,Chaika Peschanokopskoe,Russia,
+2440,36995,VV Sliedrecht,Netherlands,
+2441,36999,Sumgayit PFC,,
+2442,37022,Alania-D Vladikavkaz,Russia,
+2443,37029,FK Dolgoprudnyi,Russia,
+2444,37043,Apollon Kryas Vrysis,Greece,
+2445,37064,UD Somozas,Spain,
+2446,37093,VV Duno Doorwerth,Netherlands,
+2447,37096,SKA Odessa (2010),Ukraine,
+2448,37125,Apollon Paralimniou,Greece,
+2449,37153,CD Marchamalo,Spain,
+2450,37169,Puskás Akadémia FC,,
+2451,37177,UkrAgroKom Golovkivka,Ukraine,
+2452,37255,FK Csikszereda Miercurea Ciuc,Romania,Superliga
+2453,37276,PGS Kissamikos,Greece,
+2454,37319,Desconocido,Netherlands,
+2455,37335,AO Ermis Zonianon,Greece,
+2456,37339,OF Ierapetras,Greece,
+2457,37356,Catarroja CF,Spain,
+2458,37448,Thyella Rafinas,Greece,
+2459,37463,AC Delta Rovigo,Italy,
+2460,37486,Darlington FC,England,
+2461,37554,FC Sönderborg,Denmark,
+2462,37555,Morud IF,Denmark,
+2463,37624,FC Metaloglobus Bucharest,Romania,Superliga
+2464,37678,RKVV DESO Oss,Netherlands,
+2465,37772,AE Karaiskakis Artas,Greece,
+2466,37779,Desconocido,Greece,
+2467,37914,Alashkert Yerevan FC,,
+2468,37935,Desconocido,Denmark,
+2469,37989,Arsenal Tivat,,
+2470,38059,Ciudad Lucena,Spain,
+2471,38146,AWC Wijchen,Netherlands,
+2472,38148,DOSKO Bergen op Zoom,Netherlands,
+2473,38170,VV OWIOS Oldebroek,Netherlands,
+2474,38173,Vélez CF,Spain,
+2475,38204,Lincoln Red Imps FC,,
+2476,38208,St Joseph's FC,,
+2477,38268,CD Manchego Ciudad Real,Spain,
+2478,38290,Pro Piacenza 1919,Italy,
+2479,38405,Atlético de Lugones,Spain,
+2480,38456,UE Olot,Spain,
+2481,38541,Almopos Arideas,Greece,
+2482,38561,Correggese Calcio 1948,Italy,
+2483,38628,Llaneros FC,,
+2484,38651,CD Santa Amalia,Spain,
+2485,38834,CD Cortes,Spain,
+2486,38898,Football Club Anyang,"Korea, South",K League 1
+2487,38899,King's Lynn Town,England,
+2488,38921,Dinamo-Auto Tiraspol (-2024),,
+2489,39097,Obolon Kyiv,Ukraine,Premier Liga
+2490,39200,Luki-Energia Velikie Luki,Russia,
+2491,39432,VV SteDoCo,Netherlands,
+2492,39470,TSV Steinbach Haiger,Germany,
+2493,39536,Al-Orobah FC,Saudi Arabia,Saudi Pro League
+2494,39711,ACD Campodarsego,Italy,
+2495,39722,Erzurumspor FK,Türkiye,Super Lig
+2496,39803,Sirens FC,,
+2497,39989,Frattese Calcio,Italy,
+2498,40058,New York City Football Club,United States,Major League Soccer
+2499,40090,FK Kauno Zalgiris,,
+2500,40139,CD Sariñena,Spain,
+2501,40162,CD Tropezón,Spain,
+2502,40168,AD San Juan,Spain,
+2503,40175,UD Mutilvera,Spain,
+2504,40188,Atlético de San Luis,Mexico,Liga Mx Clausura
+2505,40253,MASV Arnhem,Netherlands,
+2506,40335,RKSV Minor,Netherlands,
+2507,40352,SS Matelica Calcio,Italy,
+2508,40373,FC Viktoria 1889 Berlin,Germany,
+2509,40387,FK Karlivka,Ukraine,
+2510,40426,FC Tosno (-2018),Russia,Premier Liga
+2511,40427,FС Vologda (-2014),Russia,
+2512,40445,Nestos Chrysoupolis,Greece,
+2513,40523,FK Nikopol,Ukraine,
+2514,40570,RKSV Volkel,Netherlands,
+2515,40572,SV DFS Opheusden,Netherlands,
+2516,40573,SVL Langbroek,Netherlands,
+2517,40604,Arda Kardzhali,,
+2518,40731,CF Montañesa,Spain,
+2519,40735,UE Vic,Spain,
+2520,40737,FK Belogorsk,Russia,
+2521,40770,Enerhiya Mykolaiv,Ukraine,
+2522,40798,Gazprom Transgaz Stavropol (- 2014),Russia,
+2523,40800,Krogsbölle-Roerslev FK,Denmark,
+2524,40804,Tarup-Paarup IF,Denmark,
+2525,40812,Universitatea Craiova,Romania,Superliga
+2526,40896,Strogino Moscow,Russia,
+2527,40977,Atlético Astorga,Spain,
+2528,40979,CD Cayón,Spain,
+2529,41029,CF Vimenor,Spain,
+2530,41061,Corvinul Hunedoara,,
+2531,41127,Myr Gornostaivka,Ukraine,
+2532,41133,Iberia 1999 Tbilisi,,
+2533,41166,Iraklis Ampelokipon,Greece,
+2534,41197,AE Sparti,Greece,
+2535,41201,PFK Tambov (-2021),Russia,Premier Liga
+2536,41229,AO Neos Asteras Rethymnou,Greece,
+2537,41230,CD Diocesano,Spain,
+2538,41231,FK Sochi,Russia,Premier Liga
+2539,41274,Beerschot VA,Belgium,Jupiler Pro League
+2540,41278,ACSC FC Arges,Romania,Superliga
+2541,41300,Boldklubben Stjernen 1968,Denmark,
+2542,41303,FC Udfordringen,Denmark,
+2543,41304,Desconocido,Denmark,
+2544,41305,Mejrup GU,Denmark,
+2545,41394,CD Boiro,Spain,
+2546,41403,SD Tarazona,Spain,
+2547,41404,Desconocido,Spain,
+2548,41409,CD Varea,Spain,
+2549,41444,UM Escobedo,Spain,
+2550,41494,FC Saxan Ceadir-Lunga,,
+2551,41604,Atlético Tordesillas,Spain,
+2552,41709,CE Manresa,Spain,
+2553,41761,FC Ascó,Spain,
+2554,41916,Inter Club d'Escaldes,,
+2555,41934,Desconocido,Netherlands,
+2556,42039,Salamanca CF UDS,Spain,
+2557,42165,Daventry Town,England,
+2558,42245,Steins Thistle,Scotland,
+2559,42246,Europa FC,,
+2560,42310,FA Siauliai,,
+2561,42457,Club Atlético Antoniano,Spain,
+2562,42546,Mons Calpe SC,,
+2563,42572,DTS '35 Ede,Netherlands,
+2564,42907,CFJ Mollerussa,Spain,
+2565,42928,UE Rubí,Spain,
+2566,42955,AIA-Tranbjerg,Denmark,
+2567,43032,FC Bruno's Magpies,,
+2568,43162,FK Liepaja,Ukraine,
+2569,43306,LONGA '30,Netherlands,
+2570,43454,Juventud Torremolinos CF,Spain,
+2571,43502,Chertanovo Moscow,Russia,
+2572,43532,FK Tuzla City,,
+2573,43552,Ethnikos Neou Keramidiou,Greece,
+2574,43624,WAVV Wageningen,Netherlands,
+2575,43857,OFC Oostzaan,Netherlands,
+2576,43957,FC Stumbras Kaunas (- 2019),,
+2577,44006,Bodrum FK,Türkiye,Super Lig
+2578,44129,SD Formentera,Spain,
+2579,44167,RKAVV Leidschendam,Netherlands,
+2580,44194,Villarrubia CF,Spain,
+2581,44223,AS Giana Erminio,Italy,
+2582,44349,AVV Swift,Netherlands,
+2583,44360,Araz-Nakhchivan,,
+2584,44427,RKSV De Ster,Netherlands,
+2585,44452,SC 't Zand Tilburg,Netherlands,
+2586,44455,VV Eemdijk,Netherlands,
+2587,44482,BSC Glasgow,Scotland,
+2588,44504,Vybor-Kurbatovo Voronezh (-2015),Russia,
+2589,44518,Desconocido,Netherlands,
+2590,44564,Xerez Deportivo FC,Spain,
+2591,44572,VV Buitenpost,Netherlands,
+2592,44584,Deportiva Minera,Spain,
+2593,44588,Barsa Sumy,Ukraine,
+2594,44594,RKVV DEM,Netherlands,
+2595,44605,VV Chevremont,Netherlands,
+2596,44640,CD Azuaga,Spain,
+2597,44675,VV DZOH Emmen,Netherlands,
+2598,44682,Olde Veste '54,Netherlands,
+2599,44684,ZVV Pelikaan,Netherlands,
+2600,44686,SC Spirit '30 Hoogkarspel,Netherlands,
+2601,44687,VV Oude Maas,Netherlands,
+2602,44688,DOS '37 Vriezenveen,Netherlands,
+2603,44694,SJC Noordwijk,Netherlands,
+2604,44717,Desconocido,Netherlands,
+2605,44730,Zeilbergse Sport Vereniging,Netherlands,
+2606,44753,FK Domodedovo (-2017),Russia,
+2607,44850,RKVVV Best Vooruit,Netherlands,
+2608,44884,AltoVicentino,Italy,
+2609,44914,Caledonian Braves FC,Scotland,
+2610,44920,TOGB Berkel,Netherlands,
+2611,44946,Desconocido,Scotland,
+2612,44972,SV De Foresters Heiloo,Netherlands,
+2613,45044,Solyaris Moskau (-2017),Russia,
+2614,45045,Afips Afipskiy (-2018),Russia,
+2615,45048,Taastrup FC,Denmark,
+2616,45052,Desconocido,Denmark,
+2617,45053,Desconocido,Denmark,
+2618,45057,Vejgaard B,Denmark,
+2619,45155,FK Sevastopol,Russia,
+2620,45156,TSK-Tavriya Simferopol,Russia,
+2621,45157,Zhemchuzhina Yalta,Russia,
+2622,45200,Chayka Petropavlivska Borshchagivka,Ukraine,
+2623,45286,JSV Nieuwegein,Netherlands,
+2624,45323,Spartak Yoshkar-Ola,Russia,
+2625,45353,Sassari Latte Dolce,Italy,
+2626,45457,Pafos FC,,
+2627,45520,CSF Speranta Nisporeni (- 2021),,
+2628,45574,Llandudno FC,,
+2629,45604,Orlando City Soccer Club,United States,Major League Soccer
+2630,45649,Lochar Thistle FC,Scotland,
+2631,45702,Omiros Neochoriou,Greece,
+2632,45792,Ciliverghe Calcio,Italy,
+2633,45894,Monterosi FC,Italy,
+2634,45913,Zvezda St. Petersburg,Russia,
+2635,45922,Spennymoor Town,England,
+2636,45923,Norton United,England,
+2637,45935,AP Brera,,
+2638,45950,Jubbega,Netherlands,
+2639,46061,Haringey Borough FC,England,
+2640,46104,ZVV Zaanlandia,Netherlands,
+2641,46173,Doxa Volaka,Greece,
+2642,46225,SV Laar,Netherlands,
+2643,46290,Sportclub Silvolde (- 2023),Netherlands,
+2644,46337,Pineto Calcio,Italy,
+2645,46339,Atarfe Industrial CF,Spain,
+2646,46345,Fortuna Wormerveer,Netherlands,
+2647,46643,FC Petrocub Hincesti,,
+2648,46688,Colville Park AFC,Scotland,
+2649,46710,Zira FC,,
+2650,46735,Vildbjerg SF,Denmark,
+2651,46841,FC Westfields,England,
+2652,46842,Hereford FC,England,
+2653,46854,Mérida AD,Spain,
+2654,46887,KF Dukagjini,,
+2655,46889,Cray Valley Paper Mills,England,
+2656,47051,CD El Álamo,Spain,
+2657,47317,AD Valdinievole Montecatini,Italy,
+2658,47421,CF Talavera de la Reina,Spain,
+2659,47486,CD Quintanar del Rey,Spain,
+2660,47525,Desconocido,Russia,
+2661,47880,CD Ebro,Spain,
+2662,48260,Akadimia Platamona,Greece,
+2663,48325,Riga FC,,
+2664,48332,Kolos Kovalivka,Ukraine,Premier Liga
+2665,48521,AO Vistonidas,Greece,
+2666,48712,Union Titus Petange,,
+2667,48725,Desconocido,Greece,
+2668,48726,Rukh Lviv,Ukraine,Premier Liga
+2669,48728,FC Mykolaiv,Ukraine,
+2670,48733,Girnyk Sosnivka,Ukraine,
+2671,48807,Viktor Ponedelnik Football Akademia,Russia,
+2672,48968,Zorkiy Krasnogorsk,Russia,
+2673,48979,Panthiraikos AO,Greece,
+2674,48991,Greifswalder FC,Germany,
+2675,49018,Shaw Lane A.F.C.,England,
+2676,49149,FK Panevezys,,
+2677,49189,Cumbernauld Colts FC,Scotland,
+2678,49283,FC Juárez,Mexico,Liga Mx Clausura
+2679,49306,Balkany Zorya,Ukraine,
+2680,49318,PAS Acheron Kanalakiou,Greece,
+2681,49364,Ingulets Petrove,Ukraine,Premier Liga
+2682,49430,AZ Picerno,Italy,
+2683,49587,Zhemchuzhyna Odesa,Ukraine,
+2684,49610,Trastevere Calcio,Italy,
+2685,49634,SKK Demnya,Ukraine,
+2686,49672,IF Frem Bjaeverskov,Denmark,
+2687,49673,Desconocido,Denmark,
+2688,49674,Desconocido,Denmark,
+2689,49675,Hilleröd Fodbold,Denmark,
+2690,49677,Fuglebakken KFUM,Denmark,
+2691,49679,Desconocido,Denmark,
+2692,49699,UD San Pedro,Spain,
+2693,49702,FK Nizhny Novgorod,Russia,Premier Liga
+2694,49734,FC Jumilla (- 2019),Spain,
+2695,49806,CF Lorca Deportiva,Spain,
+2696,49878,VV SCM Maastricht,Netherlands,
+2697,49912,Condal Club,Spain,
+2698,49939,Virtus Francavilla Calcio,Italy,
+2699,49957,Águilas FC,Spain,
+2700,50108,CD Algar,Spain,
+2701,50120,UD Barbadás,Spain,
+2702,50121,CD Becerril,Spain,
+2703,50257,Atlético Saguntino,Spain,
+2704,50260,Internacional de Madrid,Spain,
+2705,50358,ASD Lanusei Calcio,Italy,
+2706,50359,Shakhter Peshelan,Russia,
+2707,50406,Aetos Orfanou,Greece,
+2708,50498,AO Sellanon,Greece,
+2709,50531,Al-Fayha FC,Saudi Arabia,Saudi Pro League
+2710,50532,Damac Football Club,Saudi Arabia,Saudi Pro League
+2711,50586,Energomash Belgorod (-2018),Russia,
+2712,50587,Metallurg Asha,Russia,
+2713,50600,Restavratsiya Krasnoyarsk,Russia,
+2714,50649,SD Almazán,Spain,
+2715,50684,CD Coria,Spain,
+2716,50713,Aris Avatou,Greece,
+2717,50716,Atromitos Palama,Greece,
+2718,50722,Desconocido,Greece,
+2719,50728,PO Fikis,Greece,
+2720,50983,FK Podgorica,,
+2721,51142,Thiseas Agrias,Greece,
+2722,51148,Keravnos Angelochoriou,Greece,
+2723,51316,FC Kosice,,
+2724,51327,AC Rezzato,Italy,
+2725,51663,Atlanta United Football Club,United States,Major League Soccer
+2726,51772,Football Club Cincinnati,United States,Major League Soccer
+2727,51828,Los Angeles Football Club,United States,Major League Soccer
+2728,51975,AFC Amsterdam Zaterdag,Netherlands,
+2729,52173,CD Rincón,Spain,
+2730,52397,Unionistas CF,Spain,
+2731,52458,Urraca CF,Spain,
+2732,52498,AO Karavas,Greece,
+2733,52520,FK Metalurg Zaporizhya,Ukraine,
+2734,52521,Egeas Plomariou,Greece,
+2735,52566,AEEK SYNKA,Greece,
+2736,52700,AO Kardias,Greece,
+2737,52706,AS Korinthos 2006,Greece,
+2738,52851,VV Heino,Netherlands,
+2739,53065,Desconocido,Netherlands,
+2740,53152,Cardiff Metropolitan University,,
+2741,53181,Mora CF,Spain,
+2742,53283,Club Polideportivo El Ejido,Spain,
+2743,53286,CA Cirbonero,Spain,
+2744,53289,Electron Velikiy Novgorod,Russia,
+2745,53327,VV Scherpenzeel,Netherlands,
+2746,53392,Girnyk Novoyavorivsk,Ukraine,
+2747,53395,CD l’Alcora,Spain,
+2748,53419,Forum Sport Voorburg,Netherlands,
+2749,53453,FC Ararat-Armenia,,
+2750,53629,Agrobiznes Volochysk,Ukraine,
+2751,53645,PFC Prykarpattya Ivano-Frankivsk,Ukraine,
+2752,53646,FK Polissya Zhytomyr,Ukraine,Premier Liga
+2753,54189,RWD Molenbeek,Belgium,Jupiler Pro League
+2754,54356,CD Ribadumia,Spain,
+2755,54368,Makedonikos Foufas,Greece,
+2756,54375,Asteras Petriti,Greece,
+2757,54390,Raspadskaya Mezhdurechensk,Russia,
+2758,54433,Desconocido,Netherlands,
+2759,54498,Sicula Leonzio,Italy,
+2760,54575,ASD Fanfulla,Italy,
+2761,54585,Sepsi OSK Sf. Gheorghe,Romania,Superliga
+2762,54613,Desconocido,Netherlands,
+2763,54633,EG El Palmar CF,Spain,
+2764,54653,Desconocido,Denmark,
+2765,54654,FC Graesrödderne,Denmark,
+2766,54658,Haarby/Flemlöse,Denmark,
+2767,54659,Desconocido,Denmark,
+2768,54660,Desconocido,Denmark,
+2769,54662,Vatanspor,Denmark,
+2770,54797,Kvant Obninsk,Russia,
+2771,54922,Atom Novovoronezh,Russia,
+2772,54923,FC Cherepovets,Russia,
+2773,54924,FC Murom,Russia,
+2774,54926,Agrobiznes TSK Romny,Ukraine,
+2775,54990,Buryatia Ulan-Ude,Russia,
+2776,55013,Legion-Dinamo Makhachkala,Russia,
+2777,55015,Delin Izhevsk,Russia,
+2778,55088,Dalstroyindustriya Komsomolsk-na-Amure,Russia,
+2779,55091,Sudnobudivnyk Mykolaiv,Ukraine,
+2780,55120,DAW Schaijk,Netherlands,
+2781,55187,Amvrysseas Distomou,Greece,
+2782,55329,FC Irkutsk,Russia,
+2783,55337,Asteras Vlachioti,Greece,
+2784,55398,Ourense CF,Spain,
+2785,55421,FC Winterswijk,Netherlands,
+2786,55446,Desconocido,Netherlands,
+2787,55591,Dinamo St. Petersburg,Russia,
+2788,55632,Desconocido,Greece,
+2789,55644,CP Mijas Las Lagunas,Spain,
+2790,55686,TOV FK Metalist 1925 Kharkiv,Ukraine,Premier Liga
+2791,55772,GSD Ambrosiana,Italy,
+2792,55875,CD Buñol,Spain,
+2793,55881,UD Llanera,Spain,
+2794,55944,Atlético Espeleño,Spain,
+2795,55976,Tolosa CF,Spain,
+2796,56089,Minnesota United FC,United States,Major League Soccer
+2797,56447,SSD San Nicolò Notaresco,Italy,
+2798,56715,Desconocido,Netherlands,
+2799,56725,CD Cieza,Spain,
+2800,56733,Bowers & Pitsea FC,England,
+2801,56746,Desconocido,Netherlands,
+2802,56922,AO Neas Artakis,Greece,
+2803,57103,AGB Amsterdam,Netherlands,
+2804,57200,Megas Alexandros Orfaniou,Greece,
+2805,57266,SV Nieuwkoop,Netherlands,
+2806,57296,Megas Alexandros Trikalon Imathias,Greece,
+2807,57379,UD San Fernando,Spain,
+2808,57527,ODEK Orzhiv,Ukraine,
+2809,57766,Invergordon FC,Scotland,
+2810,57890,FK Sabail,,
+2811,58049,FC Hermannstadt,Romania,Superliga
+2812,58065,Veles Moscow,Russia,
+2813,58600,FK Gvardeyets Skvortsovo,Ukraine,
+2814,58739,APS Patrai,Greece,
+2815,58946,CD Arenteiro,Spain,
+2816,58950,Nalón CF,Spain,
+2817,58953,Desconocido,Spain,
+2818,59024,Rodina Moscow,Russia,
+2819,59102,Ermis Amynteou,Greece,
+2820,59106,AE Lefkimmis,Greece,
+2821,59151,Desconocido,Greece,
+2822,59154,Atromitos Patron,Greece,
+2823,59157,Thyella Katsikas,Greece,
+2824,59159,Smolikas Falanis,Greece,
+2825,59358,FK Zeleznicar Pancevo,Serbia,Super Liga Srbije
+2826,59506,Desconocido,Netherlands,
+2827,59522,PSK Dinskaya,Russia,
+2828,59524,Ararat Moskow (-2020),Russia,
+2829,59757,CD Arnedo,Spain,
+2830,60184,Vyron Kavalas,Greece,
+2831,60225,UD Ourense,Spain,
+2832,60350,Salerm Puente Genil FC,Spain,
+2833,60356,Unami CP,Spain,
+2834,60368,FC Noah Yerevan,,
+2835,60551,SC Dnipro-1,Ukraine,Premier Liga
+2836,60605,UD Sámano,Spain,
+2837,60613,CP Parla Escuela - Fair Play,Spain,
+2838,60614,CF San Agustín,Spain,
+2839,60697,RKVV Erp,Netherlands,
+2840,60927,Desconocido,Denmark,
+2841,60928,Allesö GF,Denmark,
+2842,60930,Desconocido,Denmark,
+2843,60931,Agerbaek/Starup,Denmark,
+2844,60932,Krarup/Espe Fodbold,Denmark,
+2845,60937,Anzhi-Yunior Zelenodolsk ( - 2018),Russia,
+2846,60949,Volou Neos Podosferikos Syllogos,Greece,Super League 1
+2847,61045,AEP Kozanis,Greece,
+2848,61046,Pallixouriakos AO,Greece,
+2849,61049,Doxa Neou Sidirochoriou,Greece,
+2850,61052,AO Paleochoras,Greece,
+2851,61072,Desconocido,Russia,
+2852,61388,Rotor 2 Volgograd ( -2022),Russia,
+2853,61446,CF Illueca,Spain,
+2854,61498,CD Cuarte,Spain,
+2855,61761,SC Metalurg Zaporizhya,Ukraine,
+2856,61825,FC Minaj,Ukraine,Premier Liga
+2857,61832,VV Winsum,Netherlands,
+2858,61877,Desconocido,Netherlands,
+2859,61914,MFA Munkach,Ukraine,
+2860,61955,CSKA 1948,,
+2861,61975,FK Bucha,Ukraine,
+2862,61989,Desconocido,Spain,
+2863,62026,Penybont FC,,
+2864,62414,CD Yuncos,Spain,
+2865,62518,AE Karitsas,Greece,
+2866,63007,LNZ Cherkasy,Ukraine,Premier Liga
+2867,63241,Desconocido,Greece,
+2868,63681,PO Triglias,Greece,
+2869,63702,AO Ypatou,Greece,
+2870,63733,PS Sparti,Greece,
+2871,63734,Desconocido,Greece,
+2872,63935,Souli Paramythias,Greece,
+2873,63966,Nashville SC,United States,Major League Soccer
+2874,63993,Sabah FK,,
+2875,64057,Amager FF,Denmark,
+2876,64534,Struga Trim & Lum,,
+2877,64780,Atlètic Club d'Escaldes,,
+2878,65024,Thyella Kamariou,Greece,
+2879,65123,Pangytheatikos,Greece,
+2880,65125,AO Xenofon Krestenon,Greece,
+2881,65423,FSC Mariupol,Ukraine,
+2882,65424,Rubikon Kyiv,Ukraine,
+2883,65651,SV HBC Heemstede,Netherlands,
+2884,65682,FK Saransk ( -2022),Russia,
+2885,65683,Kuban Holding Pavlovskaya,Russia,
+2886,65909,FK Blagoveshchensk,Russia,
+2887,66208,SV Kampong Utrecht,Netherlands,
+2888,66283,FC Balashikha,Russia,
+2889,67107,FC Leningradets,Russia,
+2890,67212,CF Intercity,Spain,
+2891,67218,Almyros Gaziou,Greece,
+2892,67241,Kuban Krasnodar,Russia,
+2893,67321,CD Cardassar,Spain,
+2894,67453,1.FC Düren,Germany,
+2895,67509,Torrent CF,Spain,
+2896,67608,Humlebaek BK,Denmark,
+2897,67609,FC Rudersdal,Denmark,
+2898,67610,CBS Sport,Denmark,
+2899,67611,Taarnby FF Youth,Denmark,
+2900,67612,Hörsholm Usseröd IK,Denmark,
+2901,67613,Bramdrupdam GIF,Denmark,
+2902,67614,FC BiH Odense,Denmark,
+2903,67751,CD Ibiza Islas Pitiusas,Spain,
+2904,67752,Calvo Sotelo Puertollano CF,Spain,
+2905,67901,AS Giannitsa,Greece,
+2906,67939,Viktoriya Sumy,Ukraine,
+2907,67975,FK Avtofavorit Pskov,Russia,
+2908,67976,Krasniy-SGAFKST Smolensk,Russia,
+2909,68037,Khimik-August Vurnary (-2024),Russia,
+2910,68062,UD Tamaraceite,Spain,
+2911,68091,AE Neapolis,Greece,
+2912,68289,Znamya Noginsk,Russia,
+2913,68436,Thraki Feron,Greece,
+2914,68437,Anagennisi Plagias,Greece,
+2915,68442,Iraklis Polykarpis,Greece,
+2916,68443,AE Xirovouniou,Greece,
+2917,68444,OF Agiou Mattheou,Greece,
+2918,68446,Iraklis Elefsinas,Greece,
+2919,68447,PO Dafni Dafnona,Greece,
+2920,68448,AE Vathyllou-Pansamiakou,Greece,
+2921,68449,AS Antimachos Kos,Greece,
+2922,68575,CD Atlético Paso,Spain,
+2923,68608,CF Os Belenenses,Portugal,Liga Portugal
+2924,68715,PAS Kitheronas Kaparelliou,Greece,
+2925,68742,SV Walcheren Vlissingen,Netherlands,
+2926,69006,Atzeneta UE,Spain,
+2927,69261,Club Internacional de Fútbol Miami,United States,Major League Soccer
+2928,69359,CF Independiente Alicante,Spain,
+2929,69752,FC Hegelmann,,
+2930,69995,VV DVO Sittard,Netherlands,
+2931,70127,CD Brea,Spain,
+2932,70259,CF Rusadir,Spain,
+2933,70266,UD Guía,Spain,
+2934,70288,UD Los Garres,Spain,
+2935,70489,Megas Alexandros Kallitheas,Greece,
+2936,70777,Volna Kovernino,Russia,
+2937,71084,Western United FC,Australia,A League Men
+2938,71085,Macarthur FC,Australia,A League Men
+2939,71419,Olimp Khimki (-2020),Russia,
+2940,71623,Torpedo Miass,Russia,
+2941,71624,Spartak Tambov,Russia,
+2942,71638,Tobol Tobolsk,Russia,
+2943,71665,Al-Okhdood Club,Saudi Arabia,Saudi Pro League
+2944,71732,Thyella Sarakinon,Greece,
+2945,71733,PAONE Eptalofou,Greece,
+2946,71734,Megas Alexandros Agias Marinas,Greece,
+2947,71735,Desconocido,Greece,
+2948,71781,Saronikos Anavyssou,Greece,
+2949,71792,APO Atalantis,Greece,
+2950,71798,Aetos Loutron,Greece,
+2951,71800,Apollon Agiou Ioanni,Greece,
+2952,71824,Aris Voulas,Greece,
+2953,71985,Akron Togliatti,Russia,Premier Liga
+2954,72186,Amvrakikos Loutrou,Greece,
+2955,72187,AO Potamias,Greece,
+2956,72188,Ermis Kanaliou,Greece,
+2957,72265,Pioner Leningradskaya,Russia,
+2958,72309,Austin FC,United States,Major League Soccer
+2959,72529,Peresvet Domodedovo,Russia,
+2960,72577,FK Essentuki (-2023),Russia,
+2961,72676,AE Evosmou,Greece,
+2962,72702,FC Spaeri Tbilisi,,
+2963,73030,Desconocido,Netherlands,
+2964,73192,StavropolAgroSoyuz Nevinnomysk,Russia,
+2965,73244,FK Smolensk (-2021),Russia,
+2966,73488,AD Llerenense,Spain,
+2967,73816,RKSV Groen Wit Breda,Netherlands,
+2968,73876,CE Andratx,Spain,
+2969,73877,CD Peña Azagresa,Spain,
+2970,74132,SD Solares-Medio Cudeyo,Spain,
+2971,74177,SV Poortugaal,Netherlands,
+2972,74219,Melilla CD,Spain,
+2973,74279,CD Pontellas,Spain,
+2974,74280,Atlético Porcuna CF,Spain,
+2975,74281,Ionikos Ionias,Greece,
+2976,74477,CD Barquereño,Spain,
+2977,74478,Comillas CF,Spain,
+2978,74548,Doxa Artas,Greece,
+2979,74549,AS Thinaliakos,Greece,
+2980,74551,Apollon Efpaliou,Greece,
+2981,74822,AO Diavolitsiou,Greece,
+2982,74867,FC Uzhgorod,Ukraine,
+2983,74868,Alyans Lypova Dolyna,Ukraine,
+2984,74869,VPK-Agro,Ukraine,
+2985,74870,Peremoga Dnipro,Ukraine,
+2986,74871,Karpaty Galych,Ukraine,
+2987,74872,Dinaz Vyshgorod,Ukraine,
+2988,75068,FK Novosibirsk,Russia,
+2989,75083,Racing Murcia FC (-2024),Spain,
+2990,75190,FK Vovchansk,Ukraine,
+2991,75231,Dinamo Makhachkala,Russia,Premier Liga
+2992,75233,Inter Cherkessk (-2021),Russia,
+2993,75275,CD Pedroñeras,Spain,
+2994,75418,Billund IF,Denmark,
+2995,75431,Vaynakh Shali,Russia,
+2996,75433,Dnipro Cherkasy,Ukraine,
+2997,75506,Alania Vladikavkaz,Russia,
+2998,75596,Dinamo Vologda,Russia,
+2999,75628,BK Odense Chang,Denmark,
+3000,75629,Dronninglund IF,Denmark,
+3001,75630,Desconocido,Denmark,
+3002,75631,FC Sunshine,Denmark,
+3003,75632,Faarvang IF,Denmark,
+3004,75633,Nordfalsters Forenede Boldklubber,Denmark,
+3005,75634,Desconocido,Denmark,
+3006,75635,Svendborg fB - Oure FA,Denmark,
+3007,75803,Móstoles CF,Spain,
+3008,75807,Ishöj IF,Denmark,
+3009,76135,Avangard Bziv,Ukraine,
+3010,76277,Desconocido,Spain,
+3011,76284,Atromitos Agiou Georgiou,Greece,
+3012,76399,AD Lobón,Spain,
+3013,76400,UD Gran Tarajal,Spain,
+3014,76545,Alexandroupolis FC,Greece,
+3015,76609,Sheppey United,England,
+3016,76928,AO Pyliou,Greece,
+3017,76942,CF Panadería Pulido,Spain,
+3018,77079,UD Montijo,Spain,
+3019,77180,CB Ramón y Cajal,Spain,
+3020,77192,Desconocido,Spain,
+3021,77251,Desconocido,Denmark,
+3022,77298,Broager UI,Denmark,
+3023,77303,FC Horsens,Denmark,
+3024,77304,Skjern GF,Denmark,
+3025,77305,Bagsvaerd BK,Denmark,
+3026,77339,Sönderborg Fremad,Denmark,
+3027,77485,Aarhus 1900,Denmark,
+3028,77486,Löjt IF,Denmark,
+3029,77590,FC Avrasya,Denmark,
+3030,77657,CD Autol,Spain,
+3031,77659,Desconocido,Spain,
+3032,77676,CD Cantolagua,Spain,
+3033,78005,Raklev GI,Denmark,
+3034,78006,Desconocido,Denmark,
+3035,78105,Racing Rioja CF (-2024),Spain,
+3036,78435,Charlotte Football Club,United States,Major League Soccer
+3037,78749,Forte Taganrog,Russia,
+3038,80237,FK Utopia,Denmark,
+3039,80309,Bogense G&IF,Denmark,
+3040,80310,Kerteminde BK,Denmark,
+3041,80802,VV Kolping Boys Oudorp,Netherlands,
+3042,80916,FK Sumy,Ukraine,
+3043,80996,FC Malisheva,,
+3044,81150,Olimpia Savyntsi,Ukraine,
+3045,81169,FC Chernigiv,Ukraine,
+3046,81325,RKVV Sportclub '25 Bocholtz,Netherlands,
+3047,81401,SC Poltava,Ukraine,Premier Liga
+3048,81509,St Cadoc's YC,Scotland,
+3049,81612,Boldklubben Vestkysten Oksböl,Denmark,
+3050,82008,FK Sochi (bis 2017),Russia,
+3051,82054,Real Titánico,Spain,
+3052,82055,Anaitasuna FT,Spain,
+3053,82058,CF Épila,Spain,
+3054,82062,CD Colegios Diocesanos,Spain,
+3055,82063,AUGC Ceuta (- 2020),Spain,
+3056,82076,Desconocido,Netherlands,
+3057,82502,Desconocido,Denmark,
+3058,82626,Farsö Ullits IK,Denmark,
+3059,82652,Helsted Fremad IF,Denmark,
+3060,82686,St. Louis City Soccer Club,United States,Major League Soccer
+3061,82696,Mazatlán FC,Mexico,Liga Mx Clausura
+3062,82718,FC Tver,Russia,
+3063,82880,Ktinotrofikos Asteras Kalirachis,Greece,
+3064,82881,AE Dimitra Efxinoupolis,Greece,
+3065,82885,Ermis Meligous,Greece,
+3066,82886,Aris Skalas,Greece,
+3067,82887,AS Santorinis 2020,Greece,
+3068,82888,Ethnikos Skoulikadou,Greece,
+3069,83289,Metallurg Vidnoe,Russia,
+3070,83403,SE Penya Independent,Spain,
+3071,83483,Manises CF,Spain,
+3072,83500,CP Chinato,Spain,
+3073,83517,Desconocido,Netherlands,
+3074,83565,FC Tuapse ( -2022),Russia,
+3075,83678,Metalist Kharkiv,Ukraine,Premier Liga
+3076,83848,Reus FC Reddis,Spain,
+3077,83924,FK Pskov,Russia,
+3078,83930,FC Trostyanets,Ukraine,
+3079,84090,Panagriniakos,Greece,
+3080,84091,AE Mykonou,Greece,
+3081,84092,Finikas Neas Epidavrou,Greece,
+3082,84101,Bredballe IF,Denmark,
+3083,84122,Epicentr Kamyanets-Podilskyi,Ukraine,Premier Liga
+3084,84296,CD Sant Jordi,Spain,
+3085,84311,Höjslev Station IF,Denmark,
+3086,84312,Desconocido,Denmark,
+3087,84313,Bispebjerg Boldklub,Denmark,
+3088,84314,FC ESPM,Denmark,
+3089,84315,Susaa IF,Denmark,
+3090,84316,Desconocido,Denmark,
+3091,84351,FIUK Odense,Denmark,
+3092,85287,Macclesfield FC,England,
+3093,85373,Desconocido,Spain,
+3094,85465,Karpaty Lviv,Ukraine,Premier Liga
+3095,85489,Bo'ness Athletic FC,Scotland,
+3096,85571,Miengo FC,Spain,
+3097,85955,Ellas Syros,Greece,
+3098,86209,Livyi Bereg Kyiv,Ukraine,Premier Liga
+3099,86545,Nörrebro FF,Denmark,
+3100,86787,Skala 1911 Stryi,Ukraine,
+3101,87879,FK Kudrivka (- 2024),Ukraine,
+3102,87883,FC Kudrivka,Ukraine,Premier Liga
+3103,87938,Harborough Town,England,
+3104,88809,RKVV Zwaluw VFC Vught,Netherlands,
+3105,88907,FK Skoruk,Ukraine,
+3106,89260,Braendekilde-Bellinge Boldklub,Denmark,
+3107,89408,Görslev IF,Denmark,
+3108,90593,Polissya Stavky,Ukraine,
+3109,90654,Kairat Moscow ( -2022),Russia,
+3110,90714,Vigerslev Boldklub,Denmark,
+3111,90825,Victoria CF,Spain,
+3112,90844,CD Ursaria,Spain,
+3113,90988,XerxesDZB,Netherlands,
+3114,91017,UD Rotlet Molinar,Spain,
+3115,91036,Lyubomyr Stavyshche,Ukraine,
+3116,91037,AFSK Kyiv,Ukraine,
+3117,91328,Dinamo Vladivostok,Russia,
+3118,91329,CF Jaraiz,Spain,
+3119,91335,CD Hernani,Spain,
+3120,91411,Spartak Tuymazy,Russia,
+3121,91419,Bröndby Strand IK,Denmark,
+3122,91420,FK Krasava (-2022),Russia,
+3123,91427,Al-Kholood Club,Saudi Arabia,Saudi Pro League
+3124,91484,CD Villa de Fortuna,Spain,
+3125,91485,CD Utrillas,Spain,
+3126,91531,Yadro St. Petersburg,Russia,
+3127,91532,Ilpar Ilyinsky,Russia,
+3128,91562,Jyllinge FC,Denmark,
+3129,91756,Dianalund IF,Denmark,
+3130,91757,Give Fremad,Denmark,
+3131,91758,Söften GF,Denmark,
+3132,91759,FC Nyhavn,Denmark,
+3133,91760,FC Kalundborg,Denmark,
+3134,91761,Skibet IF,Denmark,
+3135,91762,Desconocido,Denmark,
+3136,91763,Strandby-Elling-Nielstrup IF,Denmark,
+3137,91860,Feniks Pidmonastyr,Ukraine,
+3138,92096,CD Hernán Cortés,Spain,
+3139,92869,CE Atlètic Lleida,Spain,
+3140,93349,Amur-2010 Blagoveshchensk (-2014),Russia,
+3141,93481,San Tirso SD,Spain,
+3142,93720,CD Aldeano,Spain,
+3143,93726,CD Injerto,Spain,
+3144,93727,Ceuta 6 de Junio,Spain,
+3145,93728,CD Huracán Melilla,Spain,
+3146,93935,Atlètic Sant Just,Spain,
+3147,93948,CF Campanario,Spain,
+3148,94729,SC Korosten Agro-Nyva,Ukraine,
+3149,96822,Naftovyk Dolyna,Ukraine,
+3150,97481,Medeya - Nevytskyi Zamok Onokivska TG,Ukraine,
+3151,97510,VAST Mykolaiv,Ukraine,
+3152,97548,FC Lisne,Ukraine,
+3153,98841,FK TransINVEST,,
+3154,99200,Kosmos Dolgoprudnyi,Russia,
+3155,99617,Atlet Kyiv,Ukraine,
+3156,99984,Sakhalinets Moscow,Russia,
+3157,100583,Mosede BK,Denmark,
+3158,100584,Saaby Fodbold,Denmark,
+3159,100585,Tune IF,Denmark,
+3160,100586,Desconocido,Denmark,
+3161,100630,Desconocido,Spain,
+3162,100805,AO Chaniotis,Greece,
+3163,101273,AE Kydonias,Greece,
+3164,101362,PFC Zvyagel,Ukraine,
+3165,101401,Asteras Kesarianis,Greece,
+3166,101576,2DROTS Moskau,Russia,
+3167,101577,Amkal Moskau,Russia,
+3168,101578,Zhasmin Mikhaylovsk,Russia,
+3169,101579,Nefis Kazan,Russia,
+3170,101580,Peresvet-Trekhgorka Domodedovo,Russia,
+3171,101581,SSh-7 Karelia,Russia,
+3172,101582,Temp Barnaul,Russia,
+3173,101634,FC Khust,Ukraine,
+3174,101648,CD Extremadura 1924,Spain,
+3175,101808,Asteras Stavrou,Greece,
+3176,101813,PAOK Kristonis,Greece,
+3177,101815,Aris Petinou,Greece,
+3178,101818,PAO Koutseliou,Greece,
+3179,101819,Desconocido,Greece,
+3180,102196,Fazenda Chernivtsi,Ukraine,
+3181,102243,Turégano CF,Spain,
+3182,102249,CD Fuentes,Spain,
+3183,102250,Desconocido,Spain,
+3184,102251,CD Cazalegas,Spain,
+3185,102261,Universitario FC Las Palmas,Spain,
+3186,102355,Shturm Ivankiv (- 2024),Ukraine,
+3187,102357,Druzhba Myrivka,Ukraine,
+3188,102361,Agron Velyki Gai OTG,Ukraine,
+3189,102743,Composite Pavlovskiy Posad,Russia,
+3190,103271,CD Monte Santander,Spain,
+3191,105584,Granitis Agias Marinas,Greece,
+3192,105712,CD Gévora,Spain,
+3193,105819,Avangard Lozova,Ukraine,
+3194,107473,Atlético Palma del Río CF,Spain,
+3195,108867,Desconocido,Spain,
+3196,109516,Pobeda Khasavyurt,Russia,
+3197,109709,SSh Leningradets,Russia,
+3198,109967,AE Dimitsanas,Greece,
+3199,109968,AO Dilinaton,Greece,
+3200,109973,Desconocido,Greece,
+3201,110302,Avs Futebol,Portugal,Liga Portugal
+3202,110316,"Nerashté, Ballerup",Denmark,
+3203,110388,SC Vilkhivtsi (Zakarpattya Oblast),Ukraine,
+3204,110586,UCSA Tarasivka,Ukraine,
+3205,110658,Desconocido,Netherlands,
+3206,111182,Probiy Gorodenka,Ukraine,
+3207,111237,Kirovets-Voskhozhdenie St. Petersburg,Russia,
+3208,111238,Rodina Media Moskau,Russia,
+3209,111239,Orgenergostroy Dimitrovgrad,Russia,
+3210,111240,Universitet Uljanovsk,Russia,
+3211,111469,CF Badalona Futur,Spain,
+3212,112110,FC Kulykiv-Bilka,Ukraine,
+3213,112114,Penuel Kryvyi Rig,Ukraine,
+3214,112611,TST Fodbold,Denmark,
+3215,112612,Gug B,Denmark,
+3216,112615,Köge Union,Denmark,
+3217,112751,CF Tardienta,Spain,
+3218,112752,CD Zirauki,Spain,
+3219,112753,Deportivo Murcia FC,Spain,
+3220,112754,CD Sauzal,Spain,
+3221,112755,CU Zona Norte,Spain,
+3222,114977,San Diego Football Club,United States,Major League Soccer
+3223,116786,Sokol Kazan,Russia,
+3224,117533,Stroitel Kamensk-Shakhtinskiy,Russia,
+3225,118373,Auckland FC,Australia,A League Men
+3226,118796,Revera 1908 Ivano-Frankivsk,Ukraine,
+3227,119229,Thyella Chalkiou,Greece,
+3228,120198,Desconocido,Spain,
+3229,120348,Desconocido,Spain,
+3230,120577,UD Playas de Sotavento,Spain,
+3231,120578,Desconocido,Spain,
+3232,120579,Ontiñena CF,Spain,
+3233,120646,Agrotekh Tyshkivka,Ukraine,
+3234,121097,Broke Boys Moscow,Russia,
+3235,121098,Anri Vladivostok,Russia,
+3236,121099,ZOV Moscow,Russia,
+3237,121100,SShOR-1 Kristall St. Petersburg,Russia,
+3238,121775,F.C. Gladsaxe,Denmark,
+3239,121776,LKB/Gistrup,Denmark,
+3240,121777,AC Football Club,Denmark,
+3241,121778,Lemming IF,Denmark,
+3242,121857,Desconocido,Greece,
+3243,121858,PAS Spartis,Greece,
+3244,121859,Desconocido,Greece,
+3245,121966,CD Villamuriel,Spain,
+3246,122007,Rebel Kyiv,Ukraine,
+3247,122422,AE Agiou Dimitriou,Greece,
+3248,122524,CF Inter de Valdemoro,Spain,
+3249,123045,Desconocido,Spain,
+3250,123680,Palmira Odesa,Ukraine,
+3251,124553,Shumbrat Saransk,Russia,
+3252,128785,KDV Tomsk,Russia,
+3253,129864,Kolos Polonne,Ukraine,
+3254,132095,Fankom Kirov,Russia,
+3255,132096,Kristall-MEZT Borisoglebsk,Russia,
+3256,132097,Real World Challenge St. Petersburg,Russia,
+3257,132258,CD Unión Malacitano,Spain,
+3258,132383,Karbon Cherkasy,Ukraine,
+3259,132384,Legiya Kyiv,Ukraine,
+3260,132435,Lutsksantekhmontazh №536 Lutsk,Ukraine,
+3261,132438,NIKA SMK Bogodukhiv,Ukraine,
+3262,132448,Mayak Sarny,Ukraine,
+3263,132719,Kormil Yavoriv,Ukraine,
+3264,132870,FC Novoukrainka,Ukraine,
+3265,132873,IRON Zaporizhya,Ukraine,
+3266,132877,Dengoff Denykhivka,Ukraine,
+3267,132890,Skibsby-Højene IF,Denmark,
+3268,132891,Skovsgaard B,Denmark,
+3269,132892,Sködstrup SF,Denmark,
+3270,132893,Aalholm IF,Denmark,
+3271,132894,Snejbjerg SG&I,Denmark,
+3272,132895,Nörager B,Denmark,
+3273,132899,Öresund Klubfodbold,Denmark,
+3274,132900,Thorsager-Rönde Idraetsforening,Denmark,
+3275,134732,Puerto de Vega CF,Spain,
+3276,134733,Desconocido,Spain,
+3277,134734,Desconocido,Spain,

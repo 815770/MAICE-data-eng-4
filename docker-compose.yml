@@ -1,3 +1,13 @@
+x-app: &app
+  build: .
+  image: football-app
+  depends_on:
+    postgres:
+      condition: service_healthy
+
+x-mart-url: &mart_url
+  MART_URL: postgresql://${POSTGRES_USER:-football}:${POSTGRES_PASSWORD:-football_pass}@postgres:5432/${POSTGRES_DB:-football_dw}
+
 services:
   postgres:
     image: postgres:16
@@ -21,11 +31,8 @@ services:
 
   # ETL: solo se arranca bajo demanda (docker compose run --rm etl ...)
   etl:
-    build: .
+    <<: *app
     profiles: ["etl"]
-    depends_on:
-      postgres:
-        condition: service_healthy
     environment:
       PGHOST: postgres
       PGPORT: 5432
@@ -43,11 +50,8 @@ services:
 
   # Data Quality: validación post-carga con Great Expectations (docker compose run --rm dq)
   dq:
-    build: .
+    <<: *app
     profiles: ["dq"]
-    depends_on:
-      postgres:
-        condition: service_healthy
     environment:
       PGHOST: postgres
       PGPORT: 5432
@@ -58,6 +62,35 @@ services:
       - ./dq:/app/dq
       - ./data:/app/data
     command: ["python", "-m", "dq.validate_warehouse"]
+
+  # Parte 5: reverse ETL bajo demanda (docker compose run --rm reverse_etl)
+  reverse_etl:
+    <<: *app
+    profiles: ["part5"]
+    command: python part5/reverse_etl.py
+    environment: *mart_url
+    volumes:
+      - ./part5:/app/part5
+
+  api:
+    <<: *app
+    profiles: ["part5"]
+    command: uvicorn part5.api:app --host 0.0.0.0 --port 8000 --reload
+    environment: *mart_url
+    volumes:
+      - ./part5:/app/part5
+    ports:
+      - "8000:8000"
+
+  dashboard:
+    <<: *app
+    profiles: ["part5"]
+    command: streamlit run part5/dashboard.py --server.address 0.0.0.0 --server.port 8501 --server.headless true
+    environment: *mart_url
+    volumes:
+      - ./part5:/app/part5
+    ports:
+      - "8501:8501"
 
 volumes:
   pgdata:
