@@ -1,162 +1,162 @@
 # MAICE-data-eng — Football Data Mart
 
-Data Mart de fútbol (constelación de hechos `fact_game` + `fact_appearance`) en PostgreSQL, poblado con
-tres fuentes públicas, y explotado con consultas analíticas, un Reverse ETL, una API REST y un dashboard:
+A football Data Mart (a constellation of facts: `fact_game` + `fact_appearance`) in PostgreSQL, populated from
+three public sources and exploited with analytical queries, a Reverse ETL, a REST API and a dashboard:
 
-| Fuente | Qué aporta | Descarga |
+| Source | What it provides | Download |
 |---|---|---|
-| [Transfermarkt (Kaggle)](https://www.kaggle.com/datasets/davidcariboo/player-scores) | Partidos, apariciones, jugadores, clubes, competiciones, árbitros | Kaggle (requiere cuenta) |
-| [OpenFootballBase](https://github.com/florentfougeres/OpenFootballBase-Data) release `data-1.45.3` | Coordenadas y ciudad de cada club (enlazado por id de Transfermarkt) y hora de inicio de los partidos | GitHub, checksum fijado |
-| [Meteostat bulk](https://meteostat.net/docs/data/bulk) | Catálogo de estaciones y observaciones horarias | data.meteostat.net |
+| [Transfermarkt (Kaggle)](https://www.kaggle.com/datasets/davidcariboo/player-scores) | Games, appearances, players, clubs, competitions, referees | Kaggle (account required) |
+| [OpenFootballBase](https://github.com/florentfougeres/OpenFootballBase-Data) release `data-1.45.3` | Coordinates and city of each club (linked by Transfermarkt id) and match start time | GitHub, pinned checksum |
+| [Meteostat bulk](https://meteostat.net/docs/data/bulk) | Station catalog and hourly observations | data.meteostat.net |
 
-Los datos (~10 GB) **no** están en el repositorio: se descargan con `scripts/download_data.py`.
+The data (~10 GB) is **not** in the repository: it is downloaded with `scripts/download_data.py`.
 
-## Resumen del flujo
+## Flow overview
 
 ```
-Fuentes ──► ETL (DuckDB) ──► CSV ──► PostgreSQL (Data Mart)
+Sources ──► ETL (DuckDB) ──► CSV ──► PostgreSQL (Data Mart)
                                           │
                                           ▼
                                    Reverse ETL (part5/reverse_etl.py)
                                           │
                                           ▼
-                                   esquema ops.* (BD operacional)
+                                   ops.* schema (operational DB)
                                      │              │
                                      ▼              ▼
-                                API REST        Dashboard
-                              (puerto 8000)   (puerto 8501)
+                                REST API        Dashboard
+                              (port 8000)      (port 8501)
 ```
 
-Todo se ejecuta con una sola imagen Docker (`football-app`) que contiene el ETL y la Parte 5.
+Everything runs from a single Docker image (`football-app`) that contains the ETL and Part 5.
 
-## Requisitos
+## Requirements
 
-- Docker y Docker Compose, **o** Python 3.12+ con `pip install -r requirements.txt`.
-- ~12 GB libres de disco y ~2 GB de RAM (el ETL lee Meteostat año a año; pico medido: 0,9 GB).
-- Credenciales de Kaggle para descargar Transfermarkt: <https://www.kaggle.com/settings> → *API*.
-  No hacen falta si se parte de los CSV ya procesados (ver más abajo).
+- Docker and Docker Compose, **or** Python 3.12+ with `pip install -r requirements.txt`.
+- ~12 GB of free disk space and ~2 GB of RAM (the ETL reads Meteostat year by year; measured peak: 0.9 GB).
+- Kaggle credentials to download Transfermarkt: <https://www.kaggle.com/settings> → *API*.
+  They are not needed if you start from the already processed CSVs (see below).
 
-## Puesta en marcha
+## Getting started
 
 ```bash
-cp .env.example .env              # y rellenar KAGGLE_USERNAME / KAGGLE_KEY
+cp .env.example .env              # and fill in KAGGLE_USERNAME / KAGGLE_KEY
 ```
 
-### Paso 1. Construir la imagen y cargar el Data Mart
+### Step 1. Build the image and load the Data Mart
 
-**Opción A: desde las fuentes originales** (descarga ~10 GB):
+**Option A: from the original sources** (downloads ~10 GB):
 
 ```bash
-docker compose up -d postgres                                          # BD con el esquema init/01_schema.sql
-docker compose run --rm etl python scripts/download_data.py            # descarga y verificación (~10 GB)
-docker compose run --rm etl                                            # ETL + carga en PostgreSQL
+docker compose up -d postgres                                          # DB with the init/01_schema.sql schema
+docker compose run --rm etl python scripts/download_data.py            # download and verification (~10 GB)
+docker compose run --rm etl                                            # ETL + load into PostgreSQL
 docker compose run --rm etl python -m pytest -q                        # tests
 ```
 
-**Opción B: desde los CSV ya procesados** (sin descargar nada):
+**Option B: from the already processed CSVs** (nothing to download):
 
 ```bash
-mkdir -p data/processed            # copiar aquí los 9 CSV (dim_*.csv y fact_*.csv, ~115 MB)
+mkdir -p data/processed            # copy the 9 CSVs here (dim_*.csv and fact_*.csv, ~115 MB)
 docker compose up -d postgres
 docker compose run --rm etl python -m etl.load
 ```
 
-La carga es una recarga completa (`TRUNCATE` + `COPY`): se puede repetir sin duplicar datos.
-Comprobación rápida:
+The load is a full reload (`TRUNCATE` + `COPY`): it can be repeated without duplicating data.
+Quick check:
 
 ```bash
 docker compose exec postgres psql -U football -d football_dw -c \
   "SELECT COUNT(*) FROM fact_game; SELECT COUNT(*) FROM fact_appearance;"
-# esperado: 88.958 y 1.894.350
+# expected: 88,958 and 1,894,350
 ```
 
-### Paso 2. Parte 4: consultas analíticas
+### Step 2. Part 4: analytical queries
 
-Requiere el Data Mart cargado (paso 1).
+Requires the Data Mart to be loaded (step 1).
 
 ```bash
-docker compose run --rm etl python -m analytics.run                    # consultas analíticas + benchmark
+docker compose run --rm etl python -m analytics.run                    # analytical queries + benchmark
 ```
 
-### Paso 3. Parte 5: Reverse ETL, API y dashboard
+### Step 3. Part 5: Reverse ETL, API and dashboard
 
-Requiere el Data Mart cargado (paso 1).
+Requires the Data Mart to be loaded (step 1).
 
 ```bash
-docker compose build etl                      # solo la primera vez o si cambia requirements.txt
-docker compose run --rm reverse_etl           # escribe las tablas ops.* (~2 s)
-docker compose up -d api dashboard            # levanta API y dashboard
+docker compose build etl                      # only the first time or if requirements.txt changes
+docker compose run --rm reverse_etl           # writes the ops.* tables (~2 s)
+docker compose up -d api dashboard            # starts the API and the dashboard
 ```
 
-| Servicio | URL | Qué es |
+| Service | URL | What it is |
 |---|---|---|
-| Dashboard | <http://localhost:8501> | Streamlit con 5 pestañas |
-| API REST | <http://localhost:8000> | FastAPI de solo lectura sobre `ops` |
-| Documentación API | <http://localhost:8000/docs> | Swagger interactivo |
+| Dashboard | <http://localhost:8501> | Streamlit with 5 tabs |
+| REST API | <http://localhost:8000> | Read-only FastAPI on top of `ops` |
+| API documentation | <http://localhost:8000/docs> | Interactive Swagger |
 
-Para parar: `docker compose down` (no borra los datos; `down -v` sí borra el volumen de PostgreSQL).
+To stop: `docker compose down` (does not delete the data; `down -v` does delete the PostgreSQL volume).
 
-**Cuándo repetir el Reverse ETL:** cada vez que se recargue el Data Mart o se cambien las definiciones
-de `part5/reverse_etl.py`. Es idempotente (`TRUNCATE` + `COPY` por tabla).
+**When to repeat the Reverse ETL:** every time the Data Mart is reloaded or the definitions in
+`part5/reverse_etl.py` change. It is idempotent (`TRUNCATE` + `COPY` per table).
 
-### Sin Docker (Python local)
+### Without Docker (local Python)
 
 ```bash
 python -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt
-python scripts/download_data.py    # descarga y verificación de checksums
-python -m etl.run                  # genera data/processed/*.csv y data/processed/REPORT.md
-python -m etl.load                 # carga los CSV en PostgreSQL (PGHOST, PGPORT, POSTGRES_* o .env)
+python scripts/download_data.py    # download and checksum verification
+python -m etl.run                  # generates data/processed/*.csv and data/processed/REPORT.md
+python -m etl.load                 # loads the CSVs into PostgreSQL (PGHOST, PGPORT, POSTGRES_* or .env)
 python -m pytest -q
-python -m analytics.run            # consultas analíticas sobre PostgreSQL + benchmark
+python -m analytics.run            # analytical queries on PostgreSQL + benchmark
 
-# Parte 5
+# Part 5
 export MART_URL=postgresql://football:football_pass@localhost:5432/football_dw
 python part5/reverse_etl.py
 uvicorn part5.api:app --port 8000
 streamlit run part5/dashboard.py
 ```
 
-`python -m etl.run --load` hace los dos últimos pasos seguidos. La carga es una recarga completa
-(TRUNCATE + COPY): se puede repetir sin duplicar datos.
+`python -m etl.run --load` performs the last two steps in a row. The load is a full reload
+(TRUNCATE + COPY): it can be repeated without duplicating data.
 
-### Compartir el resultado sin repetir la descarga
+### Sharing the result without repeating the download
 
-Los CSV de `data/processed/` (~115 MB) son la salida completa del ETL. Quien los reciba (por Drive, no por
-git) solo necesita copiarlos en `data/processed/` y ejecutar `python -m etl.load` (o
+The CSVs in `data/processed/` (~115 MB) are the complete output of the ETL. Whoever receives them (via Drive, not via
+git) only needs to copy them into `data/processed/` and run `python -m etl.load` (or
 `docker compose run --rm etl python -m etl.load`).
 
-## Parte 5: Explotación de datos
+## Part 5: Data exploitation
 
 ### Reverse ETL (`part5/reverse_etl.py`)
 
-Calcula insights en el Data Mart y los escribe en el esquema operacional `ops`:
+Computes insights in the Data Mart and writes them to the operational schema `ops`:
 
-| Tabla | Contenido | Pregunta de negocio |
+| Table | Contents | Business question |
 |---|---|---|
-| `ops.player_away_per90` | Goles y asistencias por 90' como visitante, con ranking (mínimo 900 minutos) | Q2 |
-| `ops.club_adverse_weather` | Goles por partido de cada club con clima adverso y normal, y su diferencia | Q3 |
-| `ops.reverse_etl_log` | Filas escritas y segundos por tabla y ejecución | — |
+| `ops.player_away_per90` | Goals and assists per 90' as the away player, with ranking (minimum 900 minutes) | Q2 |
+| `ops.club_adverse_weather` | Goals per match for each club in adverse and normal weather, and their difference | Q3 |
+| `ops.reverse_etl_log` | Rows written and seconds per table and run | — |
 
-Parámetros (constantes al inicio del script):
+Parameters (constants at the top of the script):
 
-- `MIN_AWAY_MINUTES = 900`: minutos mínimos como visitante para entrar en el ranking.
-- `MIN_MATCHES_BUCKET = 15`: partidos mínimos con y sin clima adverso por club.
-- `ADVERSE_SQL`: definición de **clima adverso**: viento ≥ 29 km/h, precipitación ≥ 2,5 mm,
-  o temperatura < 5 °C / ≥ 28 °C. Un valor nulo cuenta como "no adverso".
+- `MIN_AWAY_MINUTES = 900`: minimum minutes played away to enter the ranking.
+- `MIN_MATCHES_BUCKET = 15`: minimum matches per club with and without adverse weather.
+- `ADVERSE_SQL`: definition of **adverse weather**: wind ≥ 29 km/h, precipitation ≥ 2.5 mm,
+  or temperature < 5 °C / ≥ 28 °C. A null value counts as "not adverse".
 
-Variables de entorno: `MART_URL` (Data Mart) y `OPS_URL` (BD operacional; por defecto, la misma). En Docker
-se construyen solas a partir de las variables `POSTGRES_*` del `.env`. Con `OPS_URL` distinto se puede
-escribir en otra base de datos, que debe existir previamente.
+Environment variables: `MART_URL` (Data Mart) and `OPS_URL` (operational DB; by default, the same one). In Docker
+they are built automatically from the `POSTGRES_*` variables in `.env`. With a different `OPS_URL` you can
+write to another database, which must already exist.
 
-### API REST (`part5/api.py`)
+### REST API (`part5/api.py`)
 
-| Endpoint | Descripción |
+| Endpoint | Description |
 |---|---|
-| `GET /health` | Estado y últimas ejecuciones del Reverse ETL |
-| `GET /players/away-top?limit=20&min_minutes=900` | Mejores goles/90' como visitante |
-| `GET /clubs/weather-impact?league=&limit=20` | Clubes ordenados por diferencia de goles con clima adverso |
-| `GET /clubs/{club_key}/weather-impact` | Detalle de un club (404 si no tiene datos suficientes) |
+| `GET /health` | Status and latest Reverse ETL runs |
+| `GET /players/away-top?limit=20&min_minutes=900` | Best away goals/90' |
+| `GET /clubs/weather-impact?league=&limit=20` | Clubs sorted by goal difference in adverse weather |
+| `GET /clubs/{club_key}/weather-impact` | Detail for one club (404 if it lacks enough data) |
 
 ```bash
 curl -s localhost:8000/health
@@ -165,154 +165,154 @@ curl -s "localhost:8000/players/away-top?limit=3"
 
 ### Dashboard (`part5/dashboard.py`)
 
-| Pestaña | Fuente | Contenido |
+| Tab | Source | Contents |
 |---|---|---|
-| Resumen | Data Mart | Partidos, apariciones y cobertura de clima y asistencia |
-| Clima y asistencia | Data Mart | Asistencia relativa al promedio del club por banda de temperatura, lluvia y viento |
-| Rendimiento vs asistencia | Data Mart | Goles y asistencias por 90' por cuartil de asistencia, local frente a visitante (Q5) |
-| Top visitantes | `ops` | Ranking de goles/90' como visitante, con filtro de minutos |
-| Clubes y clima adverso | `ops` | Goles por partido con clima adverso y normal, con filtro por liga |
+| Summary | Data Mart | Matches, appearances, and weather and attendance coverage |
+| Weather and attendance | Data Mart | Attendance relative to the club's average by temperature, rain and wind band |
+| Performance vs attendance | Data Mart | Goals and assists per 90' by attendance quartile, home vs away (Q5) |
+| Top away players | `ops` | Ranking of away goals/90', with a minutes filter |
+| Clubs and adverse weather | `ops` | Goals per match in adverse and normal weather, with a league filter |
 
-Las consultas se cachean 10 minutos. Los archivos de `part5/` están montados como volumen: si se editan,
-Streamlit y uvicorn recargan solos, sin reconstruir la imagen.
+Queries are cached for 10 minutes. The files in `part5/` are mounted as a volume: if they are edited,
+Streamlit and uvicorn reload on their own, with no need to rebuild the image.
 
-### Consultas de la Q5
+### Q5 queries
 
-`sql/q5_attendance_weather_performance.sql` contiene las consultas de la pregunta 5 (asistencia, clima y
-rendimiento) y las comprobaciones previas del enlace entre `fact_game` y `fact_appearance`
-(`date_key`, `home_club_key`, `away_club_key`). Se ejecutan con:
+`sql/q5_attendance_weather_performance.sql` contains the queries for question 5 (attendance, weather and
+performance) and the preliminary checks of the link between `fact_game` and `fact_appearance`
+(`date_key`, `home_club_key`, `away_club_key`). They are run with:
 
 ```bash
 docker compose exec -T postgres psql -U football -d football_dw < sql/q5_attendance_weather_performance.sql
 ```
 
-## Estructura
+## Structure
 
 ```
-init/01_schema.sql        esquema del Data Mart (sin modificar)
-scripts/download_data.py  descarga idempotente de las tres fuentes + verificación (scripts/checksums.sha256)
-etl/config.py             rutas y parámetros (umbrales, ventanas horarias…)
-etl/rules.py              reglas de limpieza como macros DuckDB (normalización, bandas, temporada, hora de inicio)
-etl/staging.py            extracción: solo las columnas necesarias, con tipos y texto limpio
+init/01_schema.sql        Data Mart schema (unmodified)
+scripts/download_data.py  idempotent download of the three sources + verification (scripts/checksums.sha256)
+etl/config.py             paths and parameters (thresholds, time windows…)
+etl/rules.py              cleaning rules as DuckDB macros (normalization, bands, season, start time)
+etl/staging.py            extraction: only the necessary columns, with types and clean text
 etl/dimensions.py         dim_date, dim_competition, dim_club, dim_player, dim_referee, dim_stadium
-etl/weather.py            dim_weather: club -> estación Meteostat -> observaciones del partido
+etl/weather.py            dim_weather: club -> Meteostat station -> match observations
 etl/facts.py              fact_game, fact_appearance
-etl/checks.py             integridad (filas vs. fuente, unicidad, huérfanos, NOT NULL, rangos) y cobertura
-etl/run.py                orquestación, exportación a CSV e informe con tiempos
-etl/load.py               carga en PostgreSQL con COPY
-analytics/00_views.sql    vistas analíticas (esquema "analytics"): meteorología clasificada, club-partido
-analytics/q*.sql          una consulta por pregunta de negocio (Parte 4)
-analytics/run.py          ejecuta las consultas, mide tiempos y escribe analytics/results/
-part5/reverse_etl.py      Reverse ETL: Data Mart -> esquema ops
-part5/api.py              API REST (FastAPI) sobre ops
+etl/checks.py             integrity (rows vs. source, uniqueness, orphans, NOT NULL, ranges) and coverage
+etl/run.py                orchestration, CSV export and report with timings
+etl/load.py               loading into PostgreSQL with COPY
+analytics/00_views.sql    analytical views ("analytics" schema): classified weather, club-match
+analytics/q*.sql          one query per business question (Part 4)
+analytics/run.py          runs the queries, measures timings and writes analytics/results/
+part5/reverse_etl.py      Reverse ETL: Data Mart -> ops schema
+part5/api.py              REST API (FastAPI) on top of ops
 part5/dashboard.py        dashboard (Streamlit)
-sql/                      consultas analíticas (Q5)
-tests/                    tests de reglas, de coherencia con el esquema y de las consultas analíticas
+sql/                      analytical queries (Q5)
+tests/                    tests for the rules, schema consistency and the analytical queries
 ```
 
-El ETL usa DuckDB como motor de staging (`work/football.duckdb`) y PostgreSQL como destino.
-El resultado es determinista: dos ejecuciones con los mismos datos producen CSV idénticos byte a byte.
+The ETL uses DuckDB as the staging engine (`work/football.duckdb`) and PostgreSQL as the destination.
+The result is deterministic: two runs with the same data produce byte-for-byte identical CSVs.
 
-## Resolución de problemas
+## Troubleshooting
 
-| Síntoma | Causa y solución |
+| Symptom | Cause and solution |
 |---|---|
-| `No files found ... /app/datasets/transfer/games.csv` | Se lanzó el ETL completo sin descargar los datos. Usar la opción B del paso 1 o ejecutar `scripts/download_data.py` |
-| `relation "fact_game" does not exist` | El volumen de PostgreSQL se creó sin esquema. `docker compose down -v` y `docker compose up -d postgres` (borra los datos) |
-| `relation "ops...." does not exist` en dashboard o API | Falta ejecutar `docker compose run --rm reverse_etl` |
-| Un contenedor sale como `Exited` | `docker compose logs api` o `docker compose logs dashboard` |
-| Puerto 8000 u 8501 ocupado | Cambiar el primer número de `ports` en `docker-compose.yml` (por ejemplo `"8080:8000"`) |
-| Errores de permisos en `data/` o `work/` | `sudo chown -R $USER data work` |
-| Cambios en `part5/` no se reflejan | `docker compose restart api dashboard` |
+| `No files found ... /app/datasets/transfer/games.csv` | The full ETL was run without downloading the data. Use option B of step 1 or run `scripts/download_data.py` |
+| `relation "fact_game" does not exist` | The PostgreSQL volume was created without the schema. `docker compose down -v` and `docker compose up -d postgres` (deletes the data) |
+| `relation "ops...." does not exist` in the dashboard or API | `docker compose run --rm reverse_etl` has not been run |
+| A container shows as `Exited` | `docker compose logs api` or `docker compose logs dashboard` |
+| Port 8000 or 8501 in use | Change the first number in `ports` in `docker-compose.yml` (for example `"8080:8000"`) |
+| Permission errors in `data/` or `work/` | `sudo chown -R $USER data work` |
+| Changes in `part5/` are not reflected | `docker compose restart api dashboard` |
 
-## Decisiones de integración
+## Integration decisions
 
-**Esquema intacto.** No se ha modificado ninguna tabla, columna ni restricción. Los identificadores
-auxiliares (`game_id`, `appearance_id`, estación usada, distancia…) se quedan en staging. Los esquemas
-`ops` (Parte 5) y `analytics` (Parte 4) son independientes y no tocan las tablas del Data Mart.
+**Intact schema.** No table, column or constraint has been modified. Auxiliary identifiers
+(`game_id`, `appearance_id`, station used, distance…) stay in staging. The `ops` (Part 5) and `analytics`
+(Part 4) schemas are independent and do not touch the Data Mart tables.
 
-**NULL cuando no hay dato.** No se inventan valores ni se sustituyen por ceros:
+**NULL when there is no data.** Values are not invented or replaced with zeros:
 
-- `fact_appearance.shots` / `target_shots`: ninguna fuente los tiene → siempre NULL.
-- `dim_weather.wmo_code`: Meteostat no publica códigos WMO, sino su propio código de condición (`coco`),
-  que se traduce a texto en `condition` (`etl/reference/meteostat_coco.csv`, de la documentación de Meteostat).
-- Alturas fuera de 140–220 cm y la posición `Missing` de Transfermarkt se consideran desconocidas.
+- `fact_appearance.shots` / `target_shots`: no source has them → always NULL.
+- `dim_weather.wmo_code`: Meteostat does not publish WMO codes, but its own condition code (`coco`),
+  which is translated to text in `condition` (`etl/reference/meteostat_coco.csv`, from the Meteostat documentation).
+- Heights outside 140–220 cm and the Transfermarkt position `Missing` are considered unknown.
 
-**Miembros desconocidos** (solo para columnas `NOT NULL`): las competiciones de `games.csv` que no
-están en `competitions.csv` (5) y los clubes sin nombre en ninguna fuente (104) se cargan con su id real de
-Transfermarkt y `name = 'Desconocido'`, para no mezclar entidades distintas en un único miembro.
+**Unknown members** (only for `NOT NULL` columns): competitions in `games.csv` that are not in
+`competitions.csv` (5) and clubs with no name in any source (104) are loaded with their real Transfermarkt id and
+`name = 'Desconocido'`, so as not to mix distinct entities into a single member.
 
-**Clubes.** Nombre: `clubs.csv` → nombre en `games.csv` → nombre en OpenFootballBase. País: liga de
-`clubs.csv` → última liga nacional jugada → copa nacional jugada (si siempre del mismo país) → país de
-OpenFootballBase traducido a la nomenclatura de Transfermarkt cuando la correspondencia es inequívoca (≥95 %).
+**Clubs.** Name: `clubs.csv` → name in `games.csv` → name in OpenFootballBase. Country: league in
+`clubs.csv` → last domestic league played → domestic cup played (if always from the same country) → OpenFootballBase
+country translated to Transfermarkt nomenclature when the mapping is unambiguous (≥95%).
 
-**Estadios.** Ciudad y país solo si el estadio del partido coincide con el estadio del club local en
-OpenFootballBase (nombre similar) y todos los clubes que juegan allí coinciden en la ciudad.
+**Stadiums.** City and country only if the match stadium matches the home club's stadium in
+OpenFootballBase (similar name) and all clubs that play there agree on the city.
 
-**Meteorología** (`etl/weather.py`):
+**Weather** (`etl/weather.py`):
 
-1. Club local → OpenFootballBase por `transfermarkt_id` (se descartan 25 ids repetidos).
-2. Estaciones candidatas: las 5 más cercanas a las coordenadas del club a ≤ 50 km; si el club no tiene
-   coordenadas, estaciones cuyo nombre coincide exactamente con su ciudad en el mismo país.
-3. Ventana: [hora de inicio, +2 h] si OpenFootballBase da la hora; si no, 12:00–22:00. Hora local
-   convertida a UTC con la zona horaria de la estación.
-4. Primera estación candidata con temperatura en la ventana. Media de temperatura, humedad y viento;
-   media circular de la dirección; suma de precipitación; condición más frecuente.
-5. Las coordenadas son las del club, no las del estadio: para no asignar el tiempo de otra ciudad se
-   excluyen las competiciones de selecciones y los estadios en los que el club local solo jugó una vez
-   (finales, sedes neutrales).
-6. Bandas: temperatura en 5 tramos, lluvia por intensidad media (umbrales OMM en mm/h), viento por Beaufort.
+1. Home club → OpenFootballBase by `transfermarkt_id` (25 repeated ids are discarded).
+2. Candidate stations: the 5 closest to the club's coordinates within ≤ 50 km; if the club has no
+   coordinates, stations whose name exactly matches its city in the same country.
+3. Window: [start time, +2 h] if OpenFootballBase provides the time; otherwise 12:00–22:00. Local time
+   converted to UTC using the station's time zone.
+4. First candidate station with temperature in the window. Mean temperature, humidity and wind;
+   circular mean of the direction; sum of precipitation; most frequent condition.
+5. The coordinates are those of the club, not the stadium: to avoid assigning another city's weather,
+   national-team competitions and stadiums where the home club played only once (finals, neutral
+   venues) are excluded.
+6. Bands: temperature in 5 ranges, rain by mean intensity (WMO thresholds in mm/h), wind by Beaufort scale.
 
-## Limitaciones conocidas
+## Known limitations
 
-- La precipitación solo está medida en ~51 % de los partidos: las bandas de lluvia y la definición de
-  clima adverso infravaloran la lluvia. El dashboard muestra los partidos sin medición como "Sin dato".
-- El 36,9 % de los partidos con clima usa la ventana 12:00–22:00 en lugar de la hora real de inicio.
-- La estación meteorológica está a una mediana de 8–10 km del club, no a pie de campo.
-- "Visitante" se define como `club_key <> home_club_key`; en competiciones de selecciones o sedes neutrales
-  esto es discutible.
-- `shots` y `target_shots` son siempre NULL (ninguna fuente los tiene).
+- Precipitation is only measured in ~51% of matches: the rain bands and the definition of
+  adverse weather underestimate rain. The dashboard shows matches without a measurement as "No data".
+- 36.9% of matches with weather use the 12:00–22:00 window instead of the actual start time.
+- The weather station is at a median of 8–10 km from the club, not at the pitch.
+- "Away" is defined as `club_key <> home_club_key`; in national-team competitions or neutral venues
+  this is debatable.
+- `shots` and `target_shots` are always NULL (no source has them).
 
-## Resultado (datos de referencia)
+## Results (reference data)
 
-| Tabla | Filas |
+| Table | Rows |
 |---|---|
-| dim_date | 7.333 |
-| dim_player | 50.150 |
-| dim_stadium | 2.968 |
-| dim_club | 3.277 |
+| dim_date | 7,333 |
+| dim_player | 50,150 |
+| dim_stadium | 2,968 |
+| dim_club | 3,277 |
 | dim_competition | 70 |
-| dim_weather | 74.117 |
-| dim_referee | 3.135 |
-| fact_game | 88.958 |
-| fact_appearance | 1.894.350 |
-| ops.player_away_per90 | 14.319 |
+| dim_weather | 74,117 |
+| dim_referee | 3,135 |
+| fact_game | 88,958 |
+| fact_appearance | 1,894,350 |
+| ops.player_away_per90 | 14,319 |
 | ops.club_adverse_weather | 563 |
 
-Partidos con meteorología: 76.819 (86,4 %), la mitad con la hora real de inicio. Cobertura completa por
-columna, comprobaciones y tiempos en `data/processed/REPORT.md` tras cada ejecución.
+Matches with weather data: 76,819 (86.4%), half of them with the actual start time. Full coverage per
+column, checks and timings are in `data/processed/REPORT.md` after each run.
 
-## Consultas analíticas (Parte 4)
+## Analytical queries (Part 4)
 
-`python -m analytics.run` crea las vistas del esquema `analytics` y ejecuta cada `analytics/q*.sql`
-(una de calentamiento + 5 medidas con `EXPLAIN (ANALYZE)`). Guarda el resultado de cada consulta en
-`analytics/results/<consulta>.csv` y la tabla de tiempos con los resultados en `analytics/results/BENCHMARK.md`.
+`python -m analytics.run` creates the views in the `analytics` schema and runs each `analytics/q*.sql`
+(one warm-up + 5 measured with `EXPLAIN (ANALYZE)`). It saves each query's result in
+`analytics/results/<query>.csv` and the timings table with the results in `analytics/results/BENCHMARK.md`.
 
-| Consulta | Pregunta de negocio | Técnicas SQL |
+| Query | Business question | SQL techniques |
 |---|---|---|
-| `q1_weather_goals_minutes` | ¿Cómo varían goles y minutos jugados con temperatura, lluvia o viento? | CTEs, GROUPING SETS, ventana sobre el agregado |
-| `q2_away_goals_per90` | ¿Qué jugadores tienen la mejor ratio de goles/90 min como visitantes? | CTEs, DENSE_RANK, RANK por posición, PERCENT_RANK |
-| `q3_adverse_scoring_clubs_leagues` | ¿Qué clubes o ligas marcan más en condiciones adversas? | ROLLUP (liga → club), GROUPING(), RANK por nivel |
-| `q4_weather_cards` | ¿Afecta el tiempo al número de tarjetas? | AVG() OVER (por árbitro) para controlar su severidad, GROUPING SETS |
-| `q5a_attendance_adverse_weather` | ¿Cómo varía la asistencia con tiempo adverso? | LAG, media móvil de 5 partidos, percentile_cont, GROUPING SETS |
-| `q5b_attendance_performance_home_away` | ¿Influye el nivel de asistencia en G+A/90 de locales y visitantes? | NTILE(4) por club local, CUBE, ventana sobre el agregado |
+| `q1_weather_goals_minutes` | How do goals and minutes played vary with temperature, rain or wind? | CTEs, GROUPING SETS, window over the aggregate |
+| `q2_away_goals_per90` | Which players have the best goals/90 min ratio away from home? | CTEs, DENSE_RANK, RANK by position, PERCENT_RANK |
+| `q3_adverse_scoring_clubs_leagues` | Which clubs or leagues score the most in adverse conditions? | ROLLUP (league → club), GROUPING(), RANK by level |
+| `q4_weather_cards` | Does the weather affect the number of cards? | AVG() OVER (per referee) to control for their strictness, GROUPING SETS |
+| `q5a_attendance_adverse_weather` | How does attendance vary with adverse weather? | LAG, 5-match moving average, percentile_cont, GROUPING SETS |
+| `q5b_attendance_performance_home_away` | Does the attendance level influence G+A/90 of home and away players? | NTILE(4) per home club, CUBE, window over the aggregate |
 
-**Condición adversa** (`analytics.v_weather`): lluvia media ≥ 2,5 mm/h o condición Meteostat de lluvia
-(`Rain` o más intensa; no cuentan `Light Rain` ni `Rain Shower`), nieve, aguanieve, granizo o tormenta; viento ≥ 29 km/h; o temperatura < 5 °C o ≥ 28 °C. Un componente
-sin medir no cuenta ni a favor ni en contra. Las bandas con menos de 300 partidos se marcan con `small_sample`.
+**Adverse condition** (`analytics.v_weather`): mean rainfall ≥ 2.5 mm/h or a Meteostat rain condition
+(`Rain` or more intense; `Light Rain` and `Rain Shower` do not count), snow, sleet, hail or thunderstorm; wind ≥ 29 km/h; or temperature < 5 °C or ≥ 28 °C. A
+component that was not measured counts neither for nor against. Bands with fewer than 300 matches are flagged with `small_sample`.
 
-**Ligas homónimas** (`q3`): se agrupa por la clave de la competición, no por el nombre, porque Premier Liga,
-Superliga y Bundesliga existen en dos países cada una.
+**Homonymous leagues** (`q3`): grouping is done by competition key, not by name, because Premier Liga,
+Superliga and Bundesliga each exist in two countries.
 
-**Nivel de asistencia** (`q5b`): cuartiles respecto a los partidos en casa de cada club (mínimo 20), para no
-confundir el nivel de público con el tamaño del club.
+**Attendance level** (`q5b`): quartiles relative to each club's home matches (minimum 20), so as not to
+confuse crowd level with club size.
