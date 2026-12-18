@@ -1,0 +1,14 @@
+# Datos de origen (se descargan con scripts/) y resultados del ETL
+datasets/
+data/
+work/
+
+# Entorno local
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Material de la asignatura
+*.pdf

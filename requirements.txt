@@ -7,3 +7,5 @@ altair
 streamlit
 fastapi
 uvicorn
+great-expectations>=1.3.0,<2.0.0
+sqlalchemy>=2.0.0

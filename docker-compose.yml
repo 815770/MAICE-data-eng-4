@@ -46,6 +46,22 @@ services:
       - ./datasets:/app/datasets
       - ./data:/app/data
       - ./work:/app/work
+      - ./analytics/results:/app/analytics/results
+
+  # Data Quality: validación post-carga con Great Expectations (docker compose run --rm dq)
+  dq:
+    <<: *app
+    profiles: ["dq"]
+    environment:
+      PGHOST: postgres
+      PGPORT: 5432
+      POSTGRES_USER: ${POSTGRES_USER:-football}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-football_pass}
+      POSTGRES_DB: ${POSTGRES_DB:-football_dw}
+    volumes:
+      - ./dq:/app/dq
+      - ./data:/app/data
+    command: ["python", "-m", "dq.validate_warehouse"]
 
   # Parte 5: reverse ETL bajo demanda (docker compose run --rm reverse_etl)
   reverse_etl:

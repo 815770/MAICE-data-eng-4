@@ -1,0 +1,36 @@
+rank_overall,name,position,rank_in_position,main_club,away_apps,away_minutes,away_goals,away_assists,away_goals_per_90,home_goals_per_90,away_minus_home,percentile
+1,Kylian Mbappé,Attack,1,Paris Saint-Germain,212,16186,160,56,0.890,0.910,-0.020,100.00
+2,Cristiano Ronaldo,Attack,2,Real Madrid,232,19447,189,47,0.875,1.004,-0.129,99.99
+3,Erling Haaland,Attack,3,Manchester City,144,11853,113,21,0.858,1.115,-0.257,99.97
+4,Robert Lewandowski,Attack,4,Bayern Munich,345,27569,245,53,0.800,0.956,-0.156,99.96
+5,Zlatan Ibrahimović,Attack,5,Paris Saint-Germain,135,10640,94,36,0.795,0.829,-0.034,99.95
+6,Deniz Undav,Attack,6,VfB Stuttgart,91,6050,53,27,0.788,0.584,0.204,99.94
+7,Harry Kane,Attack,7,Tottenham Hotspur,283,22626,197,46,0.784,0.873,-0.090,99.92
+8,Mbaye Diagne,Attack,8,Galatasaray,80,5549,47,6,0.762,0.737,0.025,99.91
+9,Sergio Agüero,Attack,9,Manchester City,158,11429,96,26,0.756,0.968,-0.212,99.90
+10,Santiago Gimenez,Attack,10,Feyenoord Rotterdam,67,4177,35,7,0.754,0.689,0.065,99.89
+11,Lionel Messi,Attack,11,FC Barcelona,254,21571,180,108,0.751,1.071,-0.320,99.87
+12,Viktor Gyökeres,Attack,12,Sporting CP,76,5558,45,7,0.729,0.996,-0.267,99.86
+13,Claudio Pizarro,Attack,13,SV Werder Bremen,95,3235,26,8,0.723,0.684,0.040,99.85
+14,Bas Dost,Attack,14,VfL Wolfsburg,180,12189,96,21,0.709,0.657,0.052,99.84
+15,Ricardo Pepi,Attack,15,PSV Eindhoven,72,3060,24,5,0.706,0.810,-0.104,99.82
+16,Seydou Doumbia,Attack,16,PFK CSKA Moskva,73,3711,29,11,0.703,0.616,0.088,99.81
+17,Leigh Griffiths,,1,Celtic FC,136,8686,67,25,0.694,0.796,-0.102,99.80
+18,Lukasz Teodorczyk,Attack,17,RSC Anderlecht,77,3885,29,4,0.672,0.536,0.136,99.79
+19,Darwin Núñez,Attack,18,Liverpool FC,101,5669,42,18,0.667,0.567,0.100,99.77
+20,Aleksandar Prijovic,Attack,19,Panthessalonikios Athlitikos Omilos Konstantinoupoliton,43,2975,22,5,0.666,1.022,-0.357,99.76
+21,Eduardo,Attack,20,FC Shakhtar Donetsk,63,2721,20,8,0.662,0.725,-0.063,99.75
+22,Edinson Cavani,Attack,21,Paris Saint-Germain,179,13209,97,16,0.661,0.824,-0.163,99.74
+23,Vágner Love,Attack,22,Alanyaspor,53,3836,28,6,0.657,0.701,-0.044,99.72
+24,Paul Onuachu,Attack,23,FC Midtjylland,184,11526,84,15,0.656,0.742,-0.086,99.71
+25,Gianluca Scamacca,Attack,24,Atalanta BC,93,4803,35,4,0.656,0.570,0.086,99.70
+35,Cleiton Xavier,Midfield,1,Metalist Kharkiv (- 2016),37,3085,21,7,0.613,0.470,0.142,99.57
+38,Talisca,Midfield,2,SL Benfica,101,6344,43,11,0.610,0.583,0.028,99.54
+73,Neymar,Midfield,3,FC Barcelona,166,13508,84,58,0.560,0.775,-0.215,99.10
+82,Alex Teixeira,Midfield,4,FC Shakhtar Donetsk,94,7174,44,15,0.552,0.477,0.075,98.99
+86,Sem Steijn,Midfield,5,FC Twente Enschede,71,4602,28,9,0.548,0.584,-0.037,98.94
+1125,Markus Henriksen,Defender,1,AZ Alkmaar,84,6307,18,13,0.257,0.229,0.028,85.64
+1131,Aytac Sulu,Defender,2,SV Darmstadt 98,32,2821,8,1,0.255,0.061,0.195,85.57
+1271,James Tavernier,Defender,3,Rangers FC,234,20163,52,50,0.232,0.278,-0.045,83.74
+1448,Rodrigo Erramuspe,Defender,4,PAS Giannina,52,4239,10,1,0.212,0.214,-0.002,81.44
+1498,Marc Dal Hende,Defender,5,Sönderjyske Fodbold,118,9092,21,5,0.208,0.228,-0.020,80.79

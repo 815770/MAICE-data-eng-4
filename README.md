@@ -1,7 +1,7 @@
 # MAICE-data-eng — Football Data Mart
 
 Data Mart de fútbol (constelación de hechos `fact_game` + `fact_appearance`) en PostgreSQL, poblado con
-tres fuentes públicas, y explotado con un Reverse ETL, una API REST y un dashboard:
+tres fuentes públicas, y explotado con consultas analíticas, un Reverse ETL, una API REST y un dashboard:
 
 | Fuente | Qué aporta | Descarga |
 |---|---|---|
@@ -70,7 +70,15 @@ docker compose exec postgres psql -U football -d football_dw -c \
 # esperado: 88.958 y 1.894.350
 ```
 
-### Paso 2. Parte 5: Reverse ETL, API y dashboard
+### Paso 2. Parte 4: consultas analíticas
+
+Requiere el Data Mart cargado (paso 1).
+
+```bash
+docker compose run --rm etl python -m analytics.run                    # consultas analíticas + benchmark
+```
+
+### Paso 3. Parte 5: Reverse ETL, API y dashboard
 
 Requiere el Data Mart cargado (paso 1).
 
@@ -100,6 +108,7 @@ python scripts/download_data.py    # descarga y verificación de checksums
 python -m etl.run                  # genera data/processed/*.csv y data/processed/REPORT.md
 python -m etl.load                 # carga los CSV en PostgreSQL (PGHOST, PGPORT, POSTGRES_* o .env)
 python -m pytest -q
+python -m analytics.run            # consultas analíticas sobre PostgreSQL + benchmark
 
 # Parte 5
 export MART_URL=postgresql://football:football_pass@localhost:5432/football_dw
@@ -108,7 +117,8 @@ uvicorn part5.api:app --port 8000
 streamlit run part5/dashboard.py
 ```
 
-`python -m etl.run --load` hace los dos pasos de generar y cargar seguidos.
+`python -m etl.run --load` hace los dos últimos pasos seguidos. La carga es una recarga completa
+(TRUNCATE + COPY): se puede repetir sin duplicar datos.
 
 ### Compartir el resultado sin repetir la descarga
 
@@ -190,11 +200,14 @@ etl/facts.py              fact_game, fact_appearance
 etl/checks.py             integridad (filas vs. fuente, unicidad, huérfanos, NOT NULL, rangos) y cobertura
 etl/run.py                orquestación, exportación a CSV e informe con tiempos
 etl/load.py               carga en PostgreSQL con COPY
+analytics/00_views.sql    vistas analíticas (esquema "analytics"): meteorología clasificada, club-partido
+analytics/q*.sql          una consulta por pregunta de negocio (Parte 4)
+analytics/run.py          ejecuta las consultas, mide tiempos y escribe analytics/results/
 part5/reverse_etl.py      Reverse ETL: Data Mart -> esquema ops
 part5/api.py              API REST (FastAPI) sobre ops
 part5/dashboard.py        dashboard (Streamlit)
 sql/                      consultas analíticas (Q5)
-tests/                    tests de reglas y de coherencia con el esquema y el resultado
+tests/                    tests de reglas, de coherencia con el esquema y de las consultas analíticas
 ```
 
 El ETL usa DuckDB como motor de staging (`work/football.duckdb`) y PostgreSQL como destino.
@@ -215,8 +228,8 @@ El resultado es determinista: dos ejecuciones con los mismos datos producen CSV 
 ## Decisiones de integración
 
 **Esquema intacto.** No se ha modificado ninguna tabla, columna ni restricción. Los identificadores
-auxiliares (`game_id`, `appearance_id`, estación usada, distancia…) se quedan en staging. El esquema `ops`
-de la Parte 5 es independiente y no toca el Data Mart.
+auxiliares (`game_id`, `appearance_id`, estación usada, distancia…) se quedan en staging. Los esquemas
+`ops` (Parte 5) y `analytics` (Parte 4) son independientes y no tocan las tablas del Data Mart.
 
 **NULL cuando no hay dato.** No se inventan valores ni se sustituyen por ceros:
 
@@ -278,3 +291,28 @@ OpenFootballBase (nombre similar) y todos los clubes que juegan allí coinciden 
 
 Partidos con meteorología: 76.819 (86,4 %), la mitad con la hora real de inicio. Cobertura completa por
 columna, comprobaciones y tiempos en `data/processed/REPORT.md` tras cada ejecución.
+
+## Consultas analíticas (Parte 4)
+
+`python -m analytics.run` crea las vistas del esquema `analytics` y ejecuta cada `analytics/q*.sql`
+(una de calentamiento + 5 medidas con `EXPLAIN (ANALYZE)`). Guarda el resultado de cada consulta en
+`analytics/results/<consulta>.csv` y la tabla de tiempos con los resultados en `analytics/results/BENCHMARK.md`.
+
+| Consulta | Pregunta de negocio | Técnicas SQL |
+|---|---|---|
+| `q1_weather_goals_minutes` | ¿Cómo varían goles y minutos jugados con temperatura, lluvia o viento? | CTEs, GROUPING SETS, ventana sobre el agregado |
+| `q2_away_goals_per90` | ¿Qué jugadores tienen la mejor ratio de goles/90 min como visitantes? | CTEs, DENSE_RANK, RANK por posición, PERCENT_RANK |
+| `q3_adverse_scoring_clubs_leagues` | ¿Qué clubes o ligas marcan más en condiciones adversas? | ROLLUP (liga → club), GROUPING(), RANK por nivel |
+| `q4_weather_cards` | ¿Afecta el tiempo al número de tarjetas? | AVG() OVER (por árbitro) para controlar su severidad, GROUPING SETS |
+| `q5a_attendance_adverse_weather` | ¿Cómo varía la asistencia con tiempo adverso? | LAG, media móvil de 5 partidos, percentile_cont, GROUPING SETS |
+| `q5b_attendance_performance_home_away` | ¿Influye el nivel de asistencia en G+A/90 de locales y visitantes? | NTILE(4) por club local, CUBE, ventana sobre el agregado |
+
+**Condición adversa** (`analytics.v_weather`): lluvia media ≥ 2,5 mm/h o condición Meteostat de lluvia
+(`Rain` o más intensa; no cuentan `Light Rain` ni `Rain Shower`), nieve, aguanieve, granizo o tormenta; viento ≥ 29 km/h; o temperatura < 5 °C o ≥ 28 °C. Un componente
+sin medir no cuenta ni a favor ni en contra. Las bandas con menos de 300 partidos se marcan con `small_sample`.
+
+**Ligas homónimas** (`q3`): se agrupa por la clave de la competición, no por el nombre, porque Premier Liga,
+Superliga y Bundesliga existen en dos países cada una.
+
+**Nivel de asistencia** (`q5b`): cuartiles respecto a los partidos en casa de cada club (mínimo 20), para no
+confundir el nivel de público con el tamaño del club.
