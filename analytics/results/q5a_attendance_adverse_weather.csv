@@ -1,0 +1,20 @@
+dimension,band,matches,small_sample,avg_attendance,index_vs_last5,median_index_vs_last5,index_vs_previous,pct_drop_over_10
+Adversidad,Normal,47164,False,20601,106.8,100.0,126.5,29.9
+Adversidad,Precipitación,1924,False,21328,102.1,99.7,119.5,32.8
+Adversidad,Temperatura extrema,8906,False,18616,102.3,98.6,127.5,36.0
+Adversidad,Varias,1015,False,18155,99.1,97.3,113.1,40.9
+Adversidad,Viento fuerte,2664,False,20142,103.8,99.9,115.8,28.7
+Temperatura,Muy frío (<5 °C),7022,False,19671,99.7,98.4,114.4,35.8
+Temperatura,Frío (5-11 °C),19372,False,21384,104.2,100.0,123.7,28.8
+Temperatura,Templado (12-19 °C),21940,False,20745,107.0,100.0,124.0,29.6
+Temperatura,Cálido (20-27 °C),10689,False,18937,109.4,100.0,132.8,33.1
+Temperatura,Caluroso (>=28 °C),2650,False,15308,107.6,98.9,157.6,38.8
+Lluvia,Sin lluvia,25058,False,21494,107.3,100.0,125.9,27.7
+Lluvia,"Lluvia débil (<2,5 mm/h)",7183,False,19085,103.4,99.8,137.0,31.9
+Lluvia,"Lluvia moderada (2,5-7,6 mm/h)",143,True,22012,94.5,97.6,98.8,43.4
+Lluvia,"Lluvia fuerte (>=7,6 mm/h)",8,True,33997,104.4,97.5,141.5,25.0
+Viento,Calma o flojo (<12 km/h),28520,False,19872,105.8,99.7,134.9,32.8
+Viento,Moderado (12-28 km/h),28483,False,20245,106.2,100.0,118.7,29.9
+Viento,Fuerte (29-49 km/h),3108,False,19971,103.7,99.9,116.5,30.3
+Viento,Muy fuerte (>=50 km/h),87,True,22983,98.3,100.0,103.2,19.5
+Total,(todas),61673,False,20277,105.7,99.9,125.8,31.0

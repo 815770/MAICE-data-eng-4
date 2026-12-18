@@ -1,0 +1,48 @@
+level,rank_adverse_gpm,rank_delta,league,league_country,club,adverse_matches,adverse_goals,adverse_goals_per_match,normal_matches,normal_goals_per_match,delta
+Total,1,1,,,,26716,36645,1.372,90612,1.378,-0.007
+Liga,1,4,Major League Soccer,United States,,388,624,1.608,1056,1.519,0.089
+Liga,2,5,Saudi Pro League,Saudi Arabia,,506,789,1.559,544,1.474,0.085
+Liga,3,15,Eredivisie,Netherlands,,2160,3302,1.529,6258,1.553,-0.025
+Liga,4,18,Bundesliga,Germany,,2378,3540,1.489,6114,1.538,-0.050
+Liga,5,23,Super League,Switzerland,,240,356,1.483,620,1.585,-0.102
+Liga,6,6,Super Liga Srbije,Serbia,,226,327,1.447,520,1.377,0.070
+Liga,7,9,Super Lig,Türkiye,,1588,2282,1.437,6356,1.409,0.028
+Liga,8,19,Jupiler Pro League,Belgium,,1670,2321,1.390,4726,1.441,-0.051
+Liga,9,17,Premier League,England,,2590,3554,1.372,8026,1.408,-0.036
+Liga,10,10,Scottish Premiership,Scotland,,1952,2663,1.364,3854,1.339,0.025
+Liga,11,14,Pko Bp Ekstraklasa,Poland,,396,537,1.356,828,1.380,-0.024
+Liga,12,2,Campeonato Brasileiro Serie A,Brazil,,274,371,1.354,704,1.237,0.117
+Liga,13,13,Serie A,Italy,,1590,2145,1.349,8824,1.363,-0.014
+Liga,14,21,Superliga,Denmark,,1104,1487,1.347,3372,1.402,-0.055
+Liga,15,7,Chance Liga,Czech Republic,,342,458,1.339,618,1.282,0.058
+Liga,16,11,Liga Portugal,Portugal,,828,1091,1.318,6442,1.296,0.021
+Liga,17,16,Ligue 1,France,,1998,2603,1.303,7980,1.337,-0.034
+Liga,18,8,Premier Liga,Ukraine,,638,826,1.295,1806,1.256,0.039
+Liga,19,20,Laliga,Spain,,1588,2040,1.285,8870,1.337,-0.053
+Liga,20,1,J1 League,Japan,,204,256,1.255,378,1.122,0.133
+Liga,21,22,Premier Liga,Russia,,2002,2415,1.206,3824,1.306,-0.100
+Liga,22,12,Super League 1,Greece,,646,778,1.204,4708,1.198,0.007
+Liga,23,24,Superliga,Romania,,366,416,1.137,412,1.308,-0.172
+Liga,24,3,Torneo Apertura,Argentina,,224,246,1.098,422,0.993,0.105
+Club,1,5,Saudi Pro League,Saudi Arabia,Al-Nassr Football Club,26,73,2.808,37,2.243,0.564
+Club,2,9,Major League Soccer,United States,Club Internacional de Fútbol Miami,20,55,2.750,26,2.308,0.442
+Club,3,33,Eredivisie,Netherlands,Ajax Amsterdam,126,334,2.651,341,2.381,0.270
+Club,4,321,Bundesliga,Germany,Bayern Munich,152,399,2.625,323,2.854,-0.229
+Club,5,250,Saudi Pro League,Saudi Arabia,Al-Hilal Saudi Football Club,27,70,2.593,35,2.686,-0.093
+Club,6,130,Laliga,Spain,FC Barcelona,60,153,2.550,467,2.495,0.055
+Club,7,308,Eredivisie,Netherlands,PSV Eindhoven,123,302,2.455,345,2.643,-0.188
+Club,8,34,Super League 1,Greece,Olympiakos Syndesmos Filathlon Peiraios,42,101,2.405,331,2.139,0.266
+Club,9,252,Scottish Premiership,Scotland,Celtic FC,169,403,2.385,315,2.479,-0.095
+Club,10,137,Premier Liga,Ukraine,FC Shakhtar Donetsk,49,116,2.367,128,2.320,0.047
+Club,11,2,Chance Liga,Czech Republic,FC Viktoria Plzen,20,45,2.250,40,1.600,0.650
+Club,12,57,Liga Portugal,Portugal,Sporting CP,40,89,2.225,398,2.030,0.195
+Club,13,260,Premier League,England,Manchester City,130,289,2.223,397,2.325,-0.102
+Club,14,55,Super Lig,Türkiye,Galatasaray,86,191,2.221,369,2.022,0.199
+Club,15,78,Premier Liga,Ukraine,Dynamo Kyiv,67,148,2.209,189,2.074,0.135
+Club,23,10,Super League,Switzerland,BSC Young Boys,20,42,2.100,51,1.686,0.414
+Club,24,3,Major League Soccer,United States,Orlando City Soccer Club,23,48,2.087,26,1.462,0.625
+Club,35,6,Major League Soccer,United States,FC Dallas,22,43,1.955,27,1.444,0.510
+Club,46,8,Serie A,Italy,Como 1907,24,44,1.833,52,1.346,0.487
+Club,48,4,Chance Liga,Czech Republic,FK Jablonec,23,42,1.826,37,1.243,0.583
+Club,54,1,Super Liga Srbije,Serbia,FK Novi Pazar,27,48,1.778,26,1.038,0.739
+Club,294,7,Premier Liga,Russia,Anzhi Makhachkala ( -2022),25,26,1.040,50,0.540,0.500
